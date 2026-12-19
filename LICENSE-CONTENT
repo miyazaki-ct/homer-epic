@@ -3,7 +3,7 @@ Chinese translation — CC BY 4.0
 Applies to: content/iliad/*.json, content/odyssey/*.json,
             data/books.json, data/books/*.json (the zh fields)
 
-Copyright (c) 2026 nra04hwork10
+Copyright (c) 2026 miyazaki-ct
 
 The Chinese translation in this repository is a new work produced from
 A. T. Murray's public-domain Loeb English translations (Iliad 1924,
@@ -33,7 +33,7 @@ Suggested attribution:
 
   "Homer, Iliad & Odyssey — Chinese translation", 2026, CC BY 4.0.
   Derived from A. T. Murray's Loeb translations (public domain).
-  Source: https://github.com/nra04hwork10/homer-epic
+  Source: https://github.com/miyazaki-ct/homer-epic
 
 ────────────────────────────────────────────────────────────────────────
 

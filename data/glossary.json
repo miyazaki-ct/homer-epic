@@ -1,0 +1,6318 @@
+{
+ "_comment": "统一译名表。canonical 为定稿译名，variants 为禁用变体（审计时扫描）；新增译名时把过程中曾出现过的变体一并登记。",
+ "terms": [
+  {
+   "latin": "Abantes",
+   "canonical": "阿班忒斯",
+   "variants": []
+  },
+  {
+   "latin": "Abarbarea",
+   "canonical": "阿巴尔巴蕾亚",
+   "variants": []
+  },
+  {
+   "latin": "Ablerus",
+   "canonical": "阿布勒罗斯",
+   "variants": []
+  },
+  {
+   "latin": "Abydus",
+   "canonical": "阿彼多斯",
+   "variants": []
+  },
+  {
+   "latin": "Acamas",
+   "canonical": "阿卡玛斯",
+   "variants": []
+  },
+  {
+   "latin": "Acessamenus",
+   "canonical": "阿刻萨墨诺斯",
+   "variants": []
+  },
+  {
+   "latin": "Achaeans",
+   "canonical": "阿凯亚人",
+   "variants": [
+    "亚该亚人",
+    "阿该亚人",
+    "阿哈亚人",
+    "阿开亚人"
+   ]
+  },
+  {
+   "latin": "Achelous",
+   "canonical": "阿刻罗俄斯",
+   "variants": []
+  },
+  {
+   "latin": "Acheron",
+   "canonical": "阿刻戎",
+   "variants": []
+  },
+  {
+   "latin": "Achilles",
+   "canonical": "阿喀琉斯",
+   "variants": [
+    "阿基里斯",
+    "阿克琉斯",
+    "阿奇里斯"
+   ]
+  },
+  {
+   "latin": "Acroneus",
+   "canonical": "阿克罗纽斯",
+   "variants": []
+  },
+  {
+   "latin": "Actaea",
+   "canonical": "阿克泰亚",
+   "variants": []
+  },
+  {
+   "latin": "Actor",
+   "canonical": "阿克托耳",
+   "variants": []
+  },
+  {
+   "latin": "Adamas",
+   "canonical": "阿达马斯",
+   "variants": []
+  },
+  {
+   "latin": "Admetus",
+   "canonical": "阿德墨托斯",
+   "variants": []
+  },
+  {
+   "latin": "Adraste",
+   "canonical": "阿德剌斯忒",
+   "variants": []
+  },
+  {
+   "latin": "Adrasteia",
+   "canonical": "阿德剌斯忒亚",
+   "variants": []
+  },
+  {
+   "latin": "Adrastus",
+   "canonical": "阿德剌斯托斯",
+   "variants": []
+  },
+  {
+   "latin": "Aeacus",
+   "canonical": "埃阿科斯",
+   "variants": []
+  },
+  {
+   "latin": "Aeaea",
+   "canonical": "埃埃亚",
+   "variants": []
+  },
+  {
+   "latin": "Aeetes",
+   "canonical": "埃厄忒斯",
+   "variants": []
+  },
+  {
+   "latin": "Aegae",
+   "canonical": "埃盖",
+   "variants": []
+  },
+  {
+   "latin": "Aegialeia",
+   "canonical": "埃癸阿蕾娅",
+   "variants": []
+  },
+  {
+   "latin": "Aegialus",
+   "canonical": "埃癸阿洛斯",
+   "variants": []
+  },
+  {
+   "latin": "Aegilips",
+   "canonical": "埃癸利普斯",
+   "variants": []
+  },
+  {
+   "latin": "Aegina",
+   "canonical": "埃癸那",
+   "variants": []
+  },
+  {
+   "latin": "Aegis",
+   "canonical": "埃癸斯",
+   "variants": []
+  },
+  {
+   "latin": "Aegisthus",
+   "canonical": "埃癸斯托斯",
+   "variants": [
+    "埃吉斯托斯"
+   ]
+  },
+  {
+   "latin": "Aegium",
+   "canonical": "埃癸翁",
+   "variants": []
+  },
+  {
+   "latin": "Aegyptius",
+   "canonical": "埃古普提俄斯",
+   "variants": []
+  },
+  {
+   "latin": "Aegyptus",
+   "canonical": "埃及",
+   "variants": []
+  },
+  {
+   "latin": "Aeneas",
+   "canonical": "埃涅阿斯",
+   "variants": [
+    "艾涅阿斯"
+   ]
+  },
+  {
+   "latin": "Aenius",
+   "canonical": "埃尼俄斯",
+   "variants": []
+  },
+  {
+   "latin": "Aenus",
+   "canonical": "埃诺斯",
+   "variants": []
+  },
+  {
+   "latin": "Aeolus",
+   "canonical": "埃俄罗斯",
+   "variants": []
+  },
+  {
+   "latin": "Aepeia",
+   "canonical": "埃佩亚",
+   "variants": []
+  },
+  {
+   "latin": "Aepy",
+   "canonical": "埃佩",
+   "variants": []
+  },
+  {
+   "latin": "Aepytus",
+   "canonical": "埃庇托斯",
+   "variants": []
+  },
+  {
+   "latin": "Aesepus",
+   "canonical": "埃塞波斯",
+   "variants": []
+  },
+  {
+   "latin": "Aeson",
+   "canonical": "埃宋",
+   "variants": []
+  },
+  {
+   "latin": "Aesyetes",
+   "canonical": "埃西厄忒斯",
+   "variants": []
+  },
+  {
+   "latin": "Aesyme",
+   "canonical": "埃叙墨",
+   "variants": []
+  },
+  {
+   "latin": "Aethe",
+   "canonical": "阿伊忒",
+   "variants": []
+  },
+  {
+   "latin": "Aethices",
+   "canonical": "埃提刻斯",
+   "variants": []
+  },
+  {
+   "latin": "Aethra",
+   "canonical": "埃特拉",
+   "variants": []
+  },
+  {
+   "latin": "Aetolia",
+   "canonical": "埃托利亚",
+   "variants": []
+  },
+  {
+   "latin": "Aetolians",
+   "canonical": "埃托利亚人",
+   "variants": []
+  },
+  {
+   "latin": "Agacles",
+   "canonical": "阿伽克勒斯",
+   "variants": []
+  },
+  {
+   "latin": "Agamede",
+   "canonical": "阿伽墨得",
+   "variants": []
+  },
+  {
+   "latin": "Agamemnon",
+   "canonical": "阿伽门农",
+   "variants": [
+    "阿伽美农",
+    "阿加门农"
+   ]
+  },
+  {
+   "latin": "Agapenor",
+   "canonical": "阿伽珀诺尔",
+   "variants": []
+  },
+  {
+   "latin": "Agasthenes",
+   "canonical": "阿伽斯忒涅斯",
+   "variants": []
+  },
+  {
+   "latin": "Agathon",
+   "canonical": "阿伽同",
+   "variants": []
+  },
+  {
+   "latin": "Agaue",
+   "canonical": "阿伽维",
+   "variants": []
+  },
+  {
+   "latin": "Agelaus",
+   "canonical": "阿革拉俄斯",
+   "variants": []
+  },
+  {
+   "latin": "Agenor",
+   "canonical": "阿革诺耳",
+   "variants": [
+    "阿革诺尔"
+   ]
+  },
+  {
+   "latin": "Aglaia",
+   "canonical": "阿格莱娅",
+   "variants": []
+  },
+  {
+   "latin": "Aias",
+   "canonical": "埃阿斯",
+   "variants": []
+  },
+  {
+   "latin": "Aidoneus",
+   "canonical": "埃多纽斯",
+   "variants": []
+  },
+  {
+   "latin": "Alalcomenean",
+   "canonical": "阿拉尔科墨奈",
+   "variants": []
+  },
+  {
+   "latin": "Alastor",
+   "canonical": "阿拉斯托尔",
+   "variants": []
+  },
+  {
+   "latin": "Alcandre",
+   "canonical": "阿尔坎德瑞",
+   "variants": []
+  },
+  {
+   "latin": "Alcandrus",
+   "canonical": "阿尔坎德罗斯",
+   "variants": []
+  },
+  {
+   "latin": "Alcathous",
+   "canonical": "阿尔卡托俄斯",
+   "variants": []
+  },
+  {
+   "latin": "Alcestis",
+   "canonical": "阿尔刻斯提斯",
+   "variants": []
+  },
+  {
+   "latin": "Alcimedon",
+   "canonical": "阿尔喀墨冬",
+   "variants": []
+  },
+  {
+   "latin": "Alcimus",
+   "canonical": "阿尔喀摩斯",
+   "variants": []
+  },
+  {
+   "latin": "Alcinous",
+   "canonical": "阿尔喀诺俄斯",
+   "variants": []
+  },
+  {
+   "latin": "Alcippe",
+   "canonical": "阿尔喀珀",
+   "variants": []
+  },
+  {
+   "latin": "Alcmene",
+   "canonical": "阿尔克墨涅",
+   "variants": []
+  },
+  {
+   "latin": "Alcyone",
+   "canonical": "哈尔基俄涅",
+   "variants": []
+  },
+  {
+   "latin": "Alectryon",
+   "canonical": "阿勒克特律翁",
+   "variants": []
+  },
+  {
+   "latin": "Aleian",
+   "canonical": "阿莱昂原野",
+   "variants": []
+  },
+  {
+   "latin": "Alemaon",
+   "canonical": "阿尔克昂",
+   "variants": []
+  },
+  {
+   "latin": "Alesium",
+   "canonical": "阿勒西翁",
+   "variants": []
+  },
+  {
+   "latin": "Aloeus",
+   "canonical": "阿洛欧斯",
+   "variants": []
+  },
+  {
+   "latin": "Alope",
+   "canonical": "阿洛珀",
+   "variants": []
+  },
+  {
+   "latin": "Alos",
+   "canonical": "阿洛斯",
+   "variants": []
+  },
+  {
+   "latin": "Alpheius",
+   "canonical": "阿尔甫欧斯",
+   "variants": []
+  },
+  {
+   "latin": "Alpheus",
+   "canonical": "阿尔斐俄斯",
+   "variants": []
+  },
+  {
+   "latin": "Altes",
+   "canonical": "阿尔忒斯",
+   "variants": []
+  },
+  {
+   "latin": "Althaea",
+   "canonical": "阿尔泰娅",
+   "variants": []
+  },
+  {
+   "latin": "Alybe",
+   "canonical": "阿吕柏",
+   "variants": []
+  },
+  {
+   "latin": "Amarynceus",
+   "canonical": "阿玛任克斯",
+   "variants": []
+  },
+  {
+   "latin": "Amatheia",
+   "canonical": "阿玛忒亚",
+   "variants": []
+  },
+  {
+   "latin": "Amazons",
+   "canonical": "阿玛宗",
+   "variants": []
+  },
+  {
+   "latin": "Amopaon",
+   "canonical": "阿摩帕翁",
+   "variants": []
+  },
+  {
+   "latin": "Amphialus",
+   "canonical": "安菲阿洛斯",
+   "variants": []
+  },
+  {
+   "latin": "Amphiclus",
+   "canonical": "安菲克洛斯",
+   "variants": []
+  },
+  {
+   "latin": "Amphidamas",
+   "canonical": "安菲达马斯",
+   "variants": []
+  },
+  {
+   "latin": "Amphidamus",
+   "canonical": "安菲达马斯",
+   "variants": []
+  },
+  {
+   "latin": "Amphigeneia",
+   "canonical": "安菲癸涅亚",
+   "variants": []
+  },
+  {
+   "latin": "Amphimachus",
+   "canonical": "安菲马科斯",
+   "variants": []
+  },
+  {
+   "latin": "Amphinome",
+   "canonical": "安菲诺墨",
+   "variants": []
+  },
+  {
+   "latin": "Amphion",
+   "canonical": "安菲翁",
+   "variants": []
+  },
+  {
+   "latin": "Amphithoe",
+   "canonical": "安菲托厄",
+   "variants": []
+  },
+  {
+   "latin": "Amphitrite",
+   "canonical": "安菲特里忒",
+   "variants": []
+  },
+  {
+   "latin": "Amphitryon",
+   "canonical": "安菲特律翁",
+   "variants": []
+  },
+  {
+   "latin": "Amphius",
+   "canonical": "安菲俄斯",
+   "variants": []
+  },
+  {
+   "latin": "Amphoterus",
+   "canonical": "安福忒罗斯",
+   "variants": []
+  },
+  {
+   "latin": "Amyclae",
+   "canonical": "阿米克莱",
+   "variants": []
+  },
+  {
+   "latin": "Amydon",
+   "canonical": "阿米冬",
+   "variants": []
+  },
+  {
+   "latin": "Amyntor",
+   "canonical": "阿明托耳",
+   "variants": [
+    "阿敏托尔"
+   ]
+  },
+  {
+   "latin": "Amythaon",
+   "canonical": "阿米塔翁",
+   "variants": []
+  },
+  {
+   "latin": "Anabesineus",
+   "canonical": "安那柏西纽斯",
+   "variants": []
+  },
+  {
+   "latin": "Ancaeus",
+   "canonical": "安开俄斯",
+   "variants": []
+  },
+  {
+   "latin": "Anchialus",
+   "canonical": "安喀阿洛斯",
+   "variants": [
+    "安基阿洛斯"
+   ]
+  },
+  {
+   "latin": "Anchises",
+   "canonical": "安喀塞斯",
+   "variants": []
+  },
+  {
+   "latin": "Andraemon",
+   "canonical": "安德拉伊蒙",
+   "variants": []
+  },
+  {
+   "latin": "Andromache",
+   "canonical": "安德洛玛刻",
+   "variants": []
+  },
+  {
+   "latin": "Anemoreia",
+   "canonical": "阿涅摩瑞亚",
+   "variants": []
+  },
+  {
+   "latin": "Anteia",
+   "canonical": "安忒娅",
+   "variants": []
+  },
+  {
+   "latin": "Antenor",
+   "canonical": "安忒诺耳",
+   "variants": []
+  },
+  {
+   "latin": "Anthedon",
+   "canonical": "安特顿",
+   "variants": []
+  },
+  {
+   "latin": "Antheia",
+   "canonical": "安忒亚",
+   "variants": []
+  },
+  {
+   "latin": "Anthemion",
+   "canonical": "安忒弥翁",
+   "variants": []
+  },
+  {
+   "latin": "Anticleia",
+   "canonical": "安提克勒亚",
+   "variants": []
+  },
+  {
+   "latin": "Anticlus",
+   "canonical": "安提克罗斯",
+   "variants": []
+  },
+  {
+   "latin": "Antilochus",
+   "canonical": "安提洛科斯",
+   "variants": []
+  },
+  {
+   "latin": "Antimachus",
+   "canonical": "安提马科斯",
+   "variants": []
+  },
+  {
+   "latin": "Antinous",
+   "canonical": "安提诺俄斯",
+   "variants": [
+    "安提努斯"
+   ]
+  },
+  {
+   "latin": "Antiope",
+   "canonical": "安提俄珀",
+   "variants": []
+  },
+  {
+   "latin": "Antiphates",
+   "canonical": "安提法忒斯",
+   "variants": []
+  },
+  {
+   "latin": "Antiphonus",
+   "canonical": "安提福诺斯",
+   "variants": []
+  },
+  {
+   "latin": "Antiphus",
+   "canonical": "安提福斯",
+   "variants": []
+  },
+  {
+   "latin": "Antron",
+   "canonical": "安特隆",
+   "variants": []
+  },
+  {
+   "latin": "Apaesus",
+   "canonical": "阿派索斯",
+   "variants": []
+  },
+  {
+   "latin": "Apeire",
+   "canonical": "埃佩里斯",
+   "variants": []
+  },
+  {
+   "latin": "Aphareus",
+   "canonical": "阿法瑞俄斯",
+   "variants": []
+  },
+  {
+   "latin": "Aphrodite",
+   "canonical": "阿佛洛狄忒",
+   "variants": [
+    "阿芙罗狄忒"
+   ]
+  },
+  {
+   "latin": "Apisaon",
+   "canonical": "阿庇萨翁",
+   "variants": []
+  },
+  {
+   "latin": "Apollo",
+   "canonical": "阿波罗",
+   "variants": [
+    "阿婆罗",
+    "阿拍罗"
+   ]
+  },
+  {
+   "latin": "Apseudes",
+   "canonical": "阿普塞乌得斯",
+   "variants": []
+  },
+  {
+   "latin": "Araethyrea",
+   "canonical": "阿赖提瑞亚",
+   "variants": []
+  },
+  {
+   "latin": "Araisodarus",
+   "canonical": "阿赖西俄达罗斯",
+   "variants": []
+  },
+  {
+   "latin": "Arcadia",
+   "canonical": "阿卡狄亚",
+   "variants": []
+  },
+  {
+   "latin": "Arceisius",
+   "canonical": "阿耳刻西俄斯",
+   "variants": []
+  },
+  {
+   "latin": "Arcesilaus",
+   "canonical": "阿耳刻西拉俄斯",
+   "variants": []
+  },
+  {
+   "latin": "Archelochus",
+   "canonical": "阿尔刻罗科斯",
+   "variants": []
+  },
+  {
+   "latin": "Archeptolemus",
+   "canonical": "阿耳刻普托勒摩斯",
+   "variants": []
+  },
+  {
+   "latin": "Areithous",
+   "canonical": "阿瑞托斯",
+   "variants": []
+  },
+  {
+   "latin": "Arene",
+   "canonical": "阿瑞涅",
+   "variants": []
+  },
+  {
+   "latin": "Ares",
+   "canonical": "阿瑞斯",
+   "variants": []
+  },
+  {
+   "latin": "Aretaon",
+   "canonical": "阿瑞塔翁",
+   "variants": []
+  },
+  {
+   "latin": "Arete",
+   "canonical": "阿瑞忒",
+   "variants": []
+  },
+  {
+   "latin": "Arethusa",
+   "canonical": "阿瑞图萨",
+   "variants": []
+  },
+  {
+   "latin": "Aretus",
+   "canonical": "阿瑞托斯",
+   "variants": []
+  },
+  {
+   "latin": "Argeas",
+   "canonical": "阿耳革阿斯",
+   "variants": []
+  },
+  {
+   "latin": "Argeiphontes",
+   "canonical": "阿耳吉丰忒斯",
+   "variants": [
+    "阿耳吉凤忒斯"
+   ]
+  },
+  {
+   "latin": "Argissa",
+   "canonical": "阿吉萨",
+   "variants": []
+  },
+  {
+   "latin": "Argives",
+   "canonical": "阿尔吉维人",
+   "variants": [
+    "阿尔癸维人",
+    "阿哥斯人",
+    "阿耳吉维人"
+   ]
+  },
+  {
+   "latin": "Argo",
+   "canonical": "阿耳戈",
+   "variants": []
+  },
+  {
+   "latin": "Argos",
+   "canonical": "阿尔戈斯",
+   "variants": [
+    "阿格斯",
+    "阿耳戈斯"
+   ]
+  },
+  {
+   "latin": "Ariadne",
+   "canonical": "阿里阿德涅",
+   "variants": []
+  },
+  {
+   "latin": "Arion",
+   "canonical": "阿里翁",
+   "variants": []
+  },
+  {
+   "latin": "Arisbas",
+   "canonical": "阿里斯巴斯",
+   "variants": []
+  },
+  {
+   "latin": "Arisbe",
+   "canonical": "阿里斯柏",
+   "variants": []
+  },
+  {
+   "latin": "Arne",
+   "canonical": "阿涅",
+   "variants": []
+  },
+  {
+   "latin": "Artacia",
+   "canonical": "阿耳塔喀亚",
+   "variants": []
+  },
+  {
+   "latin": "Artemis",
+   "canonical": "阿尔忒弥斯",
+   "variants": [
+    "阿耳忒弥斯",
+    "阿尔特米斯"
+   ]
+  },
+  {
+   "latin": "Ascalaphus",
+   "canonical": "阿斯卡拉福斯",
+   "variants": []
+  },
+  {
+   "latin": "Ascania",
+   "canonical": "阿斯喀尼亚",
+   "variants": []
+  },
+  {
+   "latin": "Ascanius",
+   "canonical": "阿斯喀尼俄斯",
+   "variants": []
+  },
+  {
+   "latin": "Asclepius",
+   "canonical": "阿斯克勒庇俄斯",
+   "variants": []
+  },
+  {
+   "latin": "Asine",
+   "canonical": "阿西涅",
+   "variants": []
+  },
+  {
+   "latin": "Asius",
+   "canonical": "阿西俄斯",
+   "variants": []
+  },
+  {
+   "latin": "Asopus",
+   "canonical": "阿索波斯",
+   "variants": []
+  },
+  {
+   "latin": "Asphalion",
+   "canonical": "阿斯法利翁",
+   "variants": []
+  },
+  {
+   "latin": "Aspledon",
+   "canonical": "阿斯普勒冬",
+   "variants": []
+  },
+  {
+   "latin": "Assaracus",
+   "canonical": "阿萨剌科斯",
+   "variants": []
+  },
+  {
+   "latin": "Asteris",
+   "canonical": "阿斯特里斯",
+   "variants": []
+  },
+  {
+   "latin": "Asterium",
+   "canonical": "阿斯忒里翁",
+   "variants": []
+  },
+  {
+   "latin": "Asteropaeus",
+   "canonical": "阿斯特罗帕俄斯",
+   "variants": []
+  },
+  {
+   "latin": "Astyalus",
+   "canonical": "阿斯提阿洛斯",
+   "variants": []
+  },
+  {
+   "latin": "Astyanax",
+   "canonical": "阿斯提阿那克斯",
+   "variants": []
+  },
+  {
+   "latin": "Astynous",
+   "canonical": "阿斯提诺俄斯",
+   "variants": [
+    "阿斯托福斯"
+   ]
+  },
+  {
+   "latin": "Astyoche",
+   "canonical": "阿斯提俄刻",
+   "variants": []
+  },
+  {
+   "latin": "Astyocheia",
+   "canonical": "阿斯提俄基耶",
+   "variants": []
+  },
+  {
+   "latin": "Astypylus",
+   "canonical": "阿斯提皮洛斯",
+   "variants": []
+  },
+  {
+   "latin": "Ate",
+   "canonical": "阿忒",
+   "variants": []
+  },
+  {
+   "latin": "Athena",
+   "canonical": "雅典娜",
+   "variants": [
+    "阿西娜",
+    "雅典纳"
+   ]
+  },
+  {
+   "latin": "Athenians",
+   "canonical": "雅典人",
+   "variants": []
+  },
+  {
+   "latin": "Athens",
+   "canonical": "雅典",
+   "variants": []
+  },
+  {
+   "latin": "Atlas",
+   "canonical": "阿特拉斯",
+   "variants": []
+  },
+  {
+   "latin": "Atreus",
+   "canonical": "阿特柔斯",
+   "variants": [
+    "阿特雷乌斯"
+   ]
+  },
+  {
+   "latin": "Atumnius",
+   "canonical": "阿提姆尼乌斯",
+   "variants": []
+  },
+  {
+   "latin": "Atymnius",
+   "canonical": "阿堤姆尼俄斯",
+   "variants": []
+  },
+  {
+   "latin": "Augeiae",
+   "canonical": "奥癸埃伊",
+   "variants": []
+  },
+  {
+   "latin": "Augeias",
+   "canonical": "奥革阿斯",
+   "variants": []
+  },
+  {
+   "latin": "Aulis",
+   "canonical": "奥利斯",
+   "variants": []
+  },
+  {
+   "latin": "Autolycus",
+   "canonical": "奥托吕科斯",
+   "variants": []
+  },
+  {
+   "latin": "Automedon",
+   "canonical": "奥托墨冬",
+   "variants": []
+  },
+  {
+   "latin": "Autophonus",
+   "canonical": "奥托丰",
+   "variants": []
+  },
+  {
+   "latin": "Avengers",
+   "canonical": "复仇神",
+   "variants": []
+  },
+  {
+   "latin": "Axius",
+   "canonical": "阿克西俄斯",
+   "variants": []
+  },
+  {
+   "latin": "Axylus",
+   "canonical": "阿绪洛斯",
+   "variants": []
+  },
+  {
+   "latin": "Azeus",
+   "canonical": "阿泽斯",
+   "variants": []
+  },
+  {
+   "latin": "Balius",
+   "canonical": "巴利俄斯",
+   "variants": []
+  },
+  {
+   "latin": "Bathycles",
+   "canonical": "巴提克勒斯",
+   "variants": []
+  },
+  {
+   "latin": "Batieia",
+   "canonical": "巴提亚亚",
+   "variants": []
+  },
+  {
+   "latin": "Bear (constellation)",
+   "canonical": "大熊",
+   "variants": []
+  },
+  {
+   "latin": "Bellerophon",
+   "canonical": "贝勒罗丰",
+   "variants": []
+  },
+  {
+   "latin": "Bessa",
+   "canonical": "柏萨",
+   "variants": []
+  },
+  {
+   "latin": "Bias",
+   "canonical": "比阿斯",
+   "variants": []
+  },
+  {
+   "latin": "Boagrius",
+   "canonical": "玻阿格里俄斯",
+   "variants": []
+  },
+  {
+   "latin": "Boebe",
+   "canonical": "玻柏",
+   "variants": []
+  },
+  {
+   "latin": "Boebeis",
+   "canonical": "玻柏伊斯",
+   "variants": []
+  },
+  {
+   "latin": "Boeotia",
+   "canonical": "玻俄提亚",
+   "variants": []
+  },
+  {
+   "latin": "Boeotians",
+   "canonical": "玻俄提亚人",
+   "variants": []
+  },
+  {
+   "latin": "Boethous",
+   "canonical": "玻厄托斯",
+   "variants": []
+  },
+  {
+   "latin": "Bootes",
+   "canonical": "牧夫星",
+   "variants": []
+  },
+  {
+   "latin": "Borus",
+   "canonical": "波罗斯",
+   "variants": []
+  },
+  {
+   "latin": "Briareus",
+   "canonical": "布里阿瑞俄斯",
+   "variants": [
+    "布里亚雷乌斯"
+   ]
+  },
+  {
+   "latin": "Briseis",
+   "canonical": "布里塞伊斯",
+   "variants": [
+    "布丽塞伊斯",
+    "布里塞伊丝"
+   ]
+  },
+  {
+   "latin": "Bryseiae",
+   "canonical": "玻律塞亚伊",
+   "variants": []
+  },
+  {
+   "latin": "Bucolion",
+   "canonical": "布科利翁",
+   "variants": []
+  },
+  {
+   "latin": "Buprasium",
+   "canonical": "玻普拉西翁",
+   "variants": []
+  },
+  {
+   "latin": "Cadmeians",
+   "canonical": "卡德摩人",
+   "variants": []
+  },
+  {
+   "latin": "Cadmus",
+   "canonical": "卡德摩斯",
+   "variants": []
+  },
+  {
+   "latin": "Caeneus",
+   "canonical": "卡纽斯",
+   "variants": []
+  },
+  {
+   "latin": "Calchas",
+   "canonical": "卡尔卡斯",
+   "variants": [
+    "卡尔哈斯"
+   ]
+  },
+  {
+   "latin": "Calesius",
+   "canonical": "卡勒西俄斯",
+   "variants": []
+  },
+  {
+   "latin": "Caletor",
+   "canonical": "卡勒托尔",
+   "variants": []
+  },
+  {
+   "latin": "Callianassa",
+   "canonical": "卡利阿那萨",
+   "variants": []
+  },
+  {
+   "latin": "Callianeira",
+   "canonical": "卡利阿涅拉",
+   "variants": []
+  },
+  {
+   "latin": "Calliarus",
+   "canonical": "卡利阿罗斯",
+   "variants": []
+  },
+  {
+   "latin": "Callicolone",
+   "canonical": "卡利科洛涅",
+   "variants": []
+  },
+  {
+   "latin": "Calydnian",
+   "canonical": "卡利德奈",
+   "variants": []
+  },
+  {
+   "latin": "Calydon",
+   "canonical": "卡吕冬",
+   "variants": []
+  },
+  {
+   "latin": "Calypso",
+   "canonical": "卡吕普索",
+   "variants": [
+    "卡莉普索",
+    "卡里普索"
+   ]
+  },
+  {
+   "latin": "Cameirus",
+   "canonical": "卡墨罗斯",
+   "variants": []
+  },
+  {
+   "latin": "Capaneus",
+   "canonical": "卡帕尼俄斯",
+   "variants": []
+  },
+  {
+   "latin": "Capys",
+   "canonical": "卡皮斯",
+   "variants": []
+  },
+  {
+   "latin": "Cardamyle",
+   "canonical": "卡尔达密勒",
+   "variants": []
+  },
+  {
+   "latin": "Carians",
+   "canonical": "卡里亚人",
+   "variants": []
+  },
+  {
+   "latin": "Carystus",
+   "canonical": "卡律斯托斯",
+   "variants": []
+  },
+  {
+   "latin": "Cassandra",
+   "canonical": "卡珊德拉",
+   "variants": []
+  },
+  {
+   "latin": "Cassandreia",
+   "canonical": "卡珊德瑞亚",
+   "variants": []
+  },
+  {
+   "latin": "Castianeira",
+   "canonical": "卡斯蒂阿奈拉",
+   "variants": []
+  },
+  {
+   "latin": "Castor",
+   "canonical": "卡斯托耳",
+   "variants": [
+    "卡斯托尔"
+   ]
+  },
+  {
+   "latin": "Casus",
+   "canonical": "卡斯俄斯",
+   "variants": []
+  },
+  {
+   "latin": "Caucones",
+   "canonical": "考孔斯",
+   "variants": []
+  },
+  {
+   "latin": "Cauconians",
+   "canonical": "考科涅斯人",
+   "variants": []
+  },
+  {
+   "latin": "Ceas",
+   "canonical": "刻阿斯",
+   "variants": []
+  },
+  {
+   "latin": "Cebriones",
+   "canonical": "刻布里俄涅斯",
+   "variants": []
+  },
+  {
+   "latin": "Celadon",
+   "canonical": "刻拉冬",
+   "variants": []
+  },
+  {
+   "latin": "Centaurs",
+   "canonical": "马人",
+   "variants": []
+  },
+  {
+   "latin": "Cephallenians",
+   "canonical": "刻法楞尼亚人",
+   "variants": []
+  },
+  {
+   "latin": "Cephisian",
+   "canonical": "刻菲索斯",
+   "variants": []
+  },
+  {
+   "latin": "Cephisus",
+   "canonical": "刻菲索斯",
+   "variants": []
+  },
+  {
+   "latin": "Cerinthus",
+   "canonical": "刻林托斯",
+   "variants": []
+  },
+  {
+   "latin": "Ceteians",
+   "canonical": "刻泰俄伊人",
+   "variants": []
+  },
+  {
+   "latin": "Chalcis",
+   "canonical": "卡尔基斯",
+   "variants": []
+  },
+  {
+   "latin": "Chalcodon",
+   "canonical": "卡尔科冬",
+   "variants": []
+  },
+  {
+   "latin": "Chalcon",
+   "canonical": "卡尔孔",
+   "variants": []
+  },
+  {
+   "latin": "Charis",
+   "canonical": "卡里斯",
+   "variants": []
+  },
+  {
+   "latin": "Charops",
+   "canonical": "卡洛普斯",
+   "variants": []
+  },
+  {
+   "latin": "Charybdis",
+   "canonical": "卡律布狄斯",
+   "variants": []
+  },
+  {
+   "latin": "Cheiron",
+   "canonical": "喀戎",
+   "variants": []
+  },
+  {
+   "latin": "Chimaera",
+   "canonical": "喀迈拉",
+   "variants": []
+  },
+  {
+   "latin": "Chios",
+   "canonical": "喀俄斯",
+   "variants": []
+  },
+  {
+   "latin": "Chloris",
+   "canonical": "克洛里斯",
+   "variants": []
+  },
+  {
+   "latin": "Chromis",
+   "canonical": "克罗弥斯",
+   "variants": []
+  },
+  {
+   "latin": "Chromius",
+   "canonical": "克罗弥奥斯",
+   "variants": []
+  },
+  {
+   "latin": "Chroraius",
+   "canonical": "克罗赖俄斯",
+   "variants": []
+  },
+  {
+   "latin": "Chryseis",
+   "canonical": "克律塞伊斯",
+   "variants": [
+    "克里塞伊丝",
+    "克律塞伊丝"
+   ]
+  },
+  {
+   "latin": "Chryses",
+   "canonical": "克律塞斯",
+   "variants": [
+    "克鲁塞斯",
+    "克律塞萨"
+   ]
+  },
+  {
+   "latin": "Chrysothemis",
+   "canonical": "克律索忒弥斯",
+   "variants": []
+  },
+  {
+   "latin": "Cicones",
+   "canonical": "基科涅斯人",
+   "variants": []
+  },
+  {
+   "latin": "Ciconians",
+   "canonical": "基科涅斯人",
+   "variants": []
+  },
+  {
+   "latin": "Cilicians",
+   "canonical": "基利克斯人",
+   "variants": []
+  },
+  {
+   "latin": "Cimmerians",
+   "canonical": "基墨里俄伊人",
+   "variants": []
+  },
+  {
+   "latin": "Circe",
+   "canonical": "喀耳刻",
+   "variants": []
+  },
+  {
+   "latin": "Cisseus",
+   "canonical": "齐修斯",
+   "variants": []
+  },
+  {
+   "latin": "Cleitus",
+   "canonical": "克勒托斯",
+   "variants": []
+  },
+  {
+   "latin": "Cleobulus",
+   "canonical": "克勒俄布洛斯",
+   "variants": []
+  },
+  {
+   "latin": "Cleonae",
+   "canonical": "克勒俄奈",
+   "variants": []
+  },
+  {
+   "latin": "Cleopatra",
+   "canonical": "克勒俄帕特拉",
+   "variants": []
+  },
+  {
+   "latin": "Clonius",
+   "canonical": "克洛尼俄斯",
+   "variants": [
+    "克罗尼俄斯"
+   ]
+  },
+  {
+   "latin": "Clymene",
+   "canonical": "克吕墨涅",
+   "variants": []
+  },
+  {
+   "latin": "Clymenus",
+   "canonical": "克吕墨诺斯",
+   "variants": []
+  },
+  {
+   "latin": "Clytemnestra",
+   "canonical": "克吕泰墨涅斯特拉",
+   "variants": []
+  },
+  {
+   "latin": "Clytius",
+   "canonical": "克吕提俄斯",
+   "variants": []
+  },
+  {
+   "latin": "Clytomedes",
+   "canonical": "克吕托墨得斯",
+   "variants": []
+  },
+  {
+   "latin": "Clytoneus",
+   "canonical": "克吕托纽斯",
+   "variants": []
+  },
+  {
+   "latin": "Cnossus",
+   "canonical": "克诺索斯",
+   "variants": []
+  },
+  {
+   "latin": "Cocytus",
+   "canonical": "科库托斯",
+   "variants": []
+  },
+  {
+   "latin": "Coeranus",
+   "canonical": "科埃拉诺斯",
+   "variants": []
+  },
+  {
+   "latin": "Copae",
+   "canonical": "科派",
+   "variants": []
+  },
+  {
+   "latin": "Copreus",
+   "canonical": "科普柔斯",
+   "variants": []
+  },
+  {
+   "latin": "Corax",
+   "canonical": "科拉克斯",
+   "variants": []
+  },
+  {
+   "latin": "Corinth",
+   "canonical": "科林斯",
+   "variants": []
+  },
+  {
+   "latin": "Coroneia",
+   "canonical": "科罗涅亚",
+   "variants": []
+  },
+  {
+   "latin": "Coronus",
+   "canonical": "科罗诺斯",
+   "variants": []
+  },
+  {
+   "latin": "Cos",
+   "canonical": "科斯",
+   "variants": []
+  },
+  {
+   "latin": "Coön",
+   "canonical": "科翁",
+   "variants": []
+  },
+  {
+   "latin": "Cranae",
+   "canonical": "克拉奈",
+   "variants": []
+  },
+  {
+   "latin": "Crapathus",
+   "canonical": "克剌帕托斯",
+   "variants": []
+  },
+  {
+   "latin": "Crataiis",
+   "canonical": "克拉泰伊斯",
+   "variants": []
+  },
+  {
+   "latin": "Creon",
+   "canonical": "克瑞翁",
+   "variants": []
+  },
+  {
+   "latin": "Cretans",
+   "canonical": "克里特人",
+   "variants": []
+  },
+  {
+   "latin": "Crete",
+   "canonical": "克里特",
+   "variants": []
+  },
+  {
+   "latin": "Cretheus",
+   "canonical": "克瑞透斯",
+   "variants": []
+  },
+  {
+   "latin": "Crethon",
+   "canonical": "克瑞同",
+   "variants": []
+  },
+  {
+   "latin": "Crisa",
+   "canonical": "克里萨",
+   "variants": []
+  },
+  {
+   "latin": "Crocyleia",
+   "canonical": "克罗基莱亚",
+   "variants": []
+  },
+  {
+   "latin": "Croesmus",
+   "canonical": "克罗伊斯摩斯",
+   "variants": []
+  },
+  {
+   "latin": "Cromna",
+   "canonical": "克罗姆纳",
+   "variants": []
+  },
+  {
+   "latin": "Cronos",
+   "canonical": "克洛诺斯",
+   "variants": [
+    "克罗诺斯"
+   ]
+  },
+  {
+   "latin": "Cronus",
+   "canonical": "克洛诺斯",
+   "variants": [
+    "克罗诺斯"
+   ]
+  },
+  {
+   "latin": "Cteatus",
+   "canonical": "克忒阿托斯",
+   "variants": []
+  },
+  {
+   "latin": "Curetes",
+   "canonical": "库瑞忒斯人",
+   "variants": []
+  },
+  {
+   "latin": "Cyclopes",
+   "canonical": "库克洛普斯",
+   "variants": [
+    "基克洛普斯",
+    "独眼巨族"
+   ]
+  },
+  {
+   "latin": "Cydonians",
+   "canonical": "库多尼亚人",
+   "variants": []
+  },
+  {
+   "latin": "Cyllene",
+   "canonical": "库勒涅",
+   "variants": []
+  },
+  {
+   "latin": "Cymindis",
+   "canonical": "库弥德里斯",
+   "variants": []
+  },
+  {
+   "latin": "Cymodoce",
+   "canonical": "库摩多刻",
+   "variants": []
+  },
+  {
+   "latin": "Cymothoe",
+   "canonical": "库摩托厄",
+   "variants": []
+  },
+  {
+   "latin": "Cynus",
+   "canonical": "库诺斯",
+   "variants": []
+  },
+  {
+   "latin": "Cyparisseis",
+   "canonical": "库帕里赛斯",
+   "variants": []
+  },
+  {
+   "latin": "Cyparissus",
+   "canonical": "库帕里索斯",
+   "variants": []
+  },
+  {
+   "latin": "Cyphus",
+   "canonical": "库福斯",
+   "variants": []
+  },
+  {
+   "latin": "Cyprus",
+   "canonical": "塞浦路斯",
+   "variants": []
+  },
+  {
+   "latin": "Cythera",
+   "canonical": "库忒拉",
+   "variants": []
+  },
+  {
+   "latin": "Cytherea",
+   "canonical": "库忒瑞亚",
+   "variants": []
+  },
+  {
+   "latin": "Cytorus",
+   "canonical": "库托罗斯",
+   "variants": []
+  },
+  {
+   "latin": "Daedalus",
+   "canonical": "代达罗斯",
+   "variants": []
+  },
+  {
+   "latin": "Daetor",
+   "canonical": "达厄托耳",
+   "variants": []
+  },
+  {
+   "latin": "Damasus",
+   "canonical": "达马索斯",
+   "variants": []
+  },
+  {
+   "latin": "Danaans",
+   "canonical": "达那俄斯人",
+   "variants": []
+  },
+  {
+   "latin": "Dardania",
+   "canonical": "达耳达尼亚",
+   "variants": []
+  },
+  {
+   "latin": "Dardanian",
+   "canonical": "达耳达尼亚的",
+   "variants": []
+  },
+  {
+   "latin": "Dardanians",
+   "canonical": "达耳达诺斯人",
+   "variants": []
+  },
+  {
+   "latin": "Dardanus",
+   "canonical": "达耳达诺斯",
+   "variants": []
+  },
+  {
+   "latin": "Dares",
+   "canonical": "达瑞斯",
+   "variants": []
+  },
+  {
+   "latin": "Daulis",
+   "canonical": "道利斯",
+   "variants": []
+  },
+  {
+   "latin": "Deicoon",
+   "canonical": "德伊科翁",
+   "variants": []
+  },
+  {
+   "latin": "Deiochus",
+   "canonical": "得伊奥科斯",
+   "variants": []
+  },
+  {
+   "latin": "Deiphobus",
+   "canonical": "德伊福玻斯",
+   "variants": [
+    "德福玻斯",
+    "得伊福玻斯"
+   ]
+  },
+  {
+   "latin": "Deipylus",
+   "canonical": "代伊庇洛斯",
+   "variants": []
+  },
+  {
+   "latin": "Deipyrus",
+   "canonical": "得伊皮罗斯",
+   "variants": []
+  },
+  {
+   "latin": "Deisenor",
+   "canonical": "德伊塞诺耳",
+   "variants": []
+  },
+  {
+   "latin": "Delos",
+   "canonical": "得罗斯",
+   "variants": []
+  },
+  {
+   "latin": "Demeter",
+   "canonical": "得墨忒耳",
+   "variants": []
+  },
+  {
+   "latin": "Democoon",
+   "canonical": "德摩科翁",
+   "variants": []
+  },
+  {
+   "latin": "Demodocus",
+   "canonical": "得摩多科斯",
+   "variants": []
+  },
+  {
+   "latin": "Demoleon",
+   "canonical": "得摩勒翁",
+   "variants": []
+  },
+  {
+   "latin": "Demuchus",
+   "canonical": "得摩科斯",
+   "variants": []
+  },
+  {
+   "latin": "Deucalion",
+   "canonical": "丢卡利翁",
+   "variants": []
+  },
+  {
+   "latin": "Dexamene",
+   "canonical": "得克萨墨涅",
+   "variants": []
+  },
+  {
+   "latin": "Dexios",
+   "canonical": "德克西俄斯",
+   "variants": []
+  },
+  {
+   "latin": "Dia",
+   "canonical": "狄亚",
+   "variants": []
+  },
+  {
+   "latin": "Diocles",
+   "canonical": "狄俄克勒斯",
+   "variants": []
+  },
+  {
+   "latin": "Diomedes",
+   "canonical": "狄俄墨得斯",
+   "variants": []
+  },
+  {
+   "latin": "Dionysus",
+   "canonical": "狄俄尼索斯",
+   "variants": []
+  },
+  {
+   "latin": "Diores",
+   "canonical": "狄俄瑞斯",
+   "variants": []
+  },
+  {
+   "latin": "Dios",
+   "canonical": "狄俄斯",
+   "variants": []
+  },
+  {
+   "latin": "Dius",
+   "canonical": "狄俄斯",
+   "variants": []
+  },
+  {
+   "latin": "Dodona",
+   "canonical": "多多那",
+   "variants": []
+  },
+  {
+   "latin": "Dolius",
+   "canonical": "多利俄斯",
+   "variants": []
+  },
+  {
+   "latin": "Dolon",
+   "canonical": "多隆",
+   "variants": []
+  },
+  {
+   "latin": "Dolopians",
+   "canonical": "多洛普人",
+   "variants": []
+  },
+  {
+   "latin": "Dolopion",
+   "canonical": "多洛皮翁",
+   "variants": []
+  },
+  {
+   "latin": "Dolops",
+   "canonical": "多洛普斯",
+   "variants": []
+  },
+  {
+   "latin": "Doris",
+   "canonical": "多里斯",
+   "variants": []
+  },
+  {
+   "latin": "Dorium",
+   "canonical": "多里翁",
+   "variants": []
+  },
+  {
+   "latin": "Doto",
+   "canonical": "多托",
+   "variants": []
+  },
+  {
+   "latin": "Dracius",
+   "canonical": "德拉基俄斯",
+   "variants": []
+  },
+  {
+   "latin": "Dresus",
+   "canonical": "德瑞索斯",
+   "variants": []
+  },
+  {
+   "latin": "Dryas",
+   "canonical": "德律阿斯",
+   "variants": []
+  },
+  {
+   "latin": "Dryops",
+   "canonical": "德律俄普斯",
+   "variants": []
+  },
+  {
+   "latin": "Dulichium",
+   "canonical": "杜利喀翁",
+   "variants": [
+    "杜利基翁"
+   ]
+  },
+  {
+   "latin": "Dymas",
+   "canonical": "杜马斯",
+   "variants": []
+  },
+  {
+   "latin": "Dynamene",
+   "canonical": "狄那墨涅",
+   "variants": []
+  },
+  {
+   "latin": "Echecles",
+   "canonical": "厄刻克勒斯",
+   "variants": []
+  },
+  {
+   "latin": "Echeclus",
+   "canonical": "厄刻克洛斯",
+   "variants": []
+  },
+  {
+   "latin": "Echeneus",
+   "canonical": "厄刻纽斯",
+   "variants": []
+  },
+  {
+   "latin": "Echephron",
+   "canonical": "厄刻佛戎",
+   "variants": []
+  },
+  {
+   "latin": "Echepolus",
+   "canonical": "厄刻波罗斯",
+   "variants": []
+  },
+  {
+   "latin": "Echinae",
+   "canonical": "厄喀奈",
+   "variants": []
+  },
+  {
+   "latin": "Echius",
+   "canonical": "厄基俄斯",
+   "variants": []
+  },
+  {
+   "latin": "Eetion",
+   "canonical": "厄提翁",
+   "variants": []
+  },
+  {
+   "latin": "Egypt",
+   "canonical": "埃及",
+   "variants": []
+  },
+  {
+   "latin": "Eidothea",
+   "canonical": "厄伊多忒亚",
+   "variants": []
+  },
+  {
+   "latin": "Eileithyia",
+   "canonical": "厄勒堤亚",
+   "variants": []
+  },
+  {
+   "latin": "Eilithyiae",
+   "canonical": "厄伊勒提亚",
+   "variants": []
+  },
+  {
+   "latin": "Eionae",
+   "canonical": "埃俄奈",
+   "variants": []
+  },
+  {
+   "latin": "Eioneus",
+   "canonical": "埃俄纽斯",
+   "variants": []
+  },
+  {
+   "latin": "Elatreus",
+   "canonical": "厄拉特柔斯",
+   "variants": []
+  },
+  {
+   "latin": "Elatus",
+   "canonical": "埃拉托斯",
+   "variants": []
+  },
+  {
+   "latin": "Eleon",
+   "canonical": "厄勒翁",
+   "variants": []
+  },
+  {
+   "latin": "Elephenor",
+   "canonical": "厄勒斐诺耳",
+   "variants": []
+  },
+  {
+   "latin": "Elis",
+   "canonical": "厄利斯",
+   "variants": []
+  },
+  {
+   "latin": "Elone",
+   "canonical": "厄洛涅",
+   "variants": []
+  },
+  {
+   "latin": "Elpenor",
+   "canonical": "厄尔珀诺耳",
+   "variants": []
+  },
+  {
+   "latin": "Elysian",
+   "canonical": "极乐",
+   "variants": []
+  },
+  {
+   "latin": "Eneti",
+   "canonical": "厄涅托伊",
+   "variants": []
+  },
+  {
+   "latin": "Enienes",
+   "canonical": "厄尼恩人",
+   "variants": []
+  },
+  {
+   "latin": "Eniopeus",
+   "canonical": "厄尼俄珀斯",
+   "variants": []
+  },
+  {
+   "latin": "Enipeus",
+   "canonical": "厄尼剖斯",
+   "variants": []
+  },
+  {
+   "latin": "Enispe",
+   "canonical": "厄尼斯佩",
+   "variants": []
+  },
+  {
+   "latin": "Ennomus",
+   "canonical": "恩诺摩斯",
+   "variants": []
+  },
+  {
+   "latin": "Enope",
+   "canonical": "俄诺佩",
+   "variants": []
+  },
+  {
+   "latin": "Enops",
+   "canonical": "厄诺普斯",
+   "variants": []
+  },
+  {
+   "latin": "Enyalius",
+   "canonical": "厄倪阿利俄斯",
+   "variants": []
+  },
+  {
+   "latin": "Enyeus",
+   "canonical": "欧涅俄斯",
+   "variants": []
+  },
+  {
+   "latin": "Enyo",
+   "canonical": "厄倪俄",
+   "variants": []
+  },
+  {
+   "latin": "Epaltes",
+   "canonical": "厄帕尔忒斯",
+   "variants": []
+  },
+  {
+   "latin": "Epeans",
+   "canonical": "埃佩伊人",
+   "variants": []
+  },
+  {
+   "latin": "Epeians",
+   "canonical": "厄佩翁人",
+   "variants": [
+    "厄派俄人"
+   ]
+  },
+  {
+   "latin": "Epeigeus",
+   "canonical": "厄佩革斯",
+   "variants": []
+  },
+  {
+   "latin": "Epeius",
+   "canonical": "厄佩俄斯",
+   "variants": []
+  },
+  {
+   "latin": "Ephialtes",
+   "canonical": "厄菲阿尔忒斯",
+   "variants": []
+  },
+  {
+   "latin": "Ephyre",
+   "canonical": "埃菲拉",
+   "variants": []
+  },
+  {
+   "latin": "Epicaste",
+   "canonical": "厄庇卡斯忒",
+   "variants": []
+  },
+  {
+   "latin": "Epicles",
+   "canonical": "厄庇克勒斯",
+   "variants": []
+  },
+  {
+   "latin": "Epidaurus",
+   "canonical": "厄庇道罗斯",
+   "variants": []
+  },
+  {
+   "latin": "Epistrophus",
+   "canonical": "厄庇斯特罗福斯",
+   "variants": []
+  },
+  {
+   "latin": "Epytos",
+   "canonical": "厄皮托斯",
+   "variants": []
+  },
+  {
+   "latin": "Erebus",
+   "canonical": "厄瑞玻斯",
+   "variants": []
+  },
+  {
+   "latin": "Erechtheus",
+   "canonical": "厄瑞克透斯",
+   "variants": []
+  },
+  {
+   "latin": "Eretmeus",
+   "canonical": "厄瑞特墨斯",
+   "variants": []
+  },
+  {
+   "latin": "Eretria",
+   "canonical": "厄瑞特里亚",
+   "variants": []
+  },
+  {
+   "latin": "Ereuthalion",
+   "canonical": "欧律提翁",
+   "variants": []
+  },
+  {
+   "latin": "Erichthonius",
+   "canonical": "厄里克托尼俄斯",
+   "variants": []
+  },
+  {
+   "latin": "Erinyes",
+   "canonical": "复仇女神",
+   "variants": [
+    "厄里倪厄斯"
+   ]
+  },
+  {
+   "latin": "Erinys",
+   "canonical": "复仇女神",
+   "variants": []
+  },
+  {
+   "latin": "Eriopis",
+   "canonical": "厄里俄皮斯",
+   "variants": [
+    "厄里奥皮斯"
+   ]
+  },
+  {
+   "latin": "Eriphyle",
+   "canonical": "厄里菲勒",
+   "variants": []
+  },
+  {
+   "latin": "Erylaus",
+   "canonical": "厄律拉俄斯",
+   "variants": []
+  },
+  {
+   "latin": "Erymanthus",
+   "canonical": "厄律曼托斯",
+   "variants": []
+  },
+  {
+   "latin": "Erymas",
+   "canonical": "厄律马斯",
+   "variants": []
+  },
+  {
+   "latin": "Erythini",
+   "canonical": "厄律提尼",
+   "variants": []
+  },
+  {
+   "latin": "Erythrae",
+   "canonical": "厄律特拉伊",
+   "variants": []
+  },
+  {
+   "latin": "Eteocles",
+   "canonical": "厄忒俄克勒斯",
+   "variants": []
+  },
+  {
+   "latin": "Eteoneus",
+   "canonical": "厄忒俄纽斯",
+   "variants": []
+  },
+  {
+   "latin": "Eteonus",
+   "canonical": "厄忒翁诺斯",
+   "variants": []
+  },
+  {
+   "latin": "Euaemon",
+   "canonical": "欧厄蒙",
+   "variants": []
+  },
+  {
+   "latin": "Euanthes",
+   "canonical": "欧安忒斯",
+   "variants": []
+  },
+  {
+   "latin": "Euboea",
+   "canonical": "优卑亚",
+   "variants": []
+  },
+  {
+   "latin": "Euchenor",
+   "canonical": "欧刻诺尔",
+   "variants": []
+  },
+  {
+   "latin": "Eudorus",
+   "canonical": "欧多罗斯",
+   "variants": []
+  },
+  {
+   "latin": "Euenor",
+   "canonical": "欧厄诺耳",
+   "variants": []
+  },
+  {
+   "latin": "Eumaeus",
+   "canonical": "欧迈俄斯",
+   "variants": []
+  },
+  {
+   "latin": "Eumedes",
+   "canonical": "欧墨得斯",
+   "variants": []
+  },
+  {
+   "latin": "Eumelus",
+   "canonical": "欧墨洛斯",
+   "variants": []
+  },
+  {
+   "latin": "Euneos",
+   "canonical": "欧涅俄斯",
+   "variants": []
+  },
+  {
+   "latin": "Euneus",
+   "canonical": "欧厄诺斯",
+   "variants": []
+  },
+  {
+   "latin": "Eupeithes",
+   "canonical": "欧佩忒斯",
+   "variants": []
+  },
+  {
+   "latin": "Euphemus",
+   "canonical": "欧斐摩斯",
+   "variants": []
+  },
+  {
+   "latin": "Euphorbus",
+   "canonical": "欧福耳玻斯",
+   "variants": []
+  },
+  {
+   "latin": "Euryalus",
+   "canonical": "欧律阿罗斯",
+   "variants": []
+  },
+  {
+   "latin": "Eurybates",
+   "canonical": "欧律巴特斯",
+   "variants": [
+    "尤律巴特斯"
+   ]
+  },
+  {
+   "latin": "Eurycleia",
+   "canonical": "欧律克勒亚",
+   "variants": [
+    "尤律克莉亚"
+   ]
+  },
+  {
+   "latin": "Eurydice",
+   "canonical": "欧律狄刻",
+   "variants": []
+  },
+  {
+   "latin": "Eurylochus",
+   "canonical": "欧律罗科斯",
+   "variants": []
+  },
+  {
+   "latin": "Eurymachus",
+   "canonical": "欧律马科斯",
+   "variants": [
+    "尤律马科斯"
+   ]
+  },
+  {
+   "latin": "Eurymedon",
+   "canonical": "欧律墨冬",
+   "variants": []
+  },
+  {
+   "latin": "Eurymedusa",
+   "canonical": "欧律墨杜萨",
+   "variants": []
+  },
+  {
+   "latin": "Eurymus",
+   "canonical": "欧律摩斯",
+   "variants": []
+  },
+  {
+   "latin": "Eurynome",
+   "canonical": "欧律诺墨",
+   "variants": []
+  },
+  {
+   "latin": "Eurynomus",
+   "canonical": "欧律诺摩斯",
+   "variants": []
+  },
+  {
+   "latin": "Eurypylus",
+   "canonical": "欧律皮洛斯",
+   "variants": []
+  },
+  {
+   "latin": "Eurystheus",
+   "canonical": "欧律斯透斯",
+   "variants": []
+  },
+  {
+   "latin": "Eurytus",
+   "canonical": "欧律托斯",
+   "variants": []
+  },
+  {
+   "latin": "Eussorus",
+   "canonical": "厄索罗斯",
+   "variants": []
+  },
+  {
+   "latin": "Eutresis",
+   "canonical": "欧忒瑞西斯",
+   "variants": []
+  },
+  {
+   "latin": "Evenus",
+   "canonical": "欧厄诺斯",
+   "variants": []
+  },
+  {
+   "latin": "Evippus",
+   "canonical": "厄维波斯",
+   "variants": []
+  },
+  {
+   "latin": "Gaea",
+   "canonical": "盖亚",
+   "variants": []
+  },
+  {
+   "latin": "Galatea",
+   "canonical": "伽拉忒亚",
+   "variants": []
+  },
+  {
+   "latin": "Ganymedes",
+   "canonical": "伽倪墨得斯",
+   "variants": []
+  },
+  {
+   "latin": "Gargarus",
+   "canonical": "伽尔伽罗斯",
+   "variants": []
+  },
+  {
+   "latin": "Geraestus",
+   "canonical": "革赖斯托斯",
+   "variants": []
+  },
+  {
+   "latin": "Glaphyrae",
+   "canonical": "格拉斐赖",
+   "variants": []
+  },
+  {
+   "latin": "Glauce",
+   "canonical": "格劳刻",
+   "variants": []
+  },
+  {
+   "latin": "Glaucus",
+   "canonical": "格劳科斯",
+   "variants": []
+  },
+  {
+   "latin": "Glisas",
+   "canonical": "格利萨斯",
+   "variants": []
+  },
+  {
+   "latin": "Gonoessa",
+   "canonical": "戈诺厄萨",
+   "variants": []
+  },
+  {
+   "latin": "Gorgon",
+   "canonical": "戈耳工",
+   "variants": []
+  },
+  {
+   "latin": "Gorgythion",
+   "canonical": "戈耳古提翁",
+   "variants": []
+  },
+  {
+   "latin": "Gortyn",
+   "canonical": "戈耳廷",
+   "variants": []
+  },
+  {
+   "latin": "Gortys",
+   "canonical": "戈耳廷",
+   "variants": []
+  },
+  {
+   "latin": "Gouneus",
+   "canonical": "归纽斯",
+   "variants": []
+  },
+  {
+   "latin": "Graces",
+   "canonical": "美惠女神",
+   "variants": []
+  },
+  {
+   "latin": "Graea",
+   "canonical": "格赖亚",
+   "variants": []
+  },
+  {
+   "latin": "Gygaean",
+   "canonical": "癸伽亚",
+   "variants": []
+  },
+  {
+   "latin": "Gyrae",
+   "canonical": "古赖",
+   "variants": []
+  },
+  {
+   "latin": "Gyrtius",
+   "canonical": "古尔提俄斯",
+   "variants": []
+  },
+  {
+   "latin": "Gyrtone",
+   "canonical": "基耳托涅",
+   "variants": []
+  },
+  {
+   "latin": "Hades",
+   "canonical": "哈得斯",
+   "variants": [
+    "哈迪斯",
+    "海德斯"
+   ]
+  },
+  {
+   "latin": "Haemon",
+   "canonical": "海蒙",
+   "variants": []
+  },
+  {
+   "latin": "Haliartus",
+   "canonical": "哈利阿尔托斯",
+   "variants": []
+  },
+  {
+   "latin": "Halie",
+   "canonical": "哈利厄",
+   "variants": []
+  },
+  {
+   "latin": "Halitherses",
+   "canonical": "哈利忒耳塞斯",
+   "variants": []
+  },
+  {
+   "latin": "Halius",
+   "canonical": "哈利奥斯",
+   "variants": []
+  },
+  {
+   "latin": "Halizones",
+   "canonical": "哈利宗人",
+   "variants": []
+  },
+  {
+   "latin": "Harma",
+   "canonical": "阿尔玛",
+   "variants": []
+  },
+  {
+   "latin": "Harmon",
+   "canonical": "哈耳蒙",
+   "variants": []
+  },
+  {
+   "latin": "Harpalion",
+   "canonical": "哈耳帕利翁",
+   "variants": []
+  },
+  {
+   "latin": "Harpy",
+   "canonical": "哈耳皮埃",
+   "variants": []
+  },
+  {
+   "latin": "Hebe",
+   "canonical": "赫柏",
+   "variants": []
+  },
+  {
+   "latin": "Hecabe",
+   "canonical": "赫卡柏",
+   "variants": []
+  },
+  {
+   "latin": "Hecamede",
+   "canonical": "赫卡墨得",
+   "variants": []
+  },
+  {
+   "latin": "Hector",
+   "canonical": "赫克托耳",
+   "variants": [
+    "赫克托尔"
+   ]
+  },
+  {
+   "latin": "Helen",
+   "canonical": "海伦",
+   "variants": [
+    "赫伦",
+    "海琳娜"
+   ]
+  },
+  {
+   "latin": "Helenus",
+   "canonical": "赫勒诺斯",
+   "variants": []
+  },
+  {
+   "latin": "Helicaon",
+   "canonical": "赫利卡翁",
+   "variants": []
+  },
+  {
+   "latin": "Helice",
+   "canonical": "赫利刻",
+   "variants": []
+  },
+  {
+   "latin": "Helios",
+   "canonical": "赫利俄斯",
+   "variants": [
+    "赫里俄斯"
+   ]
+  },
+  {
+   "latin": "Helius",
+   "canonical": "赫利俄斯",
+   "variants": []
+  },
+  {
+   "latin": "Hellas",
+   "canonical": "赫拉斯",
+   "variants": []
+  },
+  {
+   "latin": "Hellenes",
+   "canonical": "赫楞人",
+   "variants": []
+  },
+  {
+   "latin": "Hellespont",
+   "canonical": "赫勒斯滂",
+   "variants": []
+  },
+  {
+   "latin": "Helus",
+   "canonical": "赫洛斯",
+   "variants": []
+  },
+  {
+   "latin": "Hephaestus",
+   "canonical": "赫菲斯托斯",
+   "variants": [
+    "赫斐斯托斯",
+    "赫淮斯托斯",
+    "赫费斯托斯"
+   ]
+  },
+  {
+   "latin": "Hera",
+   "canonical": "赫拉",
+   "variants": [
+    "希拉",
+    "赫瑞"
+   ]
+  },
+  {
+   "latin": "Heracles",
+   "canonical": "赫拉克勒斯",
+   "variants": [
+    "赫剌克勒斯"
+   ]
+  },
+  {
+   "latin": "Hermes",
+   "canonical": "赫耳墨斯",
+   "variants": [
+    "赫尔墨斯",
+    "赫姆斯"
+   ]
+  },
+  {
+   "latin": "Hermione",
+   "canonical": "赫尔弥俄涅",
+   "variants": []
+  },
+  {
+   "latin": "Hermus",
+   "canonical": "赫耳摩斯",
+   "variants": []
+  },
+  {
+   "latin": "Hicetaon",
+   "canonical": "希凯塔翁",
+   "variants": [
+    "希刻泰翁"
+   ]
+  },
+  {
+   "latin": "Hippasus",
+   "canonical": "希帕索斯",
+   "variants": []
+  },
+  {
+   "latin": "Hippocoon",
+   "canonical": "希波科翁",
+   "variants": []
+  },
+  {
+   "latin": "Hippodameia",
+   "canonical": "希波达弥亚",
+   "variants": []
+  },
+  {
+   "latin": "Hippolochus",
+   "canonical": "希波洛科斯",
+   "variants": []
+  },
+  {
+   "latin": "Hippomachus",
+   "canonical": "希波马科斯",
+   "variants": []
+  },
+  {
+   "latin": "Hippotas",
+   "canonical": "希波忒斯",
+   "variants": []
+  },
+  {
+   "latin": "Hippothous",
+   "canonical": "希波托俄斯",
+   "variants": []
+  },
+  {
+   "latin": "Hippotion",
+   "canonical": "希波提翁",
+   "variants": []
+  },
+  {
+   "latin": "Hire",
+   "canonical": "希瑞",
+   "variants": []
+  },
+  {
+   "latin": "Histiaea",
+   "canonical": "伊斯提亚亚",
+   "variants": []
+  },
+  {
+   "latin": "Hyades",
+   "canonical": "毕星团",
+   "variants": []
+  },
+  {
+   "latin": "Hyampolis",
+   "canonical": "许安波利斯",
+   "variants": []
+  },
+  {
+   "latin": "Hyde",
+   "canonical": "许得",
+   "variants": []
+  },
+  {
+   "latin": "Hyle",
+   "canonical": "许勒",
+   "variants": []
+  },
+  {
+   "latin": "Hyllus",
+   "canonical": "许罗斯",
+   "variants": []
+  },
+  {
+   "latin": "Hypeiron",
+   "canonical": "海佩里昂",
+   "variants": []
+  },
+  {
+   "latin": "Hypereia",
+   "canonical": "许珀瑞亚",
+   "variants": []
+  },
+  {
+   "latin": "Hyperenor",
+   "canonical": "许佩瑞诺耳",
+   "variants": []
+  },
+  {
+   "latin": "Hyperesia",
+   "canonical": "许珀瑞西耶",
+   "variants": []
+  },
+  {
+   "latin": "Hyperion",
+   "canonical": "许珀里翁",
+   "variants": [
+    "许佩里翁"
+   ]
+  },
+  {
+   "latin": "Hypnos",
+   "canonical": "睡神",
+   "variants": []
+  },
+  {
+   "latin": "Hypsenor",
+   "canonical": "许普塞诺尔",
+   "variants": []
+  },
+  {
+   "latin": "Hypsipyle",
+   "canonical": "希波西皮勒",
+   "variants": []
+  },
+  {
+   "latin": "Hyria",
+   "canonical": "许里亚",
+   "variants": []
+  },
+  {
+   "latin": "Hyrmine",
+   "canonical": "许尔弥涅",
+   "variants": []
+  },
+  {
+   "latin": "Hyrtacus",
+   "canonical": "许尔塔科斯",
+   "variants": []
+  },
+  {
+   "latin": "Hyrtius",
+   "canonical": "许尔提俄斯",
+   "variants": []
+  },
+  {
+   "latin": "Iaera",
+   "canonical": "伊埃拉",
+   "variants": []
+  },
+  {
+   "latin": "Ialmenus",
+   "canonical": "伊阿尔墨诺斯",
+   "variants": []
+  },
+  {
+   "latin": "Ialysus",
+   "canonical": "伊阿利索斯",
+   "variants": []
+  },
+  {
+   "latin": "Iamenus",
+   "canonical": "伊阿墨诺斯",
+   "variants": []
+  },
+  {
+   "latin": "Ianassa",
+   "canonical": "伊阿那萨",
+   "variants": []
+  },
+  {
+   "latin": "Ianeira",
+   "canonical": "伊阿涅拉",
+   "variants": []
+  },
+  {
+   "latin": "Iapetus",
+   "canonical": "伊阿珀托斯",
+   "variants": []
+  },
+  {
+   "latin": "Iardanus",
+   "canonical": "伊阿耳达诺斯",
+   "variants": []
+  },
+  {
+   "latin": "Iasion",
+   "canonical": "伊阿西翁",
+   "variants": []
+  },
+  {
+   "latin": "Iasus",
+   "canonical": "伊阿索斯",
+   "variants": []
+  },
+  {
+   "latin": "Icarius",
+   "canonical": "伊卡里俄斯",
+   "variants": [
+    "伊卡利俄斯"
+   ]
+  },
+  {
+   "latin": "Ida",
+   "canonical": "伊达",
+   "variants": []
+  },
+  {
+   "latin": "Idaeus",
+   "canonical": "伊代俄斯",
+   "variants": [
+    "伊达俄斯"
+   ]
+  },
+  {
+   "latin": "Idas",
+   "canonical": "伊达斯",
+   "variants": []
+  },
+  {
+   "latin": "Idomeneus",
+   "canonical": "伊多墨纽斯",
+   "variants": []
+  },
+  {
+   "latin": "Ilean",
+   "canonical": "伊利昂的",
+   "variants": []
+  },
+  {
+   "latin": "Ilion",
+   "canonical": "伊利昂",
+   "variants": [
+    "伊里昂",
+    "伊利翁"
+   ]
+  },
+  {
+   "latin": "Ilioneus",
+   "canonical": "伊利俄纽斯",
+   "variants": []
+  },
+  {
+   "latin": "Ilios",
+   "canonical": "伊利昂",
+   "variants": []
+  },
+  {
+   "latin": "Ilium",
+   "canonical": "伊利昂",
+   "variants": []
+  },
+  {
+   "latin": "Ilius",
+   "canonical": "伊利昂",
+   "variants": []
+  },
+  {
+   "latin": "Ilus",
+   "canonical": "伊洛斯",
+   "variants": []
+  },
+  {
+   "latin": "Imbrasus",
+   "canonical": "伊姆布拉索斯",
+   "variants": []
+  },
+  {
+   "latin": "Imbrius",
+   "canonical": "因布里俄斯",
+   "variants": []
+  },
+  {
+   "latin": "Imbros",
+   "canonical": "因布罗斯",
+   "variants": []
+  },
+  {
+   "latin": "Ino",
+   "canonical": "伊诺",
+   "variants": []
+  },
+  {
+   "latin": "Iolcus",
+   "canonical": "伊俄尔科斯",
+   "variants": []
+  },
+  {
+   "latin": "Ipheus",
+   "canonical": "伊斐俄斯",
+   "variants": []
+  },
+  {
+   "latin": "Iphianassa",
+   "canonical": "伊菲阿娜萨",
+   "variants": []
+  },
+  {
+   "latin": "Iphicles",
+   "canonical": "伊菲克勒斯",
+   "variants": []
+  },
+  {
+   "latin": "Iphiclus",
+   "canonical": "伊菲克洛斯",
+   "variants": []
+  },
+  {
+   "latin": "Iphidamas",
+   "canonical": "伊菲达马斯",
+   "variants": []
+  },
+  {
+   "latin": "Iphimedeia",
+   "canonical": "伊菲墨得亚",
+   "variants": []
+  },
+  {
+   "latin": "Iphition",
+   "canonical": "伊菲提翁",
+   "variants": []
+  },
+  {
+   "latin": "Iphitus",
+   "canonical": "伊菲托斯",
+   "variants": []
+  },
+  {
+   "latin": "Iphthime",
+   "canonical": "伊佛提墨",
+   "variants": []
+  },
+  {
+   "latin": "Iris",
+   "canonical": "伊里斯",
+   "variants": [
+    "艾里斯"
+   ]
+  },
+  {
+   "latin": "Irus",
+   "canonical": "伊洛斯",
+   "variants": []
+  },
+  {
+   "latin": "Isander",
+   "canonical": "伊桑德罗斯",
+   "variants": []
+  },
+  {
+   "latin": "Ismarus",
+   "canonical": "伊斯马罗斯",
+   "variants": []
+  },
+  {
+   "latin": "Ithaca",
+   "canonical": "伊塔卡",
+   "variants": [
+    "伊萨卡",
+    "伊塔喀"
+   ]
+  },
+  {
+   "latin": "Ithaemenes",
+   "canonical": "伊泰墨涅斯",
+   "variants": []
+  },
+  {
+   "latin": "Ithome",
+   "canonical": "伊托墨",
+   "variants": []
+  },
+  {
+   "latin": "Iton",
+   "canonical": "伊同",
+   "variants": []
+  },
+  {
+   "latin": "Jason",
+   "canonical": "雅宋",
+   "variants": []
+  },
+  {
+   "latin": "Kilesium",
+   "canonical": "基勒西翁",
+   "variants": []
+  },
+  {
+   "latin": "Laas",
+   "canonical": "拉阿斯",
+   "variants": []
+  },
+  {
+   "latin": "Lacedaemon",
+   "canonical": "拉克代蒙",
+   "variants": [
+    "拉刻代蒙"
+   ]
+  },
+  {
+   "latin": "Laerces",
+   "canonical": "拉厄耳刻斯",
+   "variants": []
+  },
+  {
+   "latin": "Laertes",
+   "canonical": "拉厄耳忒斯",
+   "variants": [
+    "拉尔特斯",
+    "拉埃尔特斯"
+   ]
+  },
+  {
+   "latin": "Laestrygonians",
+   "canonical": "莱斯特律戈涅斯人",
+   "variants": []
+  },
+  {
+   "latin": "Lampetie",
+   "canonical": "兰珀提厄",
+   "variants": []
+  },
+  {
+   "latin": "Lampus",
+   "canonical": "兰波斯",
+   "variants": []
+  },
+  {
+   "latin": "Lamus",
+   "canonical": "兰摩斯",
+   "variants": []
+  },
+  {
+   "latin": "Laodamas",
+   "canonical": "拉俄达马斯",
+   "variants": []
+  },
+  {
+   "latin": "Laodameia",
+   "canonical": "拉奥达墨娅",
+   "variants": []
+  },
+  {
+   "latin": "Laodice",
+   "canonical": "劳狄刻",
+   "variants": []
+  },
+  {
+   "latin": "Laodocus",
+   "canonical": "拉俄多科斯",
+   "variants": []
+  },
+  {
+   "latin": "Laogonus",
+   "canonical": "拉俄戈诺斯",
+   "variants": []
+  },
+  {
+   "latin": "Laomedon",
+   "canonical": "拉俄墨冬",
+   "variants": []
+  },
+  {
+   "latin": "Laothoe",
+   "canonical": "拉俄托厄",
+   "variants": []
+  },
+  {
+   "latin": "Lapiths",
+   "canonical": "拉庇泰人",
+   "variants": []
+  },
+  {
+   "latin": "Larisa",
+   "canonical": "拉里萨",
+   "variants": []
+  },
+  {
+   "latin": "Larissa",
+   "canonical": "拉里萨",
+   "variants": []
+  },
+  {
+   "latin": "Lede",
+   "canonical": "勒达",
+   "variants": []
+  },
+  {
+   "latin": "Leitus",
+   "canonical": "勒伊托斯",
+   "variants": []
+  },
+  {
+   "latin": "Leleges",
+   "canonical": "勒勒格斯",
+   "variants": []
+  },
+  {
+   "latin": "Lemnos",
+   "canonical": "利姆诺斯",
+   "variants": []
+  },
+  {
+   "latin": "Leocritus",
+   "canonical": "勒俄克里托斯",
+   "variants": []
+  },
+  {
+   "latin": "Leonteus",
+   "canonical": "勒翁透斯",
+   "variants": []
+  },
+  {
+   "latin": "Lesbos",
+   "canonical": "莱斯博斯",
+   "variants": [
+    "莱斯玻斯",
+    "莱斯博斯岛"
+   ]
+  },
+  {
+   "latin": "Lethus",
+   "canonical": "勒托斯",
+   "variants": []
+  },
+  {
+   "latin": "Leto",
+   "canonical": "勒托",
+   "variants": [
+    "莱托",
+    "蕾托"
+   ]
+  },
+  {
+   "latin": "Leucothea",
+   "canonical": "琉科忒亚",
+   "variants": []
+  },
+  {
+   "latin": "Licymnius",
+   "canonical": "利库姆尼俄斯",
+   "variants": []
+  },
+  {
+   "latin": "Lilaea",
+   "canonical": "利莱亚",
+   "variants": []
+  },
+  {
+   "latin": "Limnoreia",
+   "canonical": "林诺瑞亚",
+   "variants": []
+  },
+  {
+   "latin": "Lindos",
+   "canonical": "林多斯",
+   "variants": []
+  },
+  {
+   "latin": "Linos",
+   "canonical": "利诺斯",
+   "variants": []
+  },
+  {
+   "latin": "Locrians",
+   "canonical": "洛克里斯人",
+   "variants": []
+  },
+  {
+   "latin": "Locris",
+   "canonical": "洛克里斯",
+   "variants": []
+  },
+  {
+   "latin": "Lotus-eaters",
+   "canonical": "洛托法戈伊人",
+   "variants": []
+  },
+  {
+   "latin": "Lycaon",
+   "canonical": "吕卡翁",
+   "variants": []
+  },
+  {
+   "latin": "Lycastus",
+   "canonical": "吕卡斯托斯",
+   "variants": []
+  },
+  {
+   "latin": "Lycia",
+   "canonical": "吕喀亚",
+   "variants": []
+  },
+  {
+   "latin": "Lyco",
+   "canonical": "吕孔",
+   "variants": []
+  },
+  {
+   "latin": "Lycomedes",
+   "canonical": "吕科墨得斯",
+   "variants": []
+  },
+  {
+   "latin": "Lycophontes",
+   "canonical": "吕科丰忒斯",
+   "variants": []
+  },
+  {
+   "latin": "Lycophron",
+   "canonical": "吕科弗戎",
+   "variants": []
+  },
+  {
+   "latin": "Lyctus",
+   "canonical": "吕克托斯",
+   "variants": []
+  },
+  {
+   "latin": "Lycurgus",
+   "canonical": "吕库耳戈斯",
+   "variants": []
+  },
+  {
+   "latin": "Lyrnessus",
+   "canonical": "吕耳涅索斯",
+   "variants": []
+  },
+  {
+   "latin": "Macar",
+   "canonical": "马卡尔",
+   "variants": []
+  },
+  {
+   "latin": "Machaon",
+   "canonical": "马卡翁",
+   "variants": []
+  },
+  {
+   "latin": "Maeander",
+   "canonical": "迈安德洛斯",
+   "variants": []
+  },
+  {
+   "latin": "Maemalus",
+   "canonical": "迈马罗斯",
+   "variants": []
+  },
+  {
+   "latin": "Maeon",
+   "canonical": "麦翁",
+   "variants": []
+  },
+  {
+   "latin": "Maeonia",
+   "canonical": "迈俄尼亚",
+   "variants": []
+  },
+  {
+   "latin": "Maeonians",
+   "canonical": "迈俄尼亚人",
+   "variants": []
+  },
+  {
+   "latin": "Maera",
+   "canonical": "迈拉",
+   "variants": []
+  },
+  {
+   "latin": "Magnetes",
+   "canonical": "马格涅特斯人",
+   "variants": []
+  },
+  {
+   "latin": "Malea",
+   "canonical": "马勒亚",
+   "variants": []
+  },
+  {
+   "latin": "Mantineia",
+   "canonical": "曼提涅亚",
+   "variants": []
+  },
+  {
+   "latin": "Marathon",
+   "canonical": "马拉松",
+   "variants": []
+  },
+  {
+   "latin": "Maris",
+   "canonical": "玛里斯",
+   "variants": []
+  },
+  {
+   "latin": "Maro",
+   "canonical": "马戎",
+   "variants": []
+  },
+  {
+   "latin": "Marpessa",
+   "canonical": "玛耳珀萨",
+   "variants": []
+  },
+  {
+   "latin": "Mases",
+   "canonical": "玛西斯",
+   "variants": []
+  },
+  {
+   "latin": "Mastor",
+   "canonical": "马斯特尔",
+   "variants": []
+  },
+  {
+   "latin": "Mecisteus",
+   "canonical": "墨喀斯透斯",
+   "variants": []
+  },
+  {
+   "latin": "Medeon",
+   "canonical": "墨德翁",
+   "variants": []
+  },
+  {
+   "latin": "Medesicaste",
+   "canonical": "墨得西卡斯忒",
+   "variants": []
+  },
+  {
+   "latin": "Medon",
+   "canonical": "墨冬",
+   "variants": []
+  },
+  {
+   "latin": "Megapenthes",
+   "canonical": "墨伽彭忒斯",
+   "variants": []
+  },
+  {
+   "latin": "Megara",
+   "canonical": "墨伽拉",
+   "variants": []
+  },
+  {
+   "latin": "Meges",
+   "canonical": "墨格索斯",
+   "variants": [
+    "墨革斯"
+   ]
+  },
+  {
+   "latin": "Melanippus",
+   "canonical": "墨拉尼波斯",
+   "variants": []
+  },
+  {
+   "latin": "Melanthius",
+   "canonical": "墨兰提俄斯",
+   "variants": []
+  },
+  {
+   "latin": "Meleager",
+   "canonical": "墨勒阿格罗斯",
+   "variants": []
+  },
+  {
+   "latin": "Meliboea",
+   "canonical": "墨利柏亚",
+   "variants": []
+  },
+  {
+   "latin": "Melite",
+   "canonical": "墨利忒",
+   "variants": []
+  },
+  {
+   "latin": "Memnon",
+   "canonical": "门农",
+   "variants": []
+  },
+  {
+   "latin": "Menelaus",
+   "canonical": "墨涅拉俄斯",
+   "variants": [
+    "梅涅劳斯",
+    "梅涅拉俄斯"
+   ]
+  },
+  {
+   "latin": "Menesthes",
+   "canonical": "墨涅斯透斯",
+   "variants": []
+  },
+  {
+   "latin": "Menestheus",
+   "canonical": "墨涅斯透斯",
+   "variants": []
+  },
+  {
+   "latin": "Menesthius",
+   "canonical": "墨涅斯提乌斯",
+   "variants": []
+  },
+  {
+   "latin": "Menoetius",
+   "canonical": "墨诺提俄斯",
+   "variants": []
+  },
+  {
+   "latin": "Mentes",
+   "canonical": "门特斯",
+   "variants": [
+    "蒙特斯"
+   ]
+  },
+  {
+   "latin": "Mentor",
+   "canonical": "门托耳",
+   "variants": []
+  },
+  {
+   "latin": "Meriones",
+   "canonical": "墨里俄涅斯",
+   "variants": [
+    "墨里奥涅斯"
+   ]
+  },
+  {
+   "latin": "Mermerus",
+   "canonical": "墨耳墨罗斯",
+   "variants": [
+    "默耳墨罗斯"
+   ]
+  },
+  {
+   "latin": "Merops",
+   "canonical": "墨罗普斯",
+   "variants": []
+  },
+  {
+   "latin": "Messe",
+   "canonical": "墨萨",
+   "variants": []
+  },
+  {
+   "latin": "Messeis",
+   "canonical": "梅萨伊斯",
+   "variants": []
+  },
+  {
+   "latin": "Mesthles",
+   "canonical": "墨斯特勒斯",
+   "variants": []
+  },
+  {
+   "latin": "Mestor",
+   "canonical": "墨斯托尔",
+   "variants": []
+  },
+  {
+   "latin": "Methone",
+   "canonical": "墨托涅",
+   "variants": []
+  },
+  {
+   "latin": "Mideia",
+   "canonical": "弥德亚",
+   "variants": []
+  },
+  {
+   "latin": "Miletus(Crete)",
+   "canonical": "米勒托斯",
+   "variants": []
+  },
+  {
+   "latin": "Miletus(Ionia)",
+   "canonical": "米利都",
+   "variants": []
+  },
+  {
+   "latin": "Mimas",
+   "canonical": "弥马斯",
+   "variants": []
+  },
+  {
+   "latin": "Minos",
+   "canonical": "弥诺斯",
+   "variants": []
+  },
+  {
+   "latin": "Minyans",
+   "canonical": "弥尼人",
+   "variants": []
+  },
+  {
+   "latin": "Mnesus",
+   "canonical": "姆涅索斯",
+   "variants": []
+  },
+  {
+   "latin": "Moliones",
+   "canonical": "摩利俄涅斯",
+   "variants": []
+  },
+  {
+   "latin": "Molus",
+   "canonical": "摩洛斯",
+   "variants": []
+  },
+  {
+   "latin": "Moly",
+   "canonical": "摩吕",
+   "variants": []
+  },
+  {
+   "latin": "Morys",
+   "canonical": "摩里斯",
+   "variants": []
+  },
+  {
+   "latin": "Mulius",
+   "canonical": "穆利俄斯",
+   "variants": []
+  },
+  {
+   "latin": "Musa",
+   "canonical": "缪斯",
+   "variants": []
+  },
+  {
+   "latin": "Muse",
+   "canonical": "缪斯",
+   "variants": [
+    "谬斯"
+   ]
+  },
+  {
+   "latin": "Mycale",
+   "canonical": "弥卡勒",
+   "variants": []
+  },
+  {
+   "latin": "Mycalessus",
+   "canonical": "密卡勒斯索斯",
+   "variants": []
+  },
+  {
+   "latin": "Mycenae",
+   "canonical": "迈锡尼",
+   "variants": []
+  },
+  {
+   "latin": "Mycene",
+   "canonical": "密刻奈",
+   "variants": []
+  },
+  {
+   "latin": "Mydon",
+   "canonical": "弥冬",
+   "variants": []
+  },
+  {
+   "latin": "Mygdon",
+   "canonical": "密格冬",
+   "variants": []
+  },
+  {
+   "latin": "Mynes",
+   "canonical": "弥涅斯",
+   "variants": [
+    "密涅斯"
+   ]
+  },
+  {
+   "latin": "Myrine",
+   "canonical": "弥里涅",
+   "variants": []
+  },
+  {
+   "latin": "Myrmidons",
+   "canonical": "弥耳弥多涅斯人",
+   "variants": []
+  },
+  {
+   "latin": "Myrsinus",
+   "canonical": "弥尔西诺斯",
+   "variants": []
+  },
+  {
+   "latin": "Mysians",
+   "canonical": "弥西亚人",
+   "variants": []
+  },
+  {
+   "latin": "Naiads",
+   "canonical": "水仙女",
+   "variants": []
+  },
+  {
+   "latin": "Nastes",
+   "canonical": "纳斯特斯",
+   "variants": []
+  },
+  {
+   "latin": "Naubolus",
+   "canonical": "瑙玻洛斯",
+   "variants": []
+  },
+  {
+   "latin": "Nausicaa",
+   "canonical": "瑙西卡娅",
+   "variants": []
+  },
+  {
+   "latin": "Nausithous",
+   "canonical": "瑙西托俄斯",
+   "variants": []
+  },
+  {
+   "latin": "Nauteus",
+   "canonical": "瑙透斯",
+   "variants": []
+  },
+  {
+   "latin": "Neaera",
+   "canonical": "涅埃拉",
+   "variants": []
+  },
+  {
+   "latin": "Neion",
+   "canonical": "涅翁",
+   "variants": []
+  },
+  {
+   "latin": "Neleus",
+   "canonical": "涅琉斯",
+   "variants": []
+  },
+  {
+   "latin": "Nemertes",
+   "canonical": "涅墨耳忒斯",
+   "variants": []
+  },
+  {
+   "latin": "Neoptolemus",
+   "canonical": "涅俄普托勒摩斯",
+   "variants": []
+  },
+  {
+   "latin": "Nereus",
+   "canonical": "涅柔斯",
+   "variants": []
+  },
+  {
+   "latin": "Neriton",
+   "canonical": "涅里同",
+   "variants": []
+  },
+  {
+   "latin": "Neritum",
+   "canonical": "涅里同",
+   "variants": []
+  },
+  {
+   "latin": "Nesaea",
+   "canonical": "涅萨亚",
+   "variants": []
+  },
+  {
+   "latin": "Nestor",
+   "canonical": "涅斯托尔",
+   "variants": [
+    "内斯特",
+    "奈斯托尔"
+   ]
+  },
+  {
+   "latin": "Niobe",
+   "canonical": "尼俄柏",
+   "variants": []
+  },
+  {
+   "latin": "Nireus",
+   "canonical": "尼柔斯",
+   "variants": []
+  },
+  {
+   "latin": "Nisa",
+   "canonical": "尼萨",
+   "variants": []
+  },
+  {
+   "latin": "Nisyrus",
+   "canonical": "尼叙罗斯",
+   "variants": []
+  },
+  {
+   "latin": "Noemon",
+   "canonical": "诺厄蒙",
+   "variants": []
+  },
+  {
+   "latin": "Noman",
+   "canonical": "没有人",
+   "variants": []
+  },
+  {
+   "latin": "Nomion",
+   "canonical": "诺弥翁",
+   "variants": []
+  },
+  {
+   "latin": "Nosmon",
+   "canonical": "诺斯蒙",
+   "variants": []
+  },
+  {
+   "latin": "Nysa",
+   "canonical": "倪萨山",
+   "variants": []
+  },
+  {
+   "latin": "Ocalea",
+   "canonical": "俄卡勒亚",
+   "variants": []
+  },
+  {
+   "latin": "Oceanus",
+   "canonical": "奥刻阿诺斯",
+   "variants": []
+  },
+  {
+   "latin": "Ochesius",
+   "canonical": "俄刻西俄斯",
+   "variants": []
+  },
+  {
+   "latin": "Ocyalus",
+   "canonical": "俄库阿洛斯",
+   "variants": []
+  },
+  {
+   "latin": "Odius",
+   "canonical": "俄狄俄斯",
+   "variants": []
+  },
+  {
+   "latin": "Odysseus",
+   "canonical": "奥德修斯",
+   "variants": [
+    "尤利西斯",
+    "奥德塞乌斯"
+   ]
+  },
+  {
+   "latin": "Oechalia",
+   "canonical": "俄卡利亚",
+   "variants": []
+  },
+  {
+   "latin": "Oedipus",
+   "canonical": "俄狄浦斯",
+   "variants": []
+  },
+  {
+   "latin": "Oeneus",
+   "canonical": "俄纽斯",
+   "variants": []
+  },
+  {
+   "latin": "Oenomaus",
+   "canonical": "俄诺马俄斯",
+   "variants": []
+  },
+  {
+   "latin": "Oenops",
+   "canonical": "俄诺普斯",
+   "variants": []
+  },
+  {
+   "latin": "Oetylus",
+   "canonical": "俄提洛斯",
+   "variants": []
+  },
+  {
+   "latin": "Ogygia",
+   "canonical": "俄古癸亚",
+   "variants": [
+    "奥古癸亚",
+    "俄古吉亚"
+   ]
+  },
+  {
+   "latin": "Oileus",
+   "canonical": "俄伊琉斯",
+   "variants": []
+  },
+  {
+   "latin": "Olen",
+   "canonical": "俄楞",
+   "variants": []
+  },
+  {
+   "latin": "Olenus",
+   "canonical": "俄勒诺斯",
+   "variants": []
+  },
+  {
+   "latin": "Olizon",
+   "canonical": "俄利宗",
+   "variants": []
+  },
+  {
+   "latin": "Olosson",
+   "canonical": "俄罗索斯",
+   "variants": []
+  },
+  {
+   "latin": "Olympus",
+   "canonical": "奥林波斯",
+   "variants": []
+  },
+  {
+   "latin": "Onchestus",
+   "canonical": "翁刻斯托斯",
+   "variants": []
+  },
+  {
+   "latin": "Onetor",
+   "canonical": "奥涅托耳",
+   "variants": []
+  },
+  {
+   "latin": "Ophelestes",
+   "canonical": "奥斐莱斯特斯",
+   "variants": []
+  },
+  {
+   "latin": "Opheltius",
+   "canonical": "俄斐尔提俄斯",
+   "variants": []
+  },
+  {
+   "latin": "Opoeis",
+   "canonical": "俄波伊斯",
+   "variants": []
+  },
+  {
+   "latin": "Ops",
+   "canonical": "俄普斯",
+   "variants": []
+  },
+  {
+   "latin": "Opus",
+   "canonical": "俄波斯",
+   "variants": []
+  },
+  {
+   "latin": "Orchomenus",
+   "canonical": "俄耳科墨诺斯",
+   "variants": []
+  },
+  {
+   "latin": "Oresbius",
+   "canonical": "俄瑞斯比俄斯",
+   "variants": []
+  },
+  {
+   "latin": "Orestes",
+   "canonical": "俄瑞斯忒斯",
+   "variants": [
+    "奥瑞斯忒斯",
+    "俄雷斯特斯"
+   ]
+  },
+  {
+   "latin": "Orion",
+   "canonical": "俄里翁",
+   "variants": []
+  },
+  {
+   "latin": "Orithyia",
+   "canonical": "俄里提亚",
+   "variants": []
+  },
+  {
+   "latin": "Ormenius",
+   "canonical": "俄耳墨尼俄斯",
+   "variants": []
+  },
+  {
+   "latin": "Ormenus",
+   "canonical": "俄耳墨洛斯",
+   "variants": []
+  },
+  {
+   "latin": "Orneiae",
+   "canonical": "俄耳涅埃",
+   "variants": []
+  },
+  {
+   "latin": "Orsilochus",
+   "canonical": "俄耳西洛科斯",
+   "variants": []
+  },
+  {
+   "latin": "Orthaeus",
+   "canonical": "俄耳泰俄斯",
+   "variants": []
+  },
+  {
+   "latin": "Orthe",
+   "canonical": "俄耳透",
+   "variants": []
+  },
+  {
+   "latin": "Ortilochus",
+   "canonical": "俄耳提罗科斯",
+   "variants": []
+  },
+  {
+   "latin": "Ortygia",
+   "canonical": "俄耳堤癸亚",
+   "variants": []
+  },
+  {
+   "latin": "Ossa",
+   "canonical": "俄萨",
+   "variants": []
+  },
+  {
+   "latin": "Othryoneus",
+   "canonical": "俄特律俄纽斯",
+   "variants": []
+  },
+  {
+   "latin": "Otreus",
+   "canonical": "俄特柔斯",
+   "variants": []
+  },
+  {
+   "latin": "Otrynteus",
+   "canonical": "俄特律恩透斯",
+   "variants": []
+  },
+  {
+   "latin": "Otus",
+   "canonical": "俄托斯",
+   "variants": []
+  },
+  {
+   "latin": "Paeon",
+   "canonical": "佩安",
+   "variants": []
+  },
+  {
+   "latin": "Paeonia",
+   "canonical": "派俄尼亚",
+   "variants": []
+  },
+  {
+   "latin": "Paeonians",
+   "canonical": "派俄尼亚人",
+   "variants": []
+  },
+  {
+   "latin": "Paesus",
+   "canonical": "佩索斯",
+   "variants": []
+  },
+  {
+   "latin": "Pallas",
+   "canonical": "帕拉斯",
+   "variants": []
+  },
+  {
+   "latin": "Palmy",
+   "canonical": "帕尔弥斯",
+   "variants": []
+  },
+  {
+   "latin": "Pammon",
+   "canonical": "帕蒙",
+   "variants": []
+  },
+  {
+   "latin": "Pandarus",
+   "canonical": "潘达罗斯",
+   "variants": []
+  },
+  {
+   "latin": "Pandion",
+   "canonical": "潘狄翁",
+   "variants": []
+  },
+  {
+   "latin": "Panopeus",
+   "canonical": "帕诺珀乌斯",
+   "variants": []
+  },
+  {
+   "latin": "Panthous",
+   "canonical": "潘托俄斯",
+   "variants": [
+    "潘托斯"
+   ]
+  },
+  {
+   "latin": "Paphlagonians",
+   "canonical": "帕佛拉戈尼亚人",
+   "variants": []
+  },
+  {
+   "latin": "Paphos",
+   "canonical": "帕福斯",
+   "variants": []
+  },
+  {
+   "latin": "Paris",
+   "canonical": "帕里斯",
+   "variants": [
+    "巴黎斯"
+   ]
+  },
+  {
+   "latin": "Parrhasia",
+   "canonical": "帕尔拉西亚",
+   "variants": []
+  },
+  {
+   "latin": "Parthenius",
+   "canonical": "帕耳忒尼俄斯",
+   "variants": []
+  },
+  {
+   "latin": "Pasithea",
+   "canonical": "帕西忒亚",
+   "variants": []
+  },
+  {
+   "latin": "Patroclus",
+   "canonical": "帕特洛克罗斯",
+   "variants": [
+    "帕特洛扣斯",
+    "帕特罗克洛斯"
+   ]
+  },
+  {
+   "latin": "Pedaeum",
+   "canonical": "佩代翁",
+   "variants": []
+  },
+  {
+   "latin": "Pedaeus",
+   "canonical": "佩代俄斯",
+   "variants": []
+  },
+  {
+   "latin": "Pedasus",
+   "canonical": "佩达索斯",
+   "variants": []
+  },
+  {
+   "latin": "Peires",
+   "canonical": "佩瑞斯",
+   "variants": []
+  },
+  {
+   "latin": "Peirithous",
+   "canonical": "珀里托俄斯",
+   "variants": []
+  },
+  {
+   "latin": "Peiros",
+   "canonical": "彼罗斯",
+   "variants": []
+  },
+  {
+   "latin": "Peirous",
+   "canonical": "珀伊罗斯",
+   "variants": []
+  },
+  {
+   "latin": "Peisander",
+   "canonical": "佩珊德罗斯",
+   "variants": []
+  },
+  {
+   "latin": "Peisenor",
+   "canonical": "佩塞诺耳",
+   "variants": [
+    "佩塞诺尔"
+   ]
+  },
+  {
+   "latin": "Peisistratus",
+   "canonical": "佩西斯特拉托斯",
+   "variants": []
+  },
+  {
+   "latin": "Pelagon",
+   "canonical": "佩拉贡",
+   "variants": []
+  },
+  {
+   "latin": "Pelasgian",
+   "canonical": "佩拉斯戈斯",
+   "variants": []
+  },
+  {
+   "latin": "Pelasgian Argos",
+   "canonical": "珀拉斯癸斯的阿尔戈斯",
+   "variants": []
+  },
+  {
+   "latin": "Pelasgian Lethus",
+   "canonical": "佩拉斯戈斯人勒托斯",
+   "variants": []
+  },
+  {
+   "latin": "Pelegon",
+   "canonical": "佩勒贡",
+   "variants": []
+  },
+  {
+   "latin": "Peleus",
+   "canonical": "佩琉斯",
+   "variants": [
+    "珀琉斯",
+    "沛琉斯"
+   ]
+  },
+  {
+   "latin": "Pelian",
+   "canonical": "珀利翁山的",
+   "variants": []
+  },
+  {
+   "latin": "Pelias",
+   "canonical": "珀利阿斯",
+   "variants": []
+  },
+  {
+   "latin": "Pelion",
+   "canonical": "珀利翁",
+   "variants": []
+  },
+  {
+   "latin": "Pelium",
+   "canonical": "珀利翁",
+   "variants": []
+  },
+  {
+   "latin": "Pellene",
+   "canonical": "珀勒涅",
+   "variants": []
+  },
+  {
+   "latin": "Pelops",
+   "canonical": "珀罗普斯",
+   "variants": []
+  },
+  {
+   "latin": "Peneius",
+   "canonical": "珀涅俄斯",
+   "variants": []
+  },
+  {
+   "latin": "Peneleos",
+   "canonical": "佩涅勒俄斯",
+   "variants": []
+  },
+  {
+   "latin": "Penelope",
+   "canonical": "珀涅罗珀",
+   "variants": [
+    "佩涅洛佩",
+    "珀涅洛佩"
+   ]
+  },
+  {
+   "latin": "Peraebi",
+   "canonical": "珀赖比人",
+   "variants": []
+  },
+  {
+   "latin": "Percote",
+   "canonical": "珀耳科忒",
+   "variants": []
+  },
+  {
+   "latin": "Pereia",
+   "canonical": "珀瑞亚",
+   "variants": []
+  },
+  {
+   "latin": "Pergamus",
+   "canonical": "佩耳伽摩斯",
+   "variants": []
+  },
+  {
+   "latin": "Pergasus",
+   "canonical": "佩耳加索斯",
+   "variants": []
+  },
+  {
+   "latin": "Periboea",
+   "canonical": "佩里波亚",
+   "variants": []
+  },
+  {
+   "latin": "Periclymenus",
+   "canonical": "珀里克吕墨诺斯",
+   "variants": []
+  },
+  {
+   "latin": "Perieres",
+   "canonical": "佩里厄瑞斯",
+   "variants": []
+  },
+  {
+   "latin": "Perimedes",
+   "canonical": "佩里墨得斯",
+   "variants": []
+  },
+  {
+   "latin": "Periphas",
+   "canonical": "佩里法斯",
+   "variants": []
+  },
+  {
+   "latin": "Periphetes",
+   "canonical": "佩里斐忒斯",
+   "variants": []
+  },
+  {
+   "latin": "Periphlegethon",
+   "canonical": "皮里佛勒革同",
+   "variants": []
+  },
+  {
+   "latin": "Pero",
+   "canonical": "珀罗",
+   "variants": []
+  },
+  {
+   "latin": "Peroiboea",
+   "canonical": "佩里波亚",
+   "variants": []
+  },
+  {
+   "latin": "Perse",
+   "canonical": "珀耳塞",
+   "variants": []
+  },
+  {
+   "latin": "Persephone",
+   "canonical": "珀耳塞福涅",
+   "variants": []
+  },
+  {
+   "latin": "Perseus",
+   "canonical": "佩耳修斯",
+   "variants": []
+  },
+  {
+   "latin": "Peteon",
+   "canonical": "珀忒翁",
+   "variants": []
+  },
+  {
+   "latin": "Peteos",
+   "canonical": "珀忒俄斯",
+   "variants": []
+  },
+  {
+   "latin": "Phaeacians",
+   "canonical": "淮阿喀亚人",
+   "variants": []
+  },
+  {
+   "latin": "Phaedra",
+   "canonical": "准德拉",
+   "variants": []
+  },
+  {
+   "latin": "Phaenops",
+   "canonical": "法厄诺普斯",
+   "variants": []
+  },
+  {
+   "latin": "Phaestus",
+   "canonical": "斐斯托斯",
+   "variants": []
+  },
+  {
+   "latin": "Phaethusa",
+   "canonical": "法厄图萨",
+   "variants": []
+  },
+  {
+   "latin": "Phalces",
+   "canonical": "法尔刻斯",
+   "variants": []
+  },
+  {
+   "latin": "Pharis",
+   "canonical": "法里斯",
+   "variants": []
+  },
+  {
+   "latin": "Pharos",
+   "canonical": "法罗斯",
+   "variants": []
+  },
+  {
+   "latin": "Phegeus",
+   "canonical": "斐革乌斯",
+   "variants": []
+  },
+  {
+   "latin": "Pheia",
+   "canonical": "斐亚",
+   "variants": []
+  },
+  {
+   "latin": "Pheidippus",
+   "canonical": "斐狄普斯",
+   "variants": []
+  },
+  {
+   "latin": "Phemius",
+   "canonical": "费米俄斯",
+   "variants": [
+    "菲米俄斯",
+    "佩米俄斯"
+   ]
+  },
+  {
+   "latin": "Pheneos",
+   "canonical": "斐纽斯",
+   "variants": []
+  },
+  {
+   "latin": "Pherae",
+   "canonical": "斐赖",
+   "variants": []
+  },
+  {
+   "latin": "Phereclus",
+   "canonical": "斐瑞克洛斯",
+   "variants": []
+  },
+  {
+   "latin": "Pheres",
+   "canonical": "斐瑞斯",
+   "variants": []
+  },
+  {
+   "latin": "Pherusa",
+   "canonical": "斐鲁萨",
+   "variants": []
+  },
+  {
+   "latin": "Philetor",
+   "canonical": "菲勒托耳",
+   "variants": []
+  },
+  {
+   "latin": "Philoctetes",
+   "canonical": "菲罗克忒忒斯",
+   "variants": []
+  },
+  {
+   "latin": "Philomeleides",
+   "canonical": "菲洛墨勒伊德斯",
+   "variants": []
+  },
+  {
+   "latin": "Phocians",
+   "canonical": "佛基斯人",
+   "variants": [
+    "斐诺斯人"
+   ]
+  },
+  {
+   "latin": "Phocis",
+   "canonical": "佛基斯",
+   "variants": []
+  },
+  {
+   "latin": "Phoenicians",
+   "canonical": "腓尼基人",
+   "variants": []
+  },
+  {
+   "latin": "Phoenix",
+   "canonical": "福尼克斯",
+   "variants": [
+    "菲尼克斯"
+   ]
+  },
+  {
+   "latin": "Phorcys",
+   "canonical": "福耳库斯",
+   "variants": [
+    "福尔基斯"
+   ]
+  },
+  {
+   "latin": "Phradmon",
+   "canonical": "普刺德墨诺斯",
+   "variants": []
+  },
+  {
+   "latin": "Phronius",
+   "canonical": "弗洛尼俄斯",
+   "variants": []
+  },
+  {
+   "latin": "Phrontis",
+   "canonical": "弗戎提斯",
+   "variants": []
+  },
+  {
+   "latin": "Phrygia",
+   "canonical": "佛律癸亚",
+   "variants": []
+  },
+  {
+   "latin": "Phrygians",
+   "canonical": "佛律癸亚人",
+   "variants": []
+  },
+  {
+   "latin": "Phthia",
+   "canonical": "佛提亚",
+   "variants": []
+  },
+  {
+   "latin": "Phthires",
+   "canonical": "佛提瑞",
+   "variants": []
+  },
+  {
+   "latin": "Phylace",
+   "canonical": "菲拉刻",
+   "variants": [
+    "佛拉刻"
+   ]
+  },
+  {
+   "latin": "Phylacus",
+   "canonical": "斐拉科斯",
+   "variants": []
+  },
+  {
+   "latin": "Phylas",
+   "canonical": "斐拉斯",
+   "variants": []
+  },
+  {
+   "latin": "Phyleus",
+   "canonical": "斐琉斯",
+   "variants": [
+    "菲琉斯"
+   ]
+  },
+  {
+   "latin": "Phylo",
+   "canonical": "菲罗",
+   "variants": []
+  },
+  {
+   "latin": "Phylomedusa",
+   "canonical": "许洛墨杜萨",
+   "variants": []
+  },
+  {
+   "latin": "Pidytes",
+   "canonical": "皮德托斯",
+   "variants": []
+  },
+  {
+   "latin": "Pieria",
+   "canonical": "皮厄里亚",
+   "variants": []
+  },
+  {
+   "latin": "Pittheus",
+   "canonical": "庇透斯",
+   "variants": []
+  },
+  {
+   "latin": "Pityeia",
+   "canonical": "皮提耶亚",
+   "variants": []
+  },
+  {
+   "latin": "Placus",
+   "canonical": "普拉科斯",
+   "variants": []
+  },
+  {
+   "latin": "Planctae",
+   "canonical": "普拉恩克泰",
+   "variants": []
+  },
+  {
+   "latin": "Plataea",
+   "canonical": "普拉塔亚",
+   "variants": []
+  },
+  {
+   "latin": "Pleiades",
+   "canonical": "昴星团",
+   "variants": []
+  },
+  {
+   "latin": "Pleiads",
+   "canonical": "昴星",
+   "variants": []
+  },
+  {
+   "latin": "Pleuron",
+   "canonical": "普勒荣",
+   "variants": []
+  },
+  {
+   "latin": "Podaleirius",
+   "canonical": "波达勒里俄斯",
+   "variants": []
+  },
+  {
+   "latin": "Podarces",
+   "canonical": "波达耳刻斯",
+   "variants": []
+  },
+  {
+   "latin": "Podarge",
+   "canonical": "波达耳革",
+   "variants": []
+  },
+  {
+   "latin": "Podargus",
+   "canonical": "波达尔戈斯",
+   "variants": []
+  },
+  {
+   "latin": "Podes",
+   "canonical": "波得斯",
+   "variants": []
+  },
+  {
+   "latin": "Poias",
+   "canonical": "波伊阿斯",
+   "variants": []
+  },
+  {
+   "latin": "Polites",
+   "canonical": "波利忒斯",
+   "variants": []
+  },
+  {
+   "latin": "Polyaemon",
+   "canonical": "波利埃蒙",
+   "variants": []
+  },
+  {
+   "latin": "Polybus",
+   "canonical": "波吕玻斯",
+   "variants": []
+  },
+  {
+   "latin": "Polycaste",
+   "canonical": "波吕卡斯忒",
+   "variants": []
+  },
+  {
+   "latin": "Polyctor",
+   "canonical": "波吕克托耳",
+   "variants": []
+  },
+  {
+   "latin": "Polydamas",
+   "canonical": "波吕达马斯",
+   "variants": []
+  },
+  {
+   "latin": "Polydamna",
+   "canonical": "波吕达姆娜",
+   "variants": []
+  },
+  {
+   "latin": "Polydeuces",
+   "canonical": "波吕丢刻斯",
+   "variants": [
+    "波吕克斯"
+   ]
+  },
+  {
+   "latin": "Polydora",
+   "canonical": "波吕多拉",
+   "variants": []
+  },
+  {
+   "latin": "Polydorus",
+   "canonical": "波吕多罗斯",
+   "variants": []
+  },
+  {
+   "latin": "Polyidus",
+   "canonical": "波吕伊多斯",
+   "variants": []
+  },
+  {
+   "latin": "Polymele",
+   "canonical": "波吕墨勒",
+   "variants": []
+  },
+  {
+   "latin": "Polymelus",
+   "canonical": "波吕墨罗斯",
+   "variants": []
+  },
+  {
+   "latin": "Polyneices",
+   "canonical": "波吕涅刻斯",
+   "variants": []
+  },
+  {
+   "latin": "Polyneus",
+   "canonical": "波吕纽斯",
+   "variants": []
+  },
+  {
+   "latin": "Polyphemus",
+   "canonical": "波吕斐摩斯",
+   "variants": [
+    "波利费摩斯"
+   ]
+  },
+  {
+   "latin": "Polyphetes",
+   "canonical": "波吕斐忒斯",
+   "variants": []
+  },
+  {
+   "latin": "Polyphontes",
+   "canonical": "波吕丰忒斯",
+   "variants": []
+  },
+  {
+   "latin": "Polypoetes",
+   "canonical": "波吕波忒斯",
+   "variants": []
+  },
+  {
+   "latin": "Polyxeinus",
+   "canonical": "波吕克塞诺斯",
+   "variants": []
+  },
+  {
+   "latin": "Polyxena",
+   "canonical": "波吕克塞娜",
+   "variants": []
+  },
+  {
+   "latin": "Ponteus",
+   "canonical": "蓬透斯",
+   "variants": []
+  },
+  {
+   "latin": "Pontonous",
+   "canonical": "蓬托诺俄斯",
+   "variants": []
+  },
+  {
+   "latin": "Portheus",
+   "canonical": "波耳透斯",
+   "variants": []
+  },
+  {
+   "latin": "Poseidon",
+   "canonical": "波塞冬",
+   "variants": [
+    "波塞顿",
+    "波西顿"
+   ]
+  },
+  {
+   "latin": "Practius",
+   "canonical": "普拉克提俄斯",
+   "variants": []
+  },
+  {
+   "latin": "Pramnian",
+   "canonical": "普剌姆尼俄斯",
+   "variants": []
+  },
+  {
+   "latin": "Priam",
+   "canonical": "普里阿摩斯",
+   "variants": [
+    "普里亚摩斯",
+    "皮里阿摩斯"
+   ]
+  },
+  {
+   "latin": "Procris",
+   "canonical": "普罗克里斯",
+   "variants": []
+  },
+  {
+   "latin": "Proetus",
+   "canonical": "普洛托斯",
+   "variants": []
+  },
+  {
+   "latin": "Promachus",
+   "canonical": "普罗马科斯",
+   "variants": []
+  },
+  {
+   "latin": "Proreus",
+   "canonical": "普洛柔斯",
+   "variants": []
+  },
+  {
+   "latin": "Protesilaus",
+   "canonical": "普洛忒西拉俄斯",
+   "variants": [
+    "普罗特西拉俄斯"
+   ]
+  },
+  {
+   "latin": "Proteus",
+   "canonical": "普洛透斯",
+   "variants": []
+  },
+  {
+   "latin": "Prothoenor",
+   "canonical": "普洛托厄诺尔",
+   "variants": []
+  },
+  {
+   "latin": "Prothous",
+   "canonical": "普罗托俄斯",
+   "variants": []
+  },
+  {
+   "latin": "Prothoënor",
+   "canonical": "普罗托厄诺尔",
+   "variants": []
+  },
+  {
+   "latin": "Proto",
+   "canonical": "普罗托",
+   "variants": []
+  },
+  {
+   "latin": "Prymneus",
+   "canonical": "普律姆纽斯",
+   "variants": []
+  },
+  {
+   "latin": "Prytanis",
+   "canonical": "普律塔尼斯",
+   "variants": []
+  },
+  {
+   "latin": "Psyria",
+   "canonical": "普绪里亚",
+   "variants": []
+  },
+  {
+   "latin": "Pteleos",
+   "canonical": "普忒勒斯",
+   "variants": []
+  },
+  {
+   "latin": "Pylaemenes",
+   "canonical": "皮莱墨涅斯",
+   "variants": []
+  },
+  {
+   "latin": "Pylaeus",
+   "canonical": "皮莱俄斯",
+   "variants": []
+  },
+  {
+   "latin": "Pylene",
+   "canonical": "普勒涅",
+   "variants": []
+  },
+  {
+   "latin": "Pylon",
+   "canonical": "皮隆",
+   "variants": []
+  },
+  {
+   "latin": "Pylos",
+   "canonical": "皮洛斯",
+   "variants": [
+    "尼洛斯"
+   ]
+  },
+  {
+   "latin": "Pynope",
+   "canonical": "皮诺佩",
+   "variants": []
+  },
+  {
+   "latin": "Pyraechmes",
+   "canonical": "皮赖克墨斯",
+   "variants": []
+  },
+  {
+   "latin": "Pyrasus",
+   "canonical": "皮剌索斯",
+   "variants": []
+  },
+  {
+   "latin": "Pyris",
+   "canonical": "皮里斯",
+   "variants": []
+  },
+  {
+   "latin": "Pytho",
+   "canonical": "皮托",
+   "variants": []
+  },
+  {
+   "latin": "Rhadamanthus",
+   "canonical": "剌达曼堤斯",
+   "variants": []
+  },
+  {
+   "latin": "Rheithron",
+   "canonical": "瑞忒戎",
+   "variants": []
+  },
+  {
+   "latin": "Rhene",
+   "canonical": "瑞涅",
+   "variants": []
+  },
+  {
+   "latin": "Rhesus",
+   "canonical": "瑞索斯",
+   "variants": []
+  },
+  {
+   "latin": "Rhexenor",
+   "canonical": "瑞克塞诺耳",
+   "variants": []
+  },
+  {
+   "latin": "Rhigmus",
+   "canonical": "瑞格摩斯",
+   "variants": []
+  },
+  {
+   "latin": "Rhipe",
+   "canonical": "里佩",
+   "variants": []
+  },
+  {
+   "latin": "Rhodes",
+   "canonical": "罗得斯",
+   "variants": []
+  },
+  {
+   "latin": "Rhodians",
+   "canonical": "罗得斯人",
+   "variants": []
+  },
+  {
+   "latin": "Rhytium",
+   "canonical": "瑞提翁",
+   "variants": []
+  },
+  {
+   "latin": "Salamis",
+   "canonical": "萨拉米斯",
+   "variants": []
+  },
+  {
+   "latin": "Salmoneus",
+   "canonical": "萨尔摩纽斯",
+   "variants": []
+  },
+  {
+   "latin": "Same",
+   "canonical": "萨摩",
+   "variants": []
+  },
+  {
+   "latin": "Samos",
+   "canonical": "萨摩斯",
+   "variants": []
+  },
+  {
+   "latin": "Samothrace",
+   "canonical": "萨摩色雷斯",
+   "variants": []
+  },
+  {
+   "latin": "Sangarius",
+   "canonical": "桑伽里俄斯",
+   "variants": []
+  },
+  {
+   "latin": "Sarpedon",
+   "canonical": "萨耳佩冬",
+   "variants": []
+  },
+  {
+   "latin": "Satnioeis",
+   "canonical": "萨提尼俄斯",
+   "variants": []
+  },
+  {
+   "latin": "Satnius",
+   "canonical": "萨特尼俄斯",
+   "variants": []
+  },
+  {
+   "latin": "Scaean",
+   "canonical": "斯凯埃",
+   "variants": [
+    "史坎恩"
+   ]
+  },
+  {
+   "latin": "Scamandrius",
+   "canonical": "斯卡曼德里俄斯",
+   "variants": []
+  },
+  {
+   "latin": "Scandeia",
+   "canonical": "斯坎德亚",
+   "variants": []
+  },
+  {
+   "latin": "Scarphe",
+   "canonical": "斯卡尔菲",
+   "variants": []
+  },
+  {
+   "latin": "Schedius",
+   "canonical": "斯刻狄俄斯",
+   "variants": [
+    "斯刻迪俄斯"
+   ]
+  },
+  {
+   "latin": "Scheria",
+   "canonical": "斯刻里亚",
+   "variants": []
+  },
+  {
+   "latin": "Schoenus",
+   "canonical": "斯刻诺斯",
+   "variants": []
+  },
+  {
+   "latin": "Scolus",
+   "canonical": "斯科洛斯",
+   "variants": []
+  },
+  {
+   "latin": "Scylla",
+   "canonical": "斯库拉",
+   "variants": []
+  },
+  {
+   "latin": "Scyros",
+   "canonical": "斯库罗斯",
+   "variants": []
+  },
+  {
+   "latin": "Scyrus",
+   "canonical": "斯库罗斯",
+   "variants": []
+  },
+  {
+   "latin": "Selagus",
+   "canonical": "塞拉古斯",
+   "variants": []
+  },
+  {
+   "latin": "Selepus",
+   "canonical": "塞勒波斯",
+   "variants": []
+  },
+  {
+   "latin": "Selleis",
+   "canonical": "塞勒伊斯",
+   "variants": []
+  },
+  {
+   "latin": "Selli",
+   "canonical": "塞利人",
+   "variants": []
+  },
+  {
+   "latin": "Sesamon",
+   "canonical": "塞萨蒙",
+   "variants": []
+  },
+  {
+   "latin": "Sestus",
+   "canonical": "塞斯托斯",
+   "variants": []
+  },
+  {
+   "latin": "Sicyon",
+   "canonical": "西库翁",
+   "variants": []
+  },
+  {
+   "latin": "Sidon",
+   "canonical": "西顿",
+   "variants": []
+  },
+  {
+   "latin": "Sidonians",
+   "canonical": "西顿人",
+   "variants": []
+  },
+  {
+   "latin": "Simoeis",
+   "canonical": "西摩伊斯",
+   "variants": []
+  },
+  {
+   "latin": "Simoeisius",
+   "canonical": "西摩埃西斯",
+   "variants": []
+  },
+  {
+   "latin": "Simois",
+   "canonical": "西摩伊斯",
+   "variants": []
+  },
+  {
+   "latin": "Sintians",
+   "canonical": "辛提俄斯人",
+   "variants": []
+  },
+  {
+   "latin": "Sipylus",
+   "canonical": "西皮洛斯",
+   "variants": []
+  },
+  {
+   "latin": "Sirens",
+   "canonical": "塞壬",
+   "variants": []
+  },
+  {
+   "latin": "Sisyphus",
+   "canonical": "西绪福斯",
+   "variants": []
+  },
+  {
+   "latin": "Sleep (Hypnos)",
+   "canonical": "睡神",
+   "variants": []
+  },
+  {
+   "latin": "Socus",
+   "canonical": "苏喀斯",
+   "variants": []
+  },
+  {
+   "latin": "Solymi",
+   "canonical": "索吕摩伊人",
+   "variants": []
+  },
+  {
+   "latin": "Sparta",
+   "canonical": "斯巴达",
+   "variants": []
+  },
+  {
+   "latin": "Speio",
+   "canonical": "斯派俄",
+   "variants": []
+  },
+  {
+   "latin": "Spercheius",
+   "canonical": "斯珀耳开俄斯",
+   "variants": []
+  },
+  {
+   "latin": "Spercheus",
+   "canonical": "斯珀耳刻伊俄斯",
+   "variants": []
+  },
+  {
+   "latin": "Stentor",
+   "canonical": "斯滕托尔",
+   "variants": []
+  },
+  {
+   "latin": "Sthenelaus",
+   "canonical": "斯忒涅拉俄斯",
+   "variants": []
+  },
+  {
+   "latin": "Sthenelus",
+   "canonical": "斯忒涅洛斯",
+   "variants": []
+  },
+  {
+   "latin": "Stichius",
+   "canonical": "斯提俄斯",
+   "variants": []
+  },
+  {
+   "latin": "Stratia",
+   "canonical": "斯忒拉提亚",
+   "variants": []
+  },
+  {
+   "latin": "Stratius",
+   "canonical": "斯特剌提俄斯",
+   "variants": []
+  },
+  {
+   "latin": "Strophius",
+   "canonical": "斯托罗菲奥斯",
+   "variants": []
+  },
+  {
+   "latin": "Stymphalus",
+   "canonical": "斯廷法罗斯",
+   "variants": []
+  },
+  {
+   "latin": "Styra",
+   "canonical": "斯提拉",
+   "variants": []
+  },
+  {
+   "latin": "Styx",
+   "canonical": "斯提克斯",
+   "variants": [
+    "斯堤克斯"
+   ]
+  },
+  {
+   "latin": "Sunium",
+   "canonical": "苏尼翁",
+   "variants": []
+  },
+  {
+   "latin": "Syme",
+   "canonical": "苏梅",
+   "variants": []
+  },
+  {
+   "latin": "Talaemenes",
+   "canonical": "塔拉伊墨涅斯",
+   "variants": []
+  },
+  {
+   "latin": "Talaus",
+   "canonical": "塔拉俄斯",
+   "variants": []
+  },
+  {
+   "latin": "Talos",
+   "canonical": "塔罗斯",
+   "variants": []
+  },
+  {
+   "latin": "Talthybius",
+   "canonical": "塔尔提比奥斯",
+   "variants": [
+    "塔尔提比俄斯"
+   ]
+  },
+  {
+   "latin": "Tantalus",
+   "canonical": "坦塔洛斯",
+   "variants": []
+  },
+  {
+   "latin": "Taphians",
+   "canonical": "塔福斯人",
+   "variants": [
+    "塔弗斯人"
+   ]
+  },
+  {
+   "latin": "Tarne",
+   "canonical": "塔尔涅",
+   "variants": []
+  },
+  {
+   "latin": "Tarphe",
+   "canonical": "塔尔菲",
+   "variants": []
+  },
+  {
+   "latin": "Taygetus",
+   "canonical": "陶革托斯",
+   "variants": []
+  },
+  {
+   "latin": "Tecton",
+   "canonical": "忒克同",
+   "variants": []
+  },
+  {
+   "latin": "Tegea",
+   "canonical": "特该亚",
+   "variants": []
+  },
+  {
+   "latin": "Teiresias",
+   "canonical": "忒瑞西阿斯",
+   "variants": []
+  },
+  {
+   "latin": "Telamon",
+   "canonical": "忒拉蒙",
+   "variants": []
+  },
+  {
+   "latin": "Telamonian Aias",
+   "canonical": "忒拉蒙之子埃阿斯",
+   "variants": []
+  },
+  {
+   "latin": "Telemachus",
+   "canonical": "特莱马科斯",
+   "variants": [
+    "忒勒玛科斯",
+    "泰勒马科斯",
+    "特雷马科斯"
+   ]
+  },
+  {
+   "latin": "Telemus",
+   "canonical": "忒勒摩斯",
+   "variants": []
+  },
+  {
+   "latin": "Telephus",
+   "canonical": "忒勒福斯",
+   "variants": []
+  },
+  {
+   "latin": "Telepylus",
+   "canonical": "忒勒皮罗斯",
+   "variants": []
+  },
+  {
+   "latin": "Temese",
+   "canonical": "忒弥塞",
+   "variants": []
+  },
+  {
+   "latin": "Tenedos",
+   "canonical": "特涅多斯",
+   "variants": []
+  },
+  {
+   "latin": "Tenthredon",
+   "canonical": "忒尼德戎",
+   "variants": []
+  },
+  {
+   "latin": "Tereia",
+   "canonical": "忒瑞亚",
+   "variants": []
+  },
+  {
+   "latin": "Tethys",
+   "canonical": "忒堤斯",
+   "variants": []
+  },
+  {
+   "latin": "Teucer",
+   "canonical": "透克罗斯",
+   "variants": [
+    "特克耳"
+   ]
+  },
+  {
+   "latin": "Teutamus",
+   "canonical": "透塔摩斯",
+   "variants": []
+  },
+  {
+   "latin": "Teuthras",
+   "canonical": "特乌特拉斯",
+   "variants": []
+  },
+  {
+   "latin": "Thaleia",
+   "canonical": "塔勒亚",
+   "variants": []
+  },
+  {
+   "latin": "Thalpius",
+   "canonical": "塔尔皮俄斯",
+   "variants": []
+  },
+  {
+   "latin": "Thalysius",
+   "canonical": "达利西俄斯",
+   "variants": []
+  },
+  {
+   "latin": "Thamyris",
+   "canonical": "塔弥里斯",
+   "variants": []
+  },
+  {
+   "latin": "Thaumacia",
+   "canonical": "道马基厄",
+   "variants": []
+  },
+  {
+   "latin": "Theano",
+   "canonical": "忒阿诺",
+   "variants": []
+  },
+  {
+   "latin": "Thebaeus",
+   "canonical": "忒拜翁",
+   "variants": []
+  },
+  {
+   "latin": "Thebe",
+   "canonical": "忒拜",
+   "variants": [
+    "特拜"
+   ]
+  },
+  {
+   "latin": "Themis",
+   "canonical": "忒弥斯",
+   "variants": []
+  },
+  {
+   "latin": "Thersilochus",
+   "canonical": "忒耳西洛科斯",
+   "variants": []
+  },
+  {
+   "latin": "Thersites",
+   "canonical": "忒耳西忒斯",
+   "variants": [
+    "特尔西特斯"
+   ]
+  },
+  {
+   "latin": "Theseus",
+   "canonical": "忒修斯",
+   "variants": []
+  },
+  {
+   "latin": "Thespeia",
+   "canonical": "忒斯珀亚",
+   "variants": []
+  },
+  {
+   "latin": "Thessalus",
+   "canonical": "忒萨罗斯",
+   "variants": []
+  },
+  {
+   "latin": "Thestor",
+   "canonical": "提斯透尔",
+   "variants": []
+  },
+  {
+   "latin": "Thetis",
+   "canonical": "忒提斯",
+   "variants": [
+    "特提斯",
+    "泰蒂斯"
+   ]
+  },
+  {
+   "latin": "Thisbe",
+   "canonical": "特斯柏",
+   "variants": []
+  },
+  {
+   "latin": "Thoas",
+   "canonical": "托阿斯",
+   "variants": []
+  },
+  {
+   "latin": "Thoe",
+   "canonical": "托厄",
+   "variants": []
+  },
+  {
+   "latin": "Thoen",
+   "canonical": "托翁",
+   "variants": []
+  },
+  {
+   "latin": "Thoetes",
+   "canonical": "托俄忒斯",
+   "variants": []
+  },
+  {
+   "latin": "Thon",
+   "canonical": "托翁",
+   "variants": []
+  },
+  {
+   "latin": "Thoon",
+   "canonical": "托翁",
+   "variants": []
+  },
+  {
+   "latin": "Thoosa",
+   "canonical": "托俄萨",
+   "variants": []
+  },
+  {
+   "latin": "Thrace",
+   "canonical": "特剌刻",
+   "variants": []
+  },
+  {
+   "latin": "Thracians",
+   "canonical": "色雷斯人",
+   "variants": []
+  },
+  {
+   "latin": "Thrasius",
+   "canonical": "特拉西俄斯",
+   "variants": []
+  },
+  {
+   "latin": "Thrasymedes",
+   "canonical": "特剌绪墨得斯",
+   "variants": []
+  },
+  {
+   "latin": "Thrasymelus",
+   "canonical": "特剌绪墨洛斯",
+   "variants": []
+  },
+  {
+   "latin": "Thrinacia",
+   "canonical": "特里那基亚",
+   "variants": []
+  },
+  {
+   "latin": "Thronium",
+   "canonical": "特罗尼翁",
+   "variants": []
+  },
+  {
+   "latin": "Thryum",
+   "canonical": "特律翁",
+   "variants": []
+  },
+  {
+   "latin": "Thyestes",
+   "canonical": "梯厄斯忒斯",
+   "variants": []
+  },
+  {
+   "latin": "Thymoetes",
+   "canonical": "提摩伊忒斯",
+   "variants": []
+  },
+  {
+   "latin": "Timolus",
+   "canonical": "提摩罗斯",
+   "variants": []
+  },
+  {
+   "latin": "Tiryns",
+   "canonical": "提林斯",
+   "variants": []
+  },
+  {
+   "latin": "Titanus",
+   "canonical": "提塔诺斯",
+   "variants": []
+  },
+  {
+   "latin": "Titaressus",
+   "canonical": "提塔瑞索斯",
+   "variants": []
+  },
+  {
+   "latin": "Tithonus",
+   "canonical": "提托诺斯",
+   "variants": []
+  },
+  {
+   "latin": "Tityos",
+   "canonical": "提梯俄斯",
+   "variants": []
+  },
+  {
+   "latin": "Tityus",
+   "canonical": "提堤俄斯",
+   "variants": []
+  },
+  {
+   "latin": "Tlepolemus",
+   "canonical": "特勒波勒摩斯",
+   "variants": []
+  },
+  {
+   "latin": "Tmolus",
+   "canonical": "特摩洛斯",
+   "variants": []
+  },
+  {
+   "latin": "Trachis",
+   "canonical": "特拉基斯",
+   "variants": []
+  },
+  {
+   "latin": "Trechus",
+   "canonical": "特瑞库斯",
+   "variants": []
+  },
+  {
+   "latin": "Tricca",
+   "canonical": "特里卡",
+   "variants": []
+  },
+  {
+   "latin": "Tritogeneia",
+   "canonical": "特丽托的闺女",
+   "variants": []
+  },
+  {
+   "latin": "Troezen",
+   "canonical": "特罗曾",
+   "variants": []
+  },
+  {
+   "latin": "Troezenus",
+   "canonical": "特罗曾诺斯",
+   "variants": []
+  },
+  {
+   "latin": "Troilus",
+   "canonical": "特洛伊洛斯",
+   "variants": []
+  },
+  {
+   "latin": "Trojans",
+   "canonical": "特洛伊人",
+   "variants": []
+  },
+  {
+   "latin": "Tros",
+   "canonical": "特罗斯",
+   "variants": []
+  },
+  {
+   "latin": "Troy",
+   "canonical": "特洛伊",
+   "variants": [
+    "特洛依",
+    "特罗伊"
+   ]
+  },
+  {
+   "latin": "Troy-land",
+   "canonical": "特洛伊地方",
+   "variants": [
+    "特洛伊大地"
+   ]
+  },
+  {
+   "latin": "Tychius",
+   "canonical": "提绪俄斯",
+   "variants": []
+  },
+  {
+   "latin": "Tydeus",
+   "canonical": "提丢斯",
+   "variants": [
+    "堤丢斯"
+   ]
+  },
+  {
+   "latin": "Tyndareus",
+   "canonical": "廷达瑞俄斯",
+   "variants": []
+  },
+  {
+   "latin": "Typhoeus",
+   "canonical": "提福俄斯",
+   "variants": []
+  },
+  {
+   "latin": "Tyro",
+   "canonical": "提洛",
+   "variants": []
+  },
+  {
+   "latin": "Ucalegon",
+   "canonical": "乌卡勒贡",
+   "variants": []
+  },
+  {
+   "latin": "Xanthus",
+   "canonical": "克珊托斯",
+   "variants": []
+  },
+  {
+   "latin": "Xanthus (horse)",
+   "canonical": "克珊托斯",
+   "variants": []
+  },
+  {
+   "latin": "Zacynthus",
+   "canonical": "扎金特斯",
+   "variants": [
+    "扎铿托斯"
+   ]
+  },
+  {
+   "latin": "Zeleia",
+   "canonical": "仄勒亚",
+   "variants": []
+  },
+  {
+   "latin": "Zethus",
+   "canonical": "仄托斯",
+   "variants": []
+  },
+  {
+   "latin": "Zeus",
+   "canonical": "宙斯",
+   "variants": [
+    "绍斯",
+    "修埃斯",
+    "塞乌斯"
+   ]
+  },
+  {
+   "latin": "Acastus",
+   "canonical": "阿卡斯托斯",
+   "variants": []
+  },
+  {
+   "latin": "Pheidon",
+   "canonical": "斐冬",
+   "variants": []
+  },
+  {
+   "latin": "Mesaulius",
+   "canonical": "墨萨乌利俄斯",
+   "variants": []
+  },
+  {
+   "latin": "Thesprotians",
+   "canonical": "忒斯普罗托伊人",
+   "variants": []
+  },
+  {
+   "latin": "Hylax",
+   "canonical": "许拉克斯",
+   "variants": []
+  },
+  {
+   "latin": "Egyptus",
+   "canonical": "埃古普托斯",
+   "variants": []
+  },
+  {
+   "latin": "Maia",
+   "canonical": "迈亚",
+   "variants": []
+  },
+  {
+   "latin": "Phoenicia",
+   "canonical": "腓尼基",
+   "variants": []
+  },
+  {
+   "latin": "Libya",
+   "canonical": "利比亚",
+   "variants": []
+  },
+  {
+   "latin": "Melampus",
+   "canonical": "墨兰波斯",
+   "variants": []
+  },
+  {
+   "latin": "Mantius",
+   "canonical": "曼提俄斯",
+   "variants": []
+  },
+  {
+   "latin": "Oicles",
+   "canonical": "俄伊克勒斯",
+   "variants": []
+  },
+  {
+   "latin": "Amphiaraus",
+   "canonical": "安菲阿剌俄斯",
+   "variants": []
+  },
+  {
+   "latin": "Alcmaeon",
+   "canonical": "阿尔克迈翁",
+   "variants": []
+  },
+  {
+   "latin": "Amphilochus",
+   "canonical": "安菲洛科斯",
+   "variants": []
+  },
+  {
+   "latin": "Polypheides",
+   "canonical": "波吕斐得斯",
+   "variants": []
+  },
+  {
+   "latin": "Theoclymenus",
+   "canonical": "忒俄克吕墨诺斯",
+   "variants": []
+  },
+  {
+   "latin": "Ctesius",
+   "canonical": "克忒西俄斯",
+   "variants": []
+  },
+  {
+   "latin": "Ctimene",
+   "canonical": "克提墨涅",
+   "variants": []
+  },
+  {
+   "latin": "Arybas",
+   "canonical": "阿里巴斯",
+   "variants": []
+  },
+  {
+   "latin": "Peiraeus",
+   "canonical": "皮赖俄斯",
+   "variants": []
+  },
+  {
+   "latin": "Phaedimus",
+   "canonical": "法伊迪摩斯",
+   "variants": []
+  },
+  {
+   "latin": "Syria",
+   "canonical": "绪里亚",
+   "variants": []
+  },
+  {
+   "latin": "Crouni",
+   "canonical": "克鲁尼",
+   "variants": []
+  },
+  {
+   "latin": "Pheae",
+   "canonical": "斐埃",
+   "variants": []
+  },
+  {
+   "latin": "Amphinomus",
+   "canonical": "安菲诺摩斯",
+   "variants": []
+  },
+  {
+   "latin": "Aretias",
+   "canonical": "阿瑞堤阿斯",
+   "variants": []
+  },
+  {
+   "latin": "Nisus",
+   "canonical": "尼索斯",
+   "variants": []
+  },
+  {
+   "latin": "Ithacus",
+   "canonical": "伊塔科斯",
+   "variants": []
+  },
+  {
+   "latin": "Neritus",
+   "canonical": "涅里同",
+   "variants": []
+  },
+  {
+   "latin": "Melantheus",
+   "canonical": "墨兰透斯",
+   "variants": []
+  },
+  {
+   "latin": "Dmetor",
+   "canonical": "德墨托耳",
+   "variants": []
+  },
+  {
+   "latin": "Arnaeus",
+   "canonical": "阿耳奈俄斯",
+   "variants": []
+  },
+  {
+   "latin": "Echetus",
+   "canonical": "埃刻托斯",
+   "variants": []
+  },
+  {
+   "latin": "Eurydamas",
+   "canonical": "欧律达马斯",
+   "variants": []
+  },
+  {
+   "latin": "Melantho",
+   "canonical": "墨兰托",
+   "variants": []
+  },
+  {
+   "latin": "Autonoe",
+   "canonical": "奥托诺厄",
+   "variants": []
+  },
+  {
+   "latin": "Aethon",
+   "canonical": "埃同",
+   "variants": []
+  },
+  {
+   "latin": "Amnisus",
+   "canonical": "阿姆尼索斯",
+   "variants": []
+  },
+  {
+   "latin": "Amphithea",
+   "canonical": "安菲忒亚",
+   "variants": []
+  },
+  {
+   "latin": "Cnosus",
+   "canonical": "克诺索斯",
+   "variants": []
+  },
+  {
+   "latin": "Eilithyia",
+   "canonical": "厄勒堤伊亚",
+   "variants": []
+  },
+  {
+   "latin": "Icmalius",
+   "canonical": "伊克马利俄斯",
+   "variants": []
+  },
+  {
+   "latin": "Itylus",
+   "canonical": "伊堤罗斯",
+   "variants": []
+  },
+  {
+   "latin": "Pandareus",
+   "canonical": "潘达瑞俄斯",
+   "variants": []
+  },
+  {
+   "latin": "Parnassus",
+   "canonical": "帕耳那索斯",
+   "variants": []
+  },
+  {
+   "latin": "Dorians",
+   "canonical": "多里斯人",
+   "variants": []
+  },
+  {
+   "latin": "Pelasgians",
+   "canonical": "佩拉斯戈伊人",
+   "variants": []
+  },
+  {
+   "latin": "Philoetius",
+   "canonical": "菲洛提俄斯",
+   "variants": []
+  },
+  {
+   "latin": "Ctesippus",
+   "canonical": "克忒西波斯",
+   "variants": []
+  },
+  {
+   "latin": "Damastor",
+   "canonical": "达马斯托耳",
+   "variants": []
+  },
+  {
+   "latin": "Eurytion",
+   "canonical": "欧律提翁",
+   "variants": []
+  },
+  {
+   "latin": "Leiodes",
+   "canonical": "勒伊俄得斯",
+   "variants": []
+  },
+  {
+   "latin": "Messene",
+   "canonical": "墨塞涅",
+   "variants": []
+  },
+  {
+   "latin": "Lapithae",
+   "canonical": "拉皮泰人",
+   "variants": []
+  },
+  {
+   "latin": "Euryades",
+   "canonical": "欧律阿得斯",
+   "variants": []
+  },
+  {
+   "latin": "Amphimedon",
+   "canonical": "安菲墨冬",
+   "variants": []
+  },
+  {
+   "latin": "Demoptolemus",
+   "canonical": "得摩普托勒摩斯",
+   "variants": []
+  },
+  {
+   "latin": "Leiocritus",
+   "canonical": "勒伊俄克里托斯",
+   "variants": []
+  },
+  {
+   "latin": "Evenor",
+   "canonical": "欧厄诺耳",
+   "variants": []
+  },
+  {
+   "latin": "Terpes",
+   "canonical": "忒耳珀斯",
+   "variants": []
+  },
+  {
+   "latin": "Polytherses",
+   "canonical": "波吕忒耳塞斯",
+   "variants": []
+  },
+  {
+   "latin": "Phaethon",
+   "canonical": "法厄同",
+   "variants": []
+  },
+  {
+   "latin": "Alybas",
+   "canonical": "阿吕巴斯",
+   "variants": []
+  },
+  {
+   "latin": "Apheidas",
+   "canonical": "阿斐达斯",
+   "variants": []
+  },
+  {
+   "latin": "Polypemon",
+   "canonical": "波吕珀蒙",
+   "variants": []
+  },
+  {
+   "latin": "Eperitus",
+   "canonical": "厄珀里托斯",
+   "variants": []
+  },
+  {
+   "latin": "Sicania",
+   "canonical": "西卡尼亚",
+   "variants": []
+  },
+  {
+   "latin": "Sicilian",
+   "canonical": "西西里女人",
+   "variants": []
+  },
+  {
+   "latin": "Nericus",
+   "canonical": "涅里科斯",
+   "variants": []
+  },
+  {
+   "latin": "Leucas",
+   "canonical": "琉卡斯",
+   "variants": []
+  },
+  {
+   "latin": "Melaneus",
+   "canonical": "墨拉纽斯",
+   "variants": []
+  },
+  {
+   "latin": "Cyllenian",
+   "canonical": "库勒涅的",
+   "variants": []
+  }
+ ],
+ "epithets": [
+  {
+   "latin": "son of Cronos",
+   "canonical": "克洛诺斯之子",
+   "variants": [
+    "克罗诺斯之子",
+    "克隆之子"
+   ]
+  },
+  {
+   "latin": "good at the war-cry",
+   "canonical": "战吼洪亮的",
+   "variants": [
+    "善喊的",
+    "好叫阵的"
+   ]
+  },
+  {
+   "latin": "bronze-coated",
+   "canonical": "披铜甲的",
+   "variants": [
+    "穿铜甲的"
+   ]
+  },
+  {
+   "latin": "swift-footed",
+   "canonical": "捷足的",
+   "variants": [
+    "快脚的",
+    "迅足的",
+    "健足的"
+   ]
+  },
+  {
+   "latin": "flashing-eyed / grey-eyed",
+   "canonical": "明眸的",
+   "variants": [
+    "灰眼的",
+    "闪眼的",
+    "亮眼的"
+   ]
+  },
+  {
+   "latin": "laughter-loving",
+   "canonical": "爱笑的",
+   "variants": []
+  },
+  {
+   "latin": "ox-eyed (Hera)",
+   "canonical": "牛眼的",
+   "variants": [
+    "大眼的赫拉"
+   ]
+  },
+  {
+   "latin": "rosy-fingered dawn",
+   "canonical": "玫瑰色手指的黎明",
+   "variants": [
+    "玫瑰指的黎明",
+    "玫瑰十指的黎明",
+    "粉红色手指的黎明"
+   ]
+  },
+  {
+   "latin": "sea-girt",
+   "canonical": "环海的",
+   "variants": []
+  },
+  {
+   "latin": "wind-footed",
+   "canonical": "疾风般的",
+   "variants": [
+    "迅风般的"
+   ]
+  },
+  {
+   "latin": "white-armed",
+   "canonical": "白臂的",
+   "variants": [
+    "玉臂的",
+    "雪臂的",
+    "白皙手臂的"
+   ]
+  },
+  {
+   "latin": "bright-eyed",
+   "canonical": "目光炯炯的",
+   "variants": [
+    "眸子明亮的"
+   ]
+  },
+  {
+   "latin": "well-greaved",
+   "canonical": "胫甲坚固的",
+   "variants": [
+    "小腿结实的"
+   ]
+  },
+  {
+   "latin": "great-souled",
+   "canonical": "胸怀壮阔的",
+   "variants": [
+    "胸襟开阔的",
+    "豪迈旷达的"
+   ]
+  },
+  {
+   "latin": "of many devices",
+   "canonical": "足智多谋",
+   "variants": [
+    "多谋善断",
+    "足智多能"
+   ]
+  },
+  {
+   "latin": "far-darter (Apollo)",
+   "canonical": "远射的",
+   "variants": [
+    "射得远的",
+    "远射神"
+   ]
+  },
+  {
+   "latin": "wine-dark",
+   "canonical": "酒色沉沉的",
+   "variants": [
+    "酒红色的",
+    "深紫色的"
+   ]
+  },
+  {
+   "latin": "silver-bow",
+   "canonical": "银弓的",
+   "variants": [
+    "银弓之神"
+   ]
+  },
+  {
+   "latin": "long-haired",
+   "canonical": "长发披肩的",
+   "variants": [
+    "长发的"
+   ]
+  },
+  {
+   "latin": "long-robed",
+   "canonical": "长衣曳地的",
+   "variants": []
+  },
+  {
+   "latin": "brilliant (Hector)",
+   "canonical": "闪亮的",
+   "variants": [
+    "明亮的赫克托"
+   ]
+  },
+  {
+   "latin": "cloud-gatherer",
+   "canonical": "集云的",
+   "variants": [
+    "聚云的",
+    "结云的"
+   ]
+  },
+  {
+   "latin": "bronze-shafted (spear)",
+   "canonical": "青铜枪杆的",
+   "variants": [
+    "铜杆长枪"
+   ]
+  },
+  {
+   "latin": "Alalcomenean",
+   "canonical": "阿拉尔科墨奈的",
+   "variants": []
+  }
+ ]
+}
