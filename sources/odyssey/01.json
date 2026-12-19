@@ -1,0 +1,830 @@
+{
+ "epic": "odyssey",
+ "book": 1,
+ "source": {
+  "work_roman": "I",
+  "file": "odysseymurray01homeuoft_djvu.txt",
+  "translator": "A. T. Murray",
+  "edition": "Loeb Classical Library (Iliad vol. 1924, repr. 1928; Odyssey 1919), William Heinemann / G. P. Putnam’s Sons",
+  "note": "archive.org scanned OCR; OCR errors repaired during authored transcription; see content JSON"
+ },
+ "headers": [
+  [
+   20,
+   43
+  ],
+  [
+   44,
+   69
+  ],
+  [
+   70,
+   95
+  ],
+  [
+   96,
+   119
+  ],
+  [
+   120,
+   146
+  ],
+  [
+   147,
+   175
+  ],
+  [
+   176,
+   202
+  ],
+  [
+   203,
+   230
+  ],
+  [
+   231,
+   256
+  ],
+  [
+   257,
+   282
+  ],
+  [
+   283,
+   311
+  ],
+  [
+   312,
+   338
+  ],
+  [
+   339,
+   364
+  ],
+  [
+   365,
+   392
+  ],
+  [
+   393,
+   421
+  ],
+  [
+   422,
+   444
+  ]
+ ],
+ "header_gaps": [
+  [
+   1,
+   19
+  ]
+ ],
+ "paragraph_count": 122,
+ "word_count": 7295,
+ "first": "Tet: me, O Muse, of the man of many devices, who wandered full many ways after he had sacked the sacred citadel of Troy. Many were the men w",
+ "last": "some song, and made them merry, and waited till evening should come; and as they made merry dark evening came upon them. Then they went, each man to his house, to take their rest. But Telemachus, wher",
+ "suspect_paragraphs": [
+  "voodt Ilocevddwvos: o 8 damepyes meveatvev 20 avtéw \"Odvanjt mapos iv yatav ixéo Oat.",
+  "“°(, woot, olov 5y vu Beodvs Bpotol aittowvtar* e& nucwv yap hac Kak’ éupevat, of dé Kal avTot",
+  "Thy & draperBopevos mpoaépn vepehnyepera oe “ Téxvov é eno, Tolov oe eros huryev Epxos ddovTwv. mas av érert ‘Odvajos éyw Oeiovo Aaboiuny, 65 Os Tepl ev voov éotl Bpotar, tepl 8 ipa Oeotow aavatorow &",
+  "1 Others, ‘‘ grey- eyed” ; but if colour is meant it is almost certainly blue. The meaning given above is strongly aupported by J/. xx. 172 and JI, i. 200.",
+  "2 In the Greek there is a play upon the verb &30cao and the name ’Oduceds, the latter suggesting the meaning ‘* man of wrath.” See xix. 409.",
+  "Tov & nueiBer erecta Oea, yraveatis AOnvn: . xe TaTEp HpeTepe Kpowsdn, bmate KPELOVT@Y, él bev 57 viv TovTO pidov paxdper rs Geoicw, vooTHaat ‘Odvaja ToAvdpova ! Gvde Sopmov6e, “Eppetav pev ererTa Sud",
+  "Tepe 8 és Lmdprny® Te Kal és IIvdov nuaboevra",
+  "vitov Kai mpoTulev, Tol dé Kpéa TroAXa SaTEvVTO.",
+  "Thy 5€ mord mp@tos ide Tyr€uayos Peoerdns, hoTo yap év pynotipor pirov TeTenpwévos HTop,",
+  "Ta ppovéwy, pvnothpat pweOnpevos, elard \"AOnvny. a Lee \\ 4 / + Peace Tet, fal",
+  "aitov d¢ Suma trapevyveov év Kavéocw, xodpot 5 KpnThpas émectéWavtTo ToToto.",
+  "4 Tor 0 hoppitwv aveBadrreTo Kadov aeidewy. Avtap Tnréuaxos mpocédhn yAavcariv AOnvnr, ayy. cx@v Keparny, tva wn tevoiaG oi ardor “« Beive pir’, Kat mor veweonoear OTT Kev ei Ta; TOUTOLOLY fev TAVTA p",
+  "Kelwev em HTelpou, 7 Ely GAL KDA KUALVOEL. et xeivov y lOdxnvde idotato vootynaarta, mavTes K apnoaiat éNadpotepot Todas elvas h abverorepor xpucoio Te éoOAros Te.",
+  "viv © 0 peév &s aTrOA@XE KAKOV LOpoY, OVSE TLS Huty Oarrwpy,) et mép Tis erry Poviov avOporrav pow édevcecGat Tov o wAETO VOoTLMOY Huap.",
+  "GNX’ dye wot TOE ElTré Kal aTpEeKews KaTAaNEEOD'",
+  "Tis, TOOev els avdpav; TOOL TOL TOALS HOE TOKHES; ommotns T émt vnos adixeo: mas S€ oe vadTaL nyaryo eis ‘1dxnv; tives Eupevar evyEeTOwVTO; ou pep yap TL oe melon 6 olopar év0ad’ ixéo Oat.",
+  "Kat poe TOUT dyyopevoov eTHTU BOY, opp év 6160, ne véov peOéTrers 7) Kal TaTpwLos éoot",
+  "£eivos, dred TroNdOl Loay avepes jperepor 5",
+  "arrow, erel Kal ceivos erbaT popes nv G0 por ov.",
+  "MevTns \"Ayxranove Said povos ebyopar elwab 180",
+  "pnos S& pot jo Earnnev én drypov yooot aonnos, 185",
+  "é& apXis> € el mép TE eyepovT elpnat érrenOwv",
+  "epxerd ann arrdvev0 ev éqr arypov meng ret macxerv 19¢ ypnt ouy dppir one ot Bpaotw TE qroow Té",
+  "maptubel, € eb’ ay py KApLaTOS Kata yi raBnow épritovT ava youvov aNW7S oivoTr é00v0-",
+  "cov Tatép grd vu TOV YE ¢ Ocol Bramrougt © KEeNEUVOOU-",
+  "ov yap TO reOvnxev eT Govt Stos \"OSvacevs, 1 GN Ett TOV Caos KatepuKeTat ebpées MOVTP",
+  "pio@ ev dippip ora» yanetrol dé poy advdpes xovew",
+  "dirypots ° of mou KeLvov épueavows ¢ GéKovTa.",
+  "‘Or éxlotpopos may mean, as the scholiast took it, émiatpophy Kal émiméAciay motovpevos tav avOpémwv, ‘Sone that shewed care and attention to men.” Yct see xvii. 486.",
+  "ov Tou éte Snpov ye Piryns amo twatpidos ains éxoetat, ovd’ el mép Te o1dypea Séopat eEynow ppdocetar Ws Ke VenTal, émel TOAULHKAVOS EoTLY. GX aye wo. TOde ei7ré Kal aTpexéws KaTare~or, ei 82) €& avto",
+  "Tov & aire mpocéerte Oed, yNavedmis ’AOnvy: “Ov pév Tor yevenv ye Geol vovupvor oricow Oijcav, érel o€ ye Tolov éyeivato IInvenoreca. GX’ dye pot TOE EiTé Kal ATpEeKéws KaTAareEOY",
+  "ris dais, Tis 5é Gusdos 68’ EwdeTo; timre Sé we ypew; eidarrivn née yamos; émel odK Epavos Tade y éoTiv: ws Té wor UBpilovtes UTeppiarws Soxéovort Saivvebar Kata SOpua. veweronoatto Kev avip",
+  "olK@ €v TpeTep@ mivovTd TE TEPTOMEVOY Te,",
+  "ef \"Edvpns aviovta Tap “Thou Meppepidao—",
+  "OXETO yap Kal xeiace Sons emt vyos ‘Odvaceds 260",
+  "Sa@x«ev, € émrel pa deovs vepertiSeTo aiev éovTas,",
+  "anra TAT Hp ol O@Kev € émos\" prdéec Ke yap aivas—",
+  "Totos eov punotipsw opurajaecev ‘Oduacevs: 265",
+  "olow évi peyadpoioe a O€ dpdfecOar dvwya,",
+  "ONT WS KE LVNOTHPAS ATWTEAL EK LEYApPOLO. 270",
+  "el oy aye vov Evvies Kal ena éumateo pvOwv*",
+  "pana rhpas pev ert opéerepa, oKxidvacbat avoy 61, pnrépa é, et of Oujos epopparar yapéeo Oat, 275",
+  "ot S€ yapov TevEovar Kal aptuvéovaw eedva",
+  "vi adpoas epeTn ow eeixoow, q TUS apiarn, 280",
+  "TLUNEV, LANA KAXOV, O TOL KELUNALOV EoTAL e& éued, ola hiror Ecivor Ecivoroe Sid0001.”",
+  "Tov & nueiBer érerta Jed, yNaveatis ’AOnvn* “My p ete viv Katépuce, AtaLopmevov TreEp OO010. 315 Sapov & ort Ké wor Sodvar hirov Trop avoyn, adtis avepyopévo Somevas oixovde péper Oat,",
+  "Kal wdra Kadov éEdov: col O akvov ErtaraporBys.",
+  "avtixa b€ wna rhpas eT @VETO ia dBeos pos.",
+  "Toto. & doidos aerde TrepixdvuTos, of 5é ciaTA 325 hat axovovtes: 0 8 \"Ayaiav vootov deve Avypov, Ov éx Tpoins éreteiAato Iladras \"Ann.",
+  "tod & wrepw0bev dpeot civOero Oéorriv aovdyv xoupn Ixapioto, mrepidpwv IInveddrreca:",
+  "Movnoripes 8 opaddynoav ava péyapa oK.oevta, mavtes © npyoavto Tapal Aexéeoo KNLOHVAL. totar dé Tyréuayos mremvupévos HpxeTo wvOwv\"",
+  "vov pev Satvipevos TepTr@peba, wndé Bonrus éotw, é7el TOOE KANOV AKovéepeEv eoTly aoLdod TOLODO Olos 60 €aTi, Oeots évadtyKios avdnv. nove & ayopnvee kabefwoperba KiovTeEs mwavtes, W tuw pwod0ov amrnr",
+  "Tov & adr’ ’Avtivoos tpocédy, ‘EvieiBeos vids: “Tyréuax’, para 67 oe SidaocKovaiv Oeot avtot inpayopny 7° éuevat kal Oapcaréws ayopeverv\" py oe y év audiadro l0uxn Bacirjja K povior",
+  "Tov & ad Tnréuayos twervupévos aytiov nuda: «°Avtivo’, } Kab mor veweonoeat! OTTL KEV ElTO; kat Kev TOUT eOérotpt Aros ye SidovTos apéc Oat. 7 ys TodTO KaKioToOV ev avOpwrotct TeTvYOaL; ov peéev yap T",
+  "apverov TéAETAL Kal Tinea TEpoS AUTOS.arr’ Tor Bacirjes “Ayarav eiol Kai adXot TodXol év audiaro l0dxKn, véor 4Oé Tararol, 395 Tov Kev Ts TOO eynov, eel Odve dios \"Odvaceds* avTap éywy oixoto avak Eco"
+ ],
+ "blocks": [
+  {
+   "header": null,
+   "paras": [
+    "Tet: me, O Muse, of the man of many devices, who wandered full many ways after he had sacked the sacred citadel of Troy. Many were the men whose cities he saw and whose mind he learned, aye, and many the woes he suffered in his heart upon the sea, seeking to win his own life and the return of his comrades. Yet even so he saved not his comrades, though he desired it sore, for through their own blind folly they perished—fools, who devoured the kine of Helios Hyperion ; but he took from them the day of their returning. Of these things, goddess, daughter of Zeus, beginning where thou wilt, tell thou even unto-us.",
+    "Now all the rest, as many as had escaped sheer destruction, were at home, safe from both war and sea, but Odysseus alone, filled with longing for his return and for his wife, did the queenly nymph Calypso, that bright goddess, keep back in her hollow caves, yearning that he should be her husband. But when, as the seasons revolved, the year came in which the gods had ordained that he should return home to Ithaca, not even there was he free from toils, even among his own felk. And all the gods"
+   ]
+  },
+  {
+   "header": null,
+   "paras": []
+  },
+  {
+   "header": null,
+   "paras": []
+  },
+  {
+   "header": null,
+   "paras": [
+    "\"AXN’ o pev AlPiorras petexiabe tTHAOO éovtas, AlOioras tol dx0a Sedaiatat, Eoxyato avopav, of wev Sucopévov “Trepiovos of 8 aviovtos, aVTLOWY Ta’pwY Te Kal apver@v ExaTouBns. 25 Ys ies Aerts Saat VE 5 \\ / oi 68 SH a &v0 & of éréprreto Sati mapnpevos oi 5é 67 adrXot Znvos évi peydporow ‘OrXvurriov dOpoot hoav. toiot 5é wvOwy Hpye TaTHp avdpav Te Oeay Te pvncato yap Kata Oupov apdpovos Aiyiobouo, tov p “Ayapepuvovidns tyrexAuTOs Extar 'Opértys: ‘30. Tov 6 y émipynobels Ere alavatoist pweTnvea*",
+    "A b , e \\ Boy bd + opnow atacbanrinow vmép wopov adye’ Exovow, ws kal viv Aiysobos vmép popov ’Atpeldao 35 yi adoyov pvnotnv, Tov & éxtave vootncavta, Oo \\ ? \\ bs 3 \\ , e oy e Lad eldws aimuv OrXeOpov, érEi pO ot eltropev pes, ‘Eppetav méurpavtes, evoKxomov apyeipovTny, nT avrov KTeivery pte pydacbaL aKoLTiVv éx yap ‘Opéctao tiaws éooetar Atpetidao, 40 ommot av nBQnon Te Kal ts ipwetpeTas ! ains. as pal? ‘Eppeias, adr’ od hpévas Aiyicboto mel0 ayaba ppovéwy: viv & dOpoa wavt améticev.”",
+    "1 iuetperar: émiBhoerat.",
+    "1 It seems best to regard this epithet, for purposes of translation, as a proper name. The word doubtless means"
+   ]
+  },
+  {
+   "header": null,
+   "paras": []
+  },
+  {
+   "header": [
+    20,
+    43
+   ],
+   "paras": [
+    "pitied him save Poseidon; but he continued to rage unceasingly against godlike Odysseus until at length he reached his own land.",
+    "Howbeit Poseidon had gone among the far-off Ethiopians—the Ethiopians who dwell sundered in twain, the farthermost of men, some where Hyperion sets and some where he rises, there to receive a hecatomb of bulls and rams, and there he was taking his joy, sitting at the feast; but the other gods were gathered together in the halls of Olympian Zeus. Among them the father of gods and men was first to speak, for in his heart he thought of noble Aegisthus, whom far-famed Orestes, Agamemnon’s son, had slain. Thinking on him he spoke among the immortals, and said: bby",
+    "“ Look you now, how ready mortals are to blame the gods.. It is from us, they say, that evils come, but they even of themselves, through their own blind folly, have sorrows beyond that which is ordained. Even as now Aegisthus, beyond that which was ordained, took to himself the wedded wife of the son of Atreus, and slew him on his return, though well he knew of sheer destruction, seeing that we spake to him before, sending Hermes, the keen-sighted Argeiphontes,! that he should neither slay the man nor woo his wife; for from Orestes:. shall come vengeance for the son of Atreus when once he has come to manhood and longs for his own land. So Hermes spoke, but for all his good intent he prevailed not upon the heart of Aegisthus; and now he has paid the full price of all.”",
+    "**the swift appearer” (root gav). The rendering ‘‘ slayer of Argus” (root gev) is inadmissible, as there is no trace of the Argus-myth in Homer. :"
+   ]
+  },
+  {
+   "header": null,
+   "paras": [
+    "Tov & net Ber’ érevta Oed, spraua dais “AO hyn arte maT ep aperepe Kpovidn, o Urare KpEeLovT@y, 45 kal rinv Keivds ye éoLKoTe KEiTaL O€Op@” &s dmdNolTo Kal GANOs, STs ToLADTAa ye pétors Grr wor apd ’Odvoqe Saippo Saierat Hrop, Suvapope, os 87 dn0a hirov dro THpaTa TacxXet vio ev audipvTn, 601 T duparos éots Paracons. 50 vioos Sevdpnecca, Oca 5 év Sopara vate, \"Arravtos Ouyatnp or0ddpovos, bs Te Oardoans maons BévOea older, yer SE Te KioVas AUTOS paxpas, at yatav Te Kal ovpavov audis EXovow, TOU Ouyarnp SvaTHVvOV odupopevov KATEPUKEL, 55 aiel dé Haraxoior Kal aipudtoret NOyota wv déryet, 8 Srres ‘1dxns érriAnoeTat* abrap ‘Odvacets, (éuevos Kal KaTrvov aTroOp@akovTa vonaat As yains, Oavéew ipeipetar. ovd€ vu coi Trep évtpérretat hirov Hrop, Odvpie. ov vd T Odvaceds 60 ’Apyciov mapa yynuol Xapitero iepa pélov Tpotn év evpein; TL vd of Tocov wdvaao, Led;”"
+   ]
+  },
+  {
+   "header": null,
+   "paras": []
+  },
+  {
+   "header": [
+    44,
+    69
+   ],
+   "paras": [
+    "Then the goddess, flashing-eyed! Athene, answered him: “Father of us all, thou son of Cronos, high above all lords, aye, verily that man lies low in a destruction that is his due; so, too, may any other also be destroyed who does such deeds, But my heart is torn for wise Odysseus, hapless man, who far from his friends has long been suffering woes in a sea-girt isle, where is the navel of the sea. ‘Tis a wooded isle, and therein dwells a goddess, daughter of Atlas of baneful mind, who knows the depths of: every sea, and himself holds the tall pillars which keep earth and heaven apart. His daughter it is that keeps back that wretched, sorrowing man; and ever with soft and wheedling words she beguiles him that he may forget Ithaca. But Odysseus, in his longing to see were it but the smoke leaping up",
+    "from his own land, yearns to die. Yet thy heart —",
+    "doth not regard it, Olympian. Did not Odysseus beside the ships of the Argives offer thee sacrifice without stint in the broad land of Troy? Wherefore then didst thou conceive such wrath? against him,",
+    "Then Zeus, the cloud-gatherer, answered her and said: “ My child, what a word has escaped the barrier of thy teeth? How should I, then, forget godlike Odysseus, who is beyond all mortals in wisdom, and beyond all has paid sacrifice to “the immortal gods, who hold broad heaven? Nay, it is Poseidon, the earth-enfolder, who is ever filled with stubborn wrath because of the Cyclops, whom Odysseus blinded of"
+   ]
+  },
+  {
+   "header": null,
+   "paras": [
+    "avtTiOeov Tlodvdnpov, 6 dov Kpatos éaTl Heya Tov naow Kuxrorecoe' Oowoa bé pv Téxe VU, Popxvvos Ouyatnp ados atpuyétoo HESOVTOS, év orréaoat yAadupotar Iloceddwue pyeioa. éx Tov on ‘Odveja ToceSdev évootx Pov ov TL KAT aKTElVel, mrater 5 amo marpioos ains. arr’ ayel’, nets olde trepiprpal@peIa TavTes vooTOV, Orrws. ENO noe: Tlocerddwv dé HeOnoet Ov YOAov\" ov bev yap Te duvncetat a ayia TAaVT@V abavatoy aéxnte Jeay épidaivéuev olos.”"
+   ]
+  },
+  {
+   "header": null,
+   "paras": []
+  },
+  {
+   "header": null,
+   "paras": []
+  },
+  {
+   "header": null,
+   "paras": []
+  },
+  {
+   "header": [
+    70,
+    95
+   ],
+   "paras": [
+    "his eye—even the godlike Polyphemus, whose might is greatest among all the Cyclopes; and the nymph Thoosa bore him, daughter of Phorcys who rules over the unresting! sea; for in the hollow caves she lay with Poseidon. From that time forth Poseidon, the earth-shaker, does not indeed slay Odysseus, but makes him a wanderer from his native land. But come, let us who are here all take thought of his return, that he may come home; and Poseidon will let go his anger, for he will in no wise be able, against all the immortal gods and in their despite, to contend alone.”",
+    "Then the goddess, flashing-eyed Athene, answered him: “ Father of us all, thou son of Cronos, high above all lords, if indeed this is now well pleasing to the blessed gods, that the wise Odysseus should return to his own home, let us send forth Hermes, the messenger, Argeiphontes, to the isle Ogygia, that with all speed he may declare to the fair-tressed nymph our fixed resolve, even the return of Odysseus of the steadfast heart, that he may come home. But, as for me, I will go to Ithaca, that I may the more arouse his son, and set courage in his heart to call to an assembly the long-haired Achaeans, and speak out his word to all the wooers, who are ever slaying his thronging sheep and his sleek? kine of shambling gait. And I will guide him to Sparta and to sandy Pylos, to seek tidings of the return of his dear father, if haply he may hear of it, that good report may be his among men.”",
+    "2 €dixas is a word of uncertain etymology. The rendering given above connects it with o¢Aas. Others understand it as referring to the ‘‘ crumpled” horns of cattle, or treat it as",
+    "virtually equivalent to ¢«iAlmodas. The ancients took the word to mean ‘‘ black.”"
+   ]
+  },
+  {
+   "header": null,
+   "paras": []
+  },
+  {
+   "header": null,
+   "paras": [
+    "Os ettrodo’ bd Toco edjoaTo KANG hopes auBpocra Xpvo esa, Ta poy épov Hey eg brypry } nO én atretpova yatav apa TVOLTS avé{L0L0* eteTo & aAKipmov EyxXos; aKaypévov oF YAXKO, Bp.0d péya ott Bapov, TO Sdpynot otixas avdpav pow, toiciv te KoTécceTar OBpiw“oTraTpN.",
+    "BA 88 Kar’ OvdAVuTOLIO Kapnrev ai~aca, oth S lOdkns evi Syne ert mpoPvpors \"Oducijos, ovdod én avdrclou: wahdun & Eve yadXxKeov &yxos, eLoouévn Ecivm, Tadiwy jyntops Mevtn. evpe & dpa puvnothpas aynvopas. ot pev ererta Tweacoto, mporapo.le Oupdwy Ouuov étepTov Apevot év pivotot Boar, ods Extavov avTot* xnpukes & avtotot Kal oTpynpol Oepazrovtes of pev oivoy éwoyor evil Kpntnpat Kal Ddwp, of © avte oroyyolot ToAVTpHTOLoL TpaTrétas",
+    "doa dpevos maTép éoOXov evi dpeciv, et 1robev EehO wv",
+    "Una Ti pov TOV eV oxedacw Kata Samara Gein,",
+    "ToeNY 8 aités éyor cal Sopaci? olow dvdooos.",
+    "BA & iOvs mpoPvpo.o, veueranOn S evi Oup@"
+   ]
+  },
+  {
+   "header": null,
+   "paras": []
+  },
+  {
+   "header": null,
+   "paras": []
+  },
+  {
+   "header": null,
+   "paras": []
+  },
+  {
+   "header": null,
+   "paras": []
+  },
+  {
+   "header": null,
+   "paras": []
+  },
+  {
+   "header": [
+    96,
+    119
+   ],
+   "paras": [
+    "So she spoke, and bound beneath her feet her beautiful. sandals, immortal,! golden, which were wont to bear her both over the waters of the sea and over the boundless land swift as the blasts of the wind. And she took her mighty spear, tipped with sharp bronze, heavy and huge and strong, wherewith she vanquishes the ranks of men—of warriors, with whom she is wroth, she, the daughter of the mighty sire. “Then she went darting down from the heights of Olympus, and took her stand in the land of Ithaca at the outer gate of Odysseus, on the threshold of the court. In her hand she held the spear of bronze, and she was in the likeness of a stranger, Mentes, the leader of the Taphians. There she found the proud wooers. They were taking their pleasure at draughts in front of the doors, sitting on the hides of oxen which they themselves had slain ; and of the heralds? and busy squires, some were mixing wine and water for them in bowls, others again were washing the tables with porous sponges and setting them forth, while still others were portioning out meats in abundance.",
+    "Her the godlike Telemachus was far the first to see, for he was sitting among the wooers, sad at heart, seeing in thought his noble father, should he perchance come from somewhere and make a scattering of the wooers in the palace, and himself win honour and rule over his own house. As he thought of these things, sitting among the wooers, he beheld Athene, and he went straight to the outer door; for in his heart he counted it shame that a stranger",
+    "2 It has seemed better to render the word xjpvt uniformly by ‘‘herald,” although the meanings range from ‘‘ herald”",
+    "in battle scenes to ‘‘ page” -or ‘‘ henchman” in scenes por- — traying life in the palace."
+   ]
+  },
+  {
+   "header": null,
+   "paras": [
+    "Ecivov 8nOa Oupnow édeotapev’ éyybOe 8 ards —-120 yelp ere SeEvtepnv nal edéEato yddKeov éyyos, Kai uv dovncas érea TTEpoEevTA Tpoanvoa: “ Xaipe, Feive, map dupe prrjoea avtap erecta Seirrvov Tacaapevos pvOjoceat STTEO GE YP. “Os eitrov rye’, ) 8 Exrrero Tladdas ’AOnvn. 125 of & Ore Oy Pp &vtocbev Ecav Sopov wnroio, eyyvos wév p’ Extnoe hépwv Tpds Kiova paKpnv Sovpodoxns évtocbev év&dov, évOa mep adda éyxe Oducaios tarxacidpovos tatato Todd, autny & és Opovor eicev dywv, Td Nita TeTdGaas, 130 Karov dardadreov: v0 bé Ophvus troctv ev. map © avtos Kduc pov Oéto Trotkirov, éxTobev ddrwV punotypev, un Ecivos avinbels opupayd@ deitrv@ adnoetev, Urreppidroot petedOwr, 7d iva pw Tepl TaTpPOS aTroLYyopévoLO EpotTo. 135 xépuiBa 8 audirroros mpoxow éwéyeve Pépovea Kan Ypvoeiyn, UTép apyupéoto AéBNTOS, vilpacOa: twapa Oé Ecotny érdvucce TpaTefav. aitov & aidoin tauin tapéOnKe hépovaa, eldata TOAN éribcioa, yaptlowéevn TapeovTav: 140 Sartpos O€ Kpe@v Tivaxas TapéOnxev deipas TavToimy, mapa Sé oft TiDEL yYpvoELa KUTTEAXA* Kijpv& & avtotow Cam’ ér@yeto oivoyoevav. Es 8 4AOov pvnotipes dyjvopes. of pev érerta é£eins ECovto Kata Kdtopmovs Te Opovous Te, 145 Toict Oe KnpuKes ev Ddwp em yeipas Exyevay,"
+   ]
+  },
+  {
+   "header": null,
+   "paras": []
+  },
+  {
+   "header": [
+    120,
+    146
+   ],
+   "paras": [
+    "should stand long at the gates. So, drawing near, he clasped her right hand, and took from her the spear of bronze; and he spoke, and addressed her with winged words: !",
+    "‘‘ Hail, stranger; in our house thou shalt find entertainment, and then, when thou hast tasted food, thou shalt tell of what thou hast need.”",
+    "So saying, he led the way,and Pallas Athene followed. And when they were within the lofty house, he bore the spear and set it against a tall pillar in a polished spear-rack, where were set many spears besides, even those of Odysseus of the steadfast heart. Athene herself he led and seated on a chair, spreading a linen cloth beneath—a beautiful chair, richly-wrought,? and below was a footstool for the feet. Beside it he placed for himself an inlaid seat, apart from the others, the wooers, lest the stranger, vexed by their din, should loathe the meal, seeing that he was in the company of overweening men ; and also that he might ask him about his father that was gone. Then a handmaid brought water for the hands in a fair pitcher of gold, and poured it over a silver basin for them to wash, and beside them drew up a polished table. And the grave housewife brought and set before them bread, and therewith dainties in abundance, giving freely of her store. And a carver lifted up and placed before them platters of all manner of meats, and set by them golden goblets, while a herald ever walked to and fro pouring them wine.",
+    "Then in came the proud wooers, and thereafter sat them down in rows on chairs and_high seats. Heralds poured water over their hands, and maid-",
+    "4 Perhaps ‘‘ carven.”:"
+   ]
+  },
+  {
+   "header": null,
+   "paras": []
+  },
+  {
+   "header": null,
+   "paras": [
+    "e > : Boe / x @€ lal / “ ” of & én’ oveial’ étrotpa mpoKeipeva Yetpas tadXov. auTap émel TOGLOS Kal cdr vos é& Epov évto HUNT TAPES, ToioL pev evi pperly adAXNa peunret, OATH T opxnoTus Te Ta yap T avabnpata datos: khpv& & év xepoiv xiPapw trepixadr<éa OfjKev Pnpio, os p’ neve Tapa pynoThpow avayKn.",
+    "avépos, ob 57 rov NevK’ ootéa TUOETAL buBp@",
+    "14 Gadrrwph : cArwph."
+   ]
+  },
+  {
+   "header": null,
+   "paras": []
+  },
+  {
+   "header": null,
+   "paras": []
+  },
+  {
+   "header": null,
+   "paras": []
+  },
+  {
+   "header": null,
+   "paras": []
+  },
+  {
+   "header": null,
+   "paras": []
+  },
+  {
+   "header": null,
+   "paras": []
+  },
+  {
+   "header": [
+    147,
+    175
+   ],
+   "paras": [
+    "servants heaped by them bread in baskets, and youths filled the bowls brim full of drink; and they put forth their hands to the good cheer lying ready before them. Now after the wooers had put from them the desire of food and drink, their hearts turned to other things, to song and to dance; for these things are the crown of a feast, And a herald put the beautiful lyre in the hands of Phemius, who sang perforce among the wooers; and he struck the chords in prelude? to his sweet lay.",
+    "But Telemachus spoke to flashing-eyed Athene, holding his head close, that the others might not hear: “ Dear stranger, wilt thou be wroth with me for the word that I shall say? These men care for things like these, the lyre and song, full easily, seeing that without atonement they devour the livelihood of another, of a man whose white bones, it may be, rot in the rain as they lie upon the mainland, or the wave rolls them in the sea. Were they to see him returned to Ithaca, they would all pray to be swifter of foot, rather than richer in gold and in raiment. But now he has thus perished by an evil doom, nor for us is there any comfort, no, not though any one of men upon the earth should say that he will come ; gone is the day of his returning. But come, tell me this, and declare it truly. Who art thou among men, and from whence? Where is thy city and where thy parents? On what manner of ship didst thou come, and how did sailors bring thee to Ithaca? Who did they declare themselves to be? For nowise, methinks, didst thou come hither on foot. And tell me this also truly, that I may know full well, whether this is thy first coming hither, or whether thou art",
+    "1 Or d&veBdAAero may be used of the voice: ‘‘so he struck the chords, and lifted up his voice in sweet song.”"
+   ]
+  },
+  {
+   "header": null,
+   "paras": []
+  },
+  {
+   "header": null,
+   "paras": [
+    "Tov 8 avTe mpoaéerme ded, prave@mes \"AOnvn’",
+    "s Tovyap éry@ TOL rata pan aT peKeos GyopevtO-",
+    "vids, aTap Taptorst pidmpeTHoray & dvaco®.",
+    "yov 8 ade Guy yt cary rvOor Ad éraporow",
+    "arhéwv em olvoT a agvTov eT Gof poous av pwmrouss",
+    "és Tepéony PeT Ta. xarxor, 4 ayo 8 aidwva oidnpov.",
+    "dy dapeve Peo pp? sar Nip vAnerTt-",
+    "Geivor 5 anor maT peolor eb oped elvat",
+    "Aaéptnv pods Tov OUKETL a aot TOME",
+    "vov 8 ajndov\" 8} yap pw epavt érrLdjpLov elval;",
+    "auTap vuv Tob éry@ pavrevoopas as evi Oup@",
+    "gb avatot Barnover KaL WS rencer Oat oLw,",
+    "obte Te pavTls ay ovT bw capa eld@S."
+   ]
+  },
+  {
+   "header": [
+    176,
+    202
+   ],
+   "paras": [
+    "indeed a friend of my father’s house. For many were the men who came to our house as strangers, since he, too, had gone to and fro! among men.” Then the goddess, flashing-eyed Athene, answered him: “ Therefore of a truth will I frankly tell thee all. I declare that I am Mentes, the son of wise Anchialus, and I am lord over the oar-loving Taphians. And now have I put in here, as thou seest, with ship and crew, while sailing over the wine-dark sea to men of strange speech, on my way to Temese for copper; and | bear with me shining iron. My ship lies yonder beside the fields away from the city, in the harbour of Rheithron, under woody Neion. Friends of one another do we declare ourselves to be, even as our fathers were, friends from of old. Nay, if thou wilt, go and ask the old warrior Laertes, who, they say, comes no more to the city, but afar in the fields suffers woes attended by an aged woman as his handmaid, who sets before him food and drink, after weariness has laid hold of his limbs, as he creeps along the slope of his vineyard plot. And now am I come, for of a truth men said that he, thy father, was among his people; but lo, the gods are thwarting him of his return. For not yet has goodly Odysseus perished on the earth, but still, I ween, he lives and is held back on the broad sea in a sea-girt isle, and cruel men keep him, a savage folk, that constrain him, haply sore against his will. Nay, I will now prophesy to thee, as the immortals put it in my heart, and as I think it shall be brought to pass, though I am in no wise a soothsayer, nor one versed in the"
+   ]
+  },
+  {
+   "header": null,
+   "paras": []
+  },
+  {
+   "header": null,
+   "paras": [
+    "aivaes wey Keharyv te kal dupata Kara Eorkas Keivo, érel Saud rotov éuioyope?’ AdAHAOLCL, mptv ye Tow és Tpoiny avaBnpuevat, év0a wep ddrdot \"Apyeiwv of dpicto: EBay Koidns evi vnvoiv:",
+    "éx Tod 8 ov7’ Odvotja éywv iSov obt’ Ew exeivos.”",
+    "Thy & ad Tyréuayos wemvupévos avtiov nda: it , cal Suit hie ‘ > ¢",
+    "Touyap eye TOl, Ecive, pan arpexews dyopevad. paTNp pev TE Me once TOU EMpmeva, auTap eye rye ovK old\" ov yap To TLS EOV yovoy avTos dveyve. ws 52) eye y' Odedov wadxapds vv Tev Eupevar vids avépos, dv KTedTEecoLy Eots Ere yipas ereTpe. viv & ds arotpotaros yéveto Ovntav avOperar, Tov mw éx hace yevér Oar, rel ov we TOUT Epecivets.”",
+    "aloyea TOAN Opowy, bs Tis TLvUTOS ye mETEAOOL.",
+    "Ti & ad Tyréuayos memvupévos avtioy nida:"
+   ]
+  },
+  {
+   "header": null,
+   "paras": []
+  },
+  {
+   "header": null,
+   "paras": []
+  },
+  {
+   "header": null,
+   "paras": []
+  },
+  {
+   "header": [
+    203,
+    230
+   ],
+   "paras": [
+    "signs of birds. Not much longer shall he be absent from his dear native land, no, not though bonds of iron hold him. He will contrive a way to return, for he is a man of many devices. But come, tell me this and declare it truly, whether indeed, tall as thou art, thou art the son of Odysseus himself. Wondrously like his are thy head and _ beautiful eyes; for full often did we consort with one another before he embarked for the land of Troy, whither others, too, the bravest of the Argives, went in their hollow ships. But since that day neither have I seen Odysseus, nor he me.”",
+    "Then wise Telemachus answered her: “ Therefore of a truth, stranger, will I frankly tell thee all. My mother says that I am his child; but I know not, for never yet did any man of himself know his own parentage. Ah, would that I had been the son of some blest man, whom old age overtook among his own possessions. But now of him who was the most ill-fated of mortal men they say that I am sprung, since thou askest me of this.”",
+    "Then the goddess, flashing-eyed Athene, answered him: “Surely, then, no nameless lineage have the gods appointed for thee in time to come, seeing that Penelope bore thee such as thou art. But come, tell me this and declare it truly. What feast, what throng is this? What need hast thou of it? Is it a drinking bout, or a wedding feast? For this plainly is no meal to which each brings his portion, with such outrage and overweening do they seem to me to be feasting in thy halls. Angered would a man be at seeing all these shameful acts, any man of sense who should come among them.”’",
+    "Then wise Telemachus answered her: “ Stranger,"
+   ]
+  },
+  {
+   "header": null,
+   "paras": []
+  },
+  {
+   "header": null,
+   "paras": [
+    "“« Fleiv’, érelt Ap 6n tabra ;« avelpeat nO€ weTarnGs, t t s eon 9 \\ Nir ep\" bédNEv ev TOTE OiKOS 05 adveLos Kal apvpwV Eupevat, Opp ETL KElvos avnp émLOnuLos ev\" a bad elds 29/ \\ \\ 4 vov © éTépws EBorovTo Geol Kaka pnTLOwVTEs, 0% KEiVOY fev GLoTOV éTTOinoaY TeEpl TaVTOV 235 avOpwrrwv, érel ov Ke Oavovts wep WS aKayoipmny, el weTa ols ETdpotot Odun Tpowv évi dyno, né pirYwY ev KEpoty, ETrEL TOAEMOV TOAUTFEVT ED. T@ Kev ot TUMBoV pev ETroinaav Ilavayanol, A \\ 2 fanart t ” LEP tx noe KE KAL © TraLdl péya KrEoS HpaT oTicco. 240 viv 0€ ply akdELWS ApTrULaL avnpeivayTo* olyeT aioTos amrvaTos, éuol & ddvvas Te yoous TE KaNALTEV. OVE TL KELVOY BdupopmeEevos aTEevayilw oiov, mel vu pol adda Geol Kaka Knbe ETevEav. Saco yap vncoow éeTiKpaTéovaly apLoToL, 245 Aovrryio te Ldn Te Kal dAnevtt ZaxvvO, no dco Kpavanv l0dxnv Kata Kolpavéovow, TOTTOL MNTEP ENV pvoVTAL, TPUYOUVGL 5é OLKOD. 9 8 ovT apvetrar oTvyepov yapov oTE TEeAEUTHY Toijnoar Ouvatat Tol dé POwvOovew edSovtes 250 olxov €uov: taxa bn we Siappaicover Kal avtov.” Tov & éradacticaca tpoonvda Iadrras ’AOyvn: \"QO, momot, } 6 TONXOV atrovyouévou ’Odvajos Sevn, 6 xe pynothpoww avardéor yeipas édein. el yap viv éhO@v Sopov ev tpwtyot Ovpnat 255 oTain, Exwv THANKA Kal dorida Kal dvo Sovpe,"
+   ]
+  },
+  {
+   "header": null,
+   "paras": []
+  },
+  {
+   "header": [
+    231,
+    256
+   ],
+   "paras": [
+    "since indeed thou dost ask and question me of this, our house once bade fair to be rich and honourable, so long as that man was still among his people. But - now the gods have willed otherwise in their evil devising, seeing that they have caused him to pass from sight as they have no other man. For I should not so grieve for his death, if he had been slain ° among his comrades in the land of the Trojans, or had died in the arms of his friends, when he had wound up the skein of war. Then would the whole host of the Achaeans have made him a tomb, and for his son, too, he would have won great glory in days tocome. But as it is, the spirits of the storm! have swept him away and left no tidings: he is gone out of sight, out of hearing, and for me he has left anguish and weeping; nor do I in any wise mourn and wail for him alone, seeing that the gods have brought upon me other sore troubles. For all the princes who hold sway over the islands—Dulichium and Same and wooded Zacynthus—and those who lord it over rocky Ithaca, all these woo my mother and lay waste my house. And she neither refuses the hateful marriage, nor is she able to make an end; but they with feasting consume my substance: ere long they will bring me, too, to ruin.”",
+    "Then, stirred to anger, Pallas Athene spoke to him: “Out on it! Thou hast of a truth sore need of Odysseus that is gone, that he might put forth his hands upon the shameless wooers. Would that he might come now and take his stand at the outer gate of the house, with helmet and shield and two spears,",
+    "1 The @pruat, or ‘‘snatchers,” are in Homer personified"
+   ]
+  },
+  {
+   "header": null,
+   "paras": [
+    "ane i nothing in common with Virgil’s Harpies (Aen. iii."
+   ]
+  },
+  {
+   "header": null,
+   "paras": [
+    "Totos eo olov pu éy@ Ta TOT évonoa",
+    "pappaxov av6 popovov Sulrjpevos, oppa ot ein",
+    "tous xptec Gat Xahenpeas® ar o pev ov ol",
+    "TavTES K a@xKvpopot TE ‘yevolarTo TLKpOYyaLol TE",
+    "Gdn 7) TOL pev tavta Gedy év youvact KetTaL,",
+    "vy Kev vooTHoas arroTiceTat, he Kab ovKl,",
+    "avpuov eis aryopiy | Kadéoas Hpoas \"Ayawovs",
+    "podov mép pade maar, Geol & él wdptupos éotwv.",
+    "afr & itw és pbéyapov TAT POS péya duvapévoto*",
+    "Toda pan, daca éoixe hidrns éml TaLoos eres Oar.)",
+    "col o avT@ TUKWOS vToOncopat, ai Ke miOnat*",
+    "Epxeo TEVTOMEVOS TATPOS Sony olXopevoro,",
+    "hy Tis ToL eltrnot BpoTav, docav axovons"
+   ]
+  },
+  {
+   "header": null,
+   "paras": []
+  },
+  {
+   "header": [
+    257,
+    282
+   ],
+   "paras": [
+    "such a man as he was when I first saw him in our house drinking and making merry, on his way back from Ephyre, from the house of Ilus, son of Mermerus. For thither, too, went Odysseus in his swift ship in search of a deadly drug, that he might have wherewith to smear his bronze-tipped arrows; yet Ilus gave it not to him, for he stood in awe of the gods that are forever; but my father gave it, for he held him strangely dear. Would, I say, that in such strength Odysseus might come amongst the wooers; then should they all find swift destruction and bitterness in their wooing. Yet these things verily lie on the knees of the gods, whether he shall return and wreak vengeance in his halls, or whether he shall not; but for thyself, I bid thee take thought how thou mayest thrust forth the wooers from the hall. Come now, give ear, and hearken to my words. On the morrow call to an assembly the Achaean lords, and speak out thy word to all, and let the gods be thy witnesses. As for the wooers, bid them scatter, each to his own; and for thy mother, if her heart bids her marry, let her go back to the hall of her mighty father, and there they will prepare a wedding feast, and make ready the gifts! full many—aye, all that should follow after a well-loved daughter. And to thyself will I give wise counsel, if thou wilt hearken. Man with twenty rowers the best ship thou hast, and go to seek tidings of thy father, that has long been gone, if haply any mortal may tell",
+    "but we must still think of the gifts as brought by the wooers, even though they were subsequently given to the bride by her parents. Owing to this difficulty many scholars reject line 278 (and ii. 197), und take of 5¢ of the wooers, not of the kinsfolk of Penelope."
+   ]
+  },
+  {
+   "header": null,
+   "paras": []
+  },
+  {
+   "header": null,
+   "paras": [
+    "éx Atos, ) Te wadduota péper KArA€oS avOpwTroict. moata pev és ILvrov édXO€ Kal eipeo Néeatopa dior, xeibev b€ Sraptnvde trapa EavOov Mevédaov! Os yap Sevtatos HAGev AYaav yadKoyLT@VOD. el ev Kev TaTpos BioTov Kal vooToV aKxovans, hv dv Tpvxopevos tep ete TAains éviavTov el 6€ Ke TEOVNOTOS aKovons und eT €oVTOS, vootnaas 61 érerta pidrnv és Tatpioa yaiav ona Té Ob xevar Kal él Krépea xtepelEat TOANA Mar, boca Eotke, Kal avéps untépa Sodvat. avrap émny 6) TavTa TeXeUTHONS TE Kal EpEns, ppatecOar 6) émerta Kata dpéva Kal Kata Ovpov OTT WS KE pYnTTHpas évl peydpoloe TEOtot Kteluns ne Sod@ 7 audaddov: ovb€é Ti ae yp? yntidas oyéew, érrel odxéeTL THALKOS Eoot. } ovK ates olov K>.€0s EAXaBeE Sios \"Opéorys Tmavtas ém’ avOpwtrous, eel Extave TaTpopoviaa, AlytoOov Sorountiv, 6 ot watépa KNUTOV ExTA; Kal ov, hiros, udra yap a opow KaXov TE peyav TE, adKiuos ao’, iva Tis ce Kal oruyoven év El7rn. avTap éywu érl via Oonv Katedevoopat HO HO €TApoOUS, Ol TOU pe MAN AoYaNowa MEévoOVTES* gol 5 avT@ medéto, Kal éwav éutraveo pvOwv.” Tv & av Tyréuayos memvupévos avtiov nuda: “Fei, 7 Tou wev Tavta ira dpovéwy ayopeveis, @S TE TATHP O TALL, Kal OV TOTE ANTOMaL AUTOY. GaXX’ aye viv éripervov, érretyomevos Trep oOoto, oppa Noeooduevos Te TeTapTrOpEvos TE Hirov KAP, Sapov Exwv eri via Kins, yalpov évl upd,"
+   ]
+  },
+  {
+   "header": null,
+   "paras": []
+  },
+  {
+   "header": null,
+   "paras": []
+  },
+  {
+   "header": null,
+   "paras": []
+  },
+  {
+   "header": null,
+   "paras": []
+  },
+  {
+   "header": null,
+   "paras": []
+  },
+  {
+   "header": null,
+   "paras": []
+  },
+  {
+   "header": [
+    283,
+    311
+   ],
+   "paras": [
+    "thee, or thou mayest hear a voice from Zeus, which oftenest brings tidings to men. First go to Pylos and question goodly Nestor, and from thence to Sparta to fair-haired Menelaus; for he was the last to reach home of the brazen-coated Achaeans. If so be thou shalt hear that thy father is alive and coming home, then verily, though thou art sore afflicted, thou couldst endure for yet a year. But if thou shalt hear that he is dead and gone, then return to thy dear native land and heap up a mound for him, and over it pay funeral rites, full many as is due, and give thy mother to a husband. Then when thou hast done all this and brought it to an end, thereafter take thought in mind and heart how thou mayest slay the wooers in thy halls whether by guile or openly ; for it beseems thee not to practise childish ways, since thou art no longer of such an age. Or hast thou not heard what fame the goodly Orestes won among all mankind when he slew his father’s murderer, the guileful Aegisthus, for that he slew his glorious father? Thou too, my friend, for_I see _ that thou art comely and tall, be thou valiant, that many an one of men yet to be born may praise thee. But now I will go down to my swift ship and my comrades, who, methinks, are chafing much at waiting forme. For thyself, give heed and have regard to",
+    "Then wise Telemachus answered her: “Stranger, in truth thou speakest these things with kindly thought, as a father to his son, and never will | forget them. But come now, tarry, eager though thou art to be gone, in order that when thou hast bathed and satisfied thy heart to the full, thou mayest go to thy ship glad in spirit, and bearitig a gift costly"
+   ]
+  },
+  {
+   "header": null,
+   "paras": []
+  },
+  {
+   "header": null,
+   "paras": [
+    "‘H aS ie ee”. Bre roy x n \"AOR",
+    "ev ap WS ETrOovc aTréBn yAXauvKa@Tis AOnyn, v 7 A > U / a Jy ae nr dpvis 8 Gs avotrara SueTTTaTo* TOS evi Ovpo 320 OjKe wévos Kal Odpoos, vréuvnoév Té € TATPOS n wy >A XN s € Q\\ ee tee. : , padXov Er H TO mapoilev. o 5é dpecly Hot vonoas OduBnoev Kata Ovyov' dicato yap Oeov eivar.",
+    "Kripaca & inynrnv cateByoerto olo Sopouo, 330 > ” ica a » Oy | / 4> of OvK olin, dua TH ye Kal Guditroros SV’ ErrovTo. 9 8 dre 6n wvnothpas adpixeto Sia yuvatkar, oT pa Tapa otabuov Téyeos TUKA TrOLNTOLO, dvTa Tapedav cyouevn ALTTAapa KpnoEuva* ’ / > + € ae etaew 4 f appitronos 8 apa of Kedvn Exatepe TapécTn. 335 Saxpicaca © érerta tmpocnvoa Oeiov aordor\" “Dy AAA yap AAX av 0 } ié HL, TOANA yap a\\Xa Bpotav OerxTH pia oldas, épy’ avdpav te Oedy Te, Ta TE KAELOVELY aoLdol*"
+   ]
+  },
+  {
+   "header": null,
+   "paras": []
+  },
+  {
+   "header": [
+    312,
+    338
+   ],
+   "paras": [
+    "and very beautiful, which shall be to thee an heirloom from me, even such a gift as dear friends give to friends.”",
+    "Then the goddess, flashing-eyed Athene, answered him: “Stay me now no longer, when I am eager to be gone, and whatsoever gift thy heart bids thee give me, give it when I come back, to bear to my home, choosing a right beautiful one; it shall bring thee its worth in return.” i",
+    "So spoke the goddess, flashing-eyed Athene, and departed, flying upward! as a bird; and in his heart she put strength and courage, and made him think of his father even more than aforetime. And in his mind he marked her and marvelled, for he deemed that she was a god; and straightway he went among the wooers, a godlike man.",
+    "For them the famous minstrel was singing, and they sat in silence listening; and he sang of the return of the Achaeans—the woeful return from Troy which Pallas Athene laid upon them. And _ from her upper chamber the daughter of Icarius, wise Penelope, heard his wondrous song, and she went down the high stairway from her chamber, not alone, for two handmaids attended her. Now when the fair lady had come to the wooers, she stood by the doorpost of the well-built hall, holding before her face her shining veil; and a faithful handmaid stood on either side of her, Then she burst into tears, and spoke to the divine minstrel :",
+    "“Phemius, many other things thou knowest to charm mortals, deeds of men and gods which min-",
+    "to be the name of a bird. Others give it the meaning ‘‘invisibly,” and still others render ‘‘ through the openings (mat) in the roof.”"
+   ]
+  },
+  {
+   "header": null,
+   "paras": []
+  },
+  {
+   "header": null,
+   "paras": [
+    "TOV é&y yé ope dierde T apr jLevos, ol be oLwTT oivov TLVOVTOV\" TAUTNS: & atotmave aousis 340 AVYPTISs n Té pot alel evi atynOecat didov “7p TELPEL, émet pe Hadar Kabixero mévOos ahactor. ToLnv yap Keparny moO pepunwevn altel, avdpos, TOU Khéos evpv Kal’ ‘EXXdda Kal pécov Thv 0 av Ty répaxos TETVUMEVOS avriov nvda: 345 ts Mijrep é €u, Tt T apa PO ovées € épinpov ao.oov TépTeLy O77 OL VOOS OpyuTat; ov vv T aovdol aitiot, adrAd TOO Zevs airtvos, OS TE Sidwow avopaciy aRPNITHIW, OT WS eOeATW, € EKAOTO. TOUT S od véuects Aavady Kady olrov deidew: 350 THY yap aoLony wadrov émiK€loue avd pwrot, q Tus AKOVOVTET OL VEWTATN appiTehnTat. gol eT LTOAMATO Kpadin Kab Oupos a aKovew ov yap Odvacers oios am@nhece vooTLwov 7) ap €v Tot, Tool 6é Kal aNdot pares dXoVTO. 355 aXN eis oixov iobca TA ao auThs épya Koube,” iorov T NAAKATHY TE, Kal appiTrodota KéNeve epyov émroixeo Bau: pd0os S avdperar pena es Tact, padre & €uot rod yap Kpdtos ear’ evi oike.” ‘H ey JauBynoaca. mad oixovoe BeByxer: 360 mawdos yap woOov Temvupévov évOeTo Oupe. és O Urep@. avaBaca aby auditoroot yuvacki traiev éret \"Odvona pirov Toaw, ddpa of Urvov novv él Brehadporar Bare yraveatis AOnvn."
+   ]
+  },
+  {
+   "header": null,
+   "paras": []
+  },
+  {
+   "header": [
+    339,
+    364
+   ],
+   "paras": [
+    "strels make famous. Sing them one of these, as thou sittest here, and let them drink their wine in silence. But cease from this woeful song which ever harrows the heart in my breast, for upon me above all women has come a sorrow not to be forgotten. So dear a head do I ever remember with longing, even my husband, whose fame is wide through Hellas and mid-Argos.”’}",
+    "Then wise Telemachus answered her: ‘My mother, why dost thou begrudge the good minstrel to give pleasure in whatever way his heart is moved? It is not minstrels that are to blame, but Zeus, I ween, is to blame, who gives to men that live by toil,? to each one as he will. With this man no one can be wroth if he sings of the evil doom of the Danaans; for men praise that song the most which comes the newest to their ears. For thyself, let thy heart and soul endure to listen; for not Odysseus alone lost in Troy the day of his return, but many others likewise perished. Nay, go to thy chamber, and busy thyself with thine own tasks, the loom and the distaff, and bid thy handmaids ply their tasks; but speech shall be for men, for all, but most of all for me; since mine is the authority in the house.”",
+    "She then, seized with wonder, went back to her chamber, for she laid to heart the wise saying of her son. Up to her upper chamber she went with her handmaids, and then bewailed Odysseus, her dear husband, until flashing-eyed Athene cast sweet sleep upon her eyelids.",
+    "1 The phrase probably means no more than “‘ throughout the length and breadth of Greece.”",
+    "2 Others render “that live by bread,” and still others ‘* gain-getting.”"
+   ]
+  },
+  {
+   "header": null,
+   "paras": []
+  },
+  {
+   "header": null,
+   "paras": [
+    "“ Mntpos éuns pvnothpes vmépBiov UBpi éxovtes,"
+   ]
+  },
+  {
+   "header": null,
+   "paras": []
+  },
+  {
+   "header": null,
+   "paras": []
+  },
+  {
+   "header": null,
+   "paras": []
+  },
+  {
+   "header": null,
+   "paras": [
+    "“Os pal’, of 8 dpa twavtes Oba& év yeiheot Hives",
+    "Tnréuayov Oavpalov, 6 Oapcaréws aydpever.",
+    "TOLNoELEV, & TOL yEvEen TAaTpwLOV eaTLY.",
+    "2h Kal wot veneojoeas: ef mép por kal dydooen, “even though thou be angry.”"
+   ]
+  },
+  {
+   "header": null,
+   "paras": []
+  },
+  {
+   "header": null,
+   "paras": []
+  },
+  {
+   "header": [
+    365,
+    392
+   ],
+   "paras": [
+    "But the wooers broke into uproar throughout the shadowy halls, and all prayed, each that he might lie by her side. And among them wise Telemachus was the first to speak :",
+    "“ Wooers of my mother, overweening in your insolence, for the present let us make merry with feasting, but let there be no brawling; for this is a goodly thing, to listen to a minstrel such as this man is, like to the gods in voice.\" But in the morning let us go to the assembly and take our seats, one and all, that I may declare my word to you outright that you depart from these halls. Prepare you other feasts, eating your own substance and changing from house to house. But if this seems in your eyes to be a better and more profitable thing, that one man’s livelihood should be ruined without atonement, waste ye it. But I will call upon the gods that are forever, if haply Zeus may grant that deeds of requital may be wrought. Without atonement, then, should ye perish within my halls.”",
+    "So he spoke, and they all bit their lips and marvelled at Telemachus, for that he spoke boldly.",
+    "Then Antinous, son of Eupeithes, answered him: « Telemachus, verily the gods themselves are teaching thee to be a man of vaunting tongue, and to speak with boldness. May the son of Cronos never make thee king in sea-girt Ithaca, which thing is by birth thy heritage.”",
+    "Then wise Telemachus answered him: ‘‘ Antinous, wilt thou be wroth with me for the word that I shall say? Even this should I be glad to accept from the hand of Zeus. Thinkest thou indeed that this is the worst fate among men? Nay, it is no bad thing to be a king. Straightway one’s house grows rich and"
+   ]
+  },
+  {
+   "header": null,
+   "paras": []
+  },
+  {
+   "header": null,
+   "paras": []
+  },
+  {
+   "header": [
+    393,
+    421
+   ],
+   "paras": [
+    "oneself is held in greater honour. However, there are other kings of the Achaeans full many in seagirt Ithaca, both young and old. One of these haply may have this place, since goodly Odysseus is dead. But I will be lord of our own house and of the slaves that goodly Odysseus won for me.”",
+    "Then Eurymachus, son of Polybus, answered him: “ Telemachus, this matter verily lies on the knees of the gods, who of the Achaeans shall be king in seagirt Ithaca; but as for thy possessions, thou mayest keep them thyself, and be lord in thine own house. Never may that man come who by violence and against thy will shall wrest thy possessions from thee, while men yet live in Ithaca. But I am fain, good sir, to ask thee of the stranger, whence this man comes. Of what land does he declare himself to be? Where are his kinsmen and his native fields? Does he bring some tidings of thy father’s coming, or came he hither in furtherance of some matter of his own? How he started up, and was straightway gone! Nor did he wait to be known; and yet he seemed no base man to look upon.”",
+    "Then wise Telemachus answered him: “Eurymachus, surely my father’s home-coming is lost and gone. No longer do I put trust in tidings, whencesoever they may come, nor reck I of any prophecy which my mother haply may learn of a seer, when she has called him to the hall. But this stranger is a friend of my father’s house from Taphos. He declares that he is Mentes, son of wise Anchialus, and he is lord over the oar-loving Taphians.”’",
+    "So spoke Telemachus, but in his heart he knew the immortal goddess.",
+    "Now the wooers turned to the dance and to glad-"
+   ]
+  },
+  {
+   "header": null,
+   "paras": [
+    "Tpewrapevor TéptrovtTo, wévov & érl Emepov éOeiv. Tolot O€ TepTromévotat pédas emi Eamepos 7)AOE° 5 ToTe Kaxxelovtes Bav olKovee Exac Tos. Tnréuayxos 8, 60c of OddNamos TEepitKarr€os avANS tyros Sédunto TepiaKkéerrT@ Evl YOO, &v0’ Bn eis edv_v. ToAAA pect pepunpiCov. To 8 ap ap aidopévas Saidas hépe xedva idvia Evpvcrer’, Onros Ovyatnp UWeronvopisao, THv Tote Aaéptns mpiato KkTedtecow éotow",
+    "/ es peas La > / > ee mpwOnBnv ét’ éodoar, éecxocaBoa § édaxev, ica 5é pw Kedvij adoxo Tiev év peydpoiow, evvy © ov mort EutxTo, Yorov & adéeLvE yuVaLKos* 4 Ay A A > / eh. / | ae / ol dw aiOopévas daidas dhépe, kai é wadiota Sumdov diréecke, cal érpehe tuTOov éovta. witev € OUpas Oadamov TvKa ToLNTOIO, eero & év KT pe, paraxov & éxduve KeT@va Kal Tov Bey ypains muctynd€os éwBanre Xepow. 2) pev TOV mrvgaca Kal doKkjcaca xerava, macodhep dyKpewdoaca Tapa TpnToice NEXeroe Bij p p iwev eK Fardpovo, Ovpny o em épvoge Kopov”n apyupen, emt O€ KANO éTdvUaceD imdvro. év0’ & ye TAYVUXLOS, KEK au ppevOs 0l0S GTO, - Bovreve dpeoly now oddv thv rédhpad ’AOnjvn."
+   ]
+  },
+  {
+   "header": null,
+   "paras": []
+  },
+  {
+   "header": null,
+   "paras": []
+  },
+  {
+   "header": null,
+   "paras": []
+  },
+  {
+   "header": null,
+   "paras": []
+  },
+  {
+   "header": [
+    422,
+    444
+   ],
+   "paras": [
+    "some song, and made them merry, and waited till evening should come; and as they made merry dark evening came upon them. Then they went, each man to his house, to take their rest. But Telemachus, where his chamber was built in the beautiful court, high, in a place of wide outlook, thither went to his bed, pondering many things in mind; and with him, bearing blazing torches, went true-hearted Eurycleia, daughter of Ops, son of Peisenor. Her long ago Laertes had bought with his wealth, when she was in her first youth, and gave for her the price of twenty oxen; and he honoured her even as he honoured his faithful wife in his halls, but he never lay with her in love, for he shunned the wrath of his wife. She it was who bore for Telemachus the blazing torches; for she of all the handmaids loved him most, and had nursed him when he was a child. He opened the doors of the well-built chamber, sat down on the bed, and took off his soft tunic and laid it in the wise old woman’s hands. And she folded and smoothed the tunic and hung it on a peg beside the corded ! bedstead, and then went forth from the chamber, drawing the door to by its silver handle, and driving the bolt home with the thong. So there, the night through, wrapped in a fleece of wool, he pondered in his mind upon the journey which Athene had shewn him."
+   ]
+  },
+  {
+   "header": null,
+   "paras": []
+  },
+  {
+   "header": null,
+   "paras": []
+  },
+  {
+   "header": null,
+   "paras": []
+  }
+ ],
+ "paragraphs": [
+  "Tet: me, O Muse, of the man of many devices, who wandered full many ways after he had sacked the sacred citadel of Troy. Many were the men whose cities he saw and whose mind he learned, aye, and many the woes he suffered in his heart upon the sea, seeking to win his own life and the return of his comrades. Yet even so he saved not his comrades, though he desired it sore, for through their own blind folly they perished—fools, who devoured the kine of Helios Hyperion ; but he took from them the day of their returning. Of these things, goddess, daughter of Zeus, beginning where thou wilt, tell thou even unto-us.",
+  "Now all the rest, as many as had escaped sheer destruction, were at home, safe from both war and sea, but Odysseus alone, filled with longing for his return and for his wife, did the queenly nymph Calypso, that bright goddess, keep back in her hollow caves, yearning that he should be her husband. But when, as the seasons revolved, the year came in which the gods had ordained that he should return home to Ithaca, not even there was he free from toils, even among his own felk. And all the gods",
+  "\"AXN’ o pev AlPiorras petexiabe tTHAOO éovtas, AlOioras tol dx0a Sedaiatat, Eoxyato avopav, of wev Sucopévov “Trepiovos of 8 aviovtos, aVTLOWY Ta’pwY Te Kal apver@v ExaTouBns. 25 Ys ies Aerts Saat VE 5 \\ / oi 68 SH a &v0 & of éréprreto Sati mapnpevos oi 5é 67 adrXot Znvos évi peydporow ‘OrXvurriov dOpoot hoav. toiot 5é wvOwy Hpye TaTHp avdpav Te Oeay Te pvncato yap Kata Oupov apdpovos Aiyiobouo, tov p “Ayapepuvovidns tyrexAuTOs Extar 'Opértys: ‘30. Tov 6 y émipynobels Ere alavatoist pweTnvea*",
+  "A b , e \\ Boy bd + opnow atacbanrinow vmép wopov adye’ Exovow, ws kal viv Aiysobos vmép popov ’Atpeldao 35 yi adoyov pvnotnv, Tov & éxtave vootncavta, Oo \\ ? \\ bs 3 \\ , e oy e Lad eldws aimuv OrXeOpov, érEi pO ot eltropev pes, ‘Eppetav méurpavtes, evoKxomov apyeipovTny, nT avrov KTeivery pte pydacbaL aKoLTiVv éx yap ‘Opéctao tiaws éooetar Atpetidao, 40 ommot av nBQnon Te Kal ts ipwetpeTas ! ains. as pal? ‘Eppeias, adr’ od hpévas Aiyicboto mel0 ayaba ppovéwy: viv & dOpoa wavt améticev.”",
+  "1 iuetperar: émiBhoerat.",
+  "1 It seems best to regard this epithet, for purposes of translation, as a proper name. The word doubtless means",
+  "pitied him save Poseidon; but he continued to rage unceasingly against godlike Odysseus until at length he reached his own land.",
+  "Howbeit Poseidon had gone among the far-off Ethiopians—the Ethiopians who dwell sundered in twain, the farthermost of men, some where Hyperion sets and some where he rises, there to receive a hecatomb of bulls and rams, and there he was taking his joy, sitting at the feast; but the other gods were gathered together in the halls of Olympian Zeus. Among them the father of gods and men was first to speak, for in his heart he thought of noble Aegisthus, whom far-famed Orestes, Agamemnon’s son, had slain. Thinking on him he spoke among the immortals, and said: bby",
+  "“ Look you now, how ready mortals are to blame the gods.. It is from us, they say, that evils come, but they even of themselves, through their own blind folly, have sorrows beyond that which is ordained. Even as now Aegisthus, beyond that which was ordained, took to himself the wedded wife of the son of Atreus, and slew him on his return, though well he knew of sheer destruction, seeing that we spake to him before, sending Hermes, the keen-sighted Argeiphontes,! that he should neither slay the man nor woo his wife; for from Orestes:. shall come vengeance for the son of Atreus when once he has come to manhood and longs for his own land. So Hermes spoke, but for all his good intent he prevailed not upon the heart of Aegisthus; and now he has paid the full price of all.”",
+  "**the swift appearer” (root gav). The rendering ‘‘ slayer of Argus” (root gev) is inadmissible, as there is no trace of the Argus-myth in Homer. :",
+  "Tov & net Ber’ érevta Oed, spraua dais “AO hyn arte maT ep aperepe Kpovidn, o Urare KpEeLovT@y, 45 kal rinv Keivds ye éoLKoTe KEiTaL O€Op@” &s dmdNolTo Kal GANOs, STs ToLADTAa ye pétors Grr wor apd ’Odvoqe Saippo Saierat Hrop, Suvapope, os 87 dn0a hirov dro THpaTa TacxXet vio ev audipvTn, 601 T duparos éots Paracons. 50 vioos Sevdpnecca, Oca 5 év Sopara vate, \"Arravtos Ouyatnp or0ddpovos, bs Te Oardoans maons BévOea older, yer SE Te KioVas AUTOS paxpas, at yatav Te Kal ovpavov audis EXovow, TOU Ouyarnp SvaTHVvOV odupopevov KATEPUKEL, 55 aiel dé Haraxoior Kal aipudtoret NOyota wv déryet, 8 Srres ‘1dxns érriAnoeTat* abrap ‘Odvacets, (éuevos Kal KaTrvov aTroOp@akovTa vonaat As yains, Oavéew ipeipetar. ovd€ vu coi Trep évtpérretat hirov Hrop, Odvpie. ov vd T Odvaceds 60 ’Apyciov mapa yynuol Xapitero iepa pélov Tpotn év evpein; TL vd of Tocov wdvaao, Led;”",
+  "Then the goddess, flashing-eyed! Athene, answered him: “Father of us all, thou son of Cronos, high above all lords, aye, verily that man lies low in a destruction that is his due; so, too, may any other also be destroyed who does such deeds, But my heart is torn for wise Odysseus, hapless man, who far from his friends has long been suffering woes in a sea-girt isle, where is the navel of the sea. ‘Tis a wooded isle, and therein dwells a goddess, daughter of Atlas of baneful mind, who knows the depths of: every sea, and himself holds the tall pillars which keep earth and heaven apart. His daughter it is that keeps back that wretched, sorrowing man; and ever with soft and wheedling words she beguiles him that he may forget Ithaca. But Odysseus, in his longing to see were it but the smoke leaping up",
+  "from his own land, yearns to die. Yet thy heart —",
+  "doth not regard it, Olympian. Did not Odysseus beside the ships of the Argives offer thee sacrifice without stint in the broad land of Troy? Wherefore then didst thou conceive such wrath? against him,",
+  "Then Zeus, the cloud-gatherer, answered her and said: “ My child, what a word has escaped the barrier of thy teeth? How should I, then, forget godlike Odysseus, who is beyond all mortals in wisdom, and beyond all has paid sacrifice to “the immortal gods, who hold broad heaven? Nay, it is Poseidon, the earth-enfolder, who is ever filled with stubborn wrath because of the Cyclops, whom Odysseus blinded of",
+  "avtTiOeov Tlodvdnpov, 6 dov Kpatos éaTl Heya Tov naow Kuxrorecoe' Oowoa bé pv Téxe VU, Popxvvos Ouyatnp ados atpuyétoo HESOVTOS, év orréaoat yAadupotar Iloceddwue pyeioa. éx Tov on ‘Odveja ToceSdev évootx Pov ov TL KAT aKTElVel, mrater 5 amo marpioos ains. arr’ ayel’, nets olde trepiprpal@peIa TavTes vooTOV, Orrws. ENO noe: Tlocerddwv dé HeOnoet Ov YOAov\" ov bev yap Te duvncetat a ayia TAaVT@V abavatoy aéxnte Jeay épidaivéuev olos.”",
+  "his eye—even the godlike Polyphemus, whose might is greatest among all the Cyclopes; and the nymph Thoosa bore him, daughter of Phorcys who rules over the unresting! sea; for in the hollow caves she lay with Poseidon. From that time forth Poseidon, the earth-shaker, does not indeed slay Odysseus, but makes him a wanderer from his native land. But come, let us who are here all take thought of his return, that he may come home; and Poseidon will let go his anger, for he will in no wise be able, against all the immortal gods and in their despite, to contend alone.”",
+  "Then the goddess, flashing-eyed Athene, answered him: “ Father of us all, thou son of Cronos, high above all lords, if indeed this is now well pleasing to the blessed gods, that the wise Odysseus should return to his own home, let us send forth Hermes, the messenger, Argeiphontes, to the isle Ogygia, that with all speed he may declare to the fair-tressed nymph our fixed resolve, even the return of Odysseus of the steadfast heart, that he may come home. But, as for me, I will go to Ithaca, that I may the more arouse his son, and set courage in his heart to call to an assembly the long-haired Achaeans, and speak out his word to all the wooers, who are ever slaying his thronging sheep and his sleek? kine of shambling gait. And I will guide him to Sparta and to sandy Pylos, to seek tidings of the return of his dear father, if haply he may hear of it, that good report may be his among men.”",
+  "2 €dixas is a word of uncertain etymology. The rendering given above connects it with o¢Aas. Others understand it as referring to the ‘‘ crumpled” horns of cattle, or treat it as",
+  "virtually equivalent to ¢«iAlmodas. The ancients took the word to mean ‘‘ black.”",
+  "Os ettrodo’ bd Toco edjoaTo KANG hopes auBpocra Xpvo esa, Ta poy épov Hey eg brypry } nO én atretpova yatav apa TVOLTS avé{L0L0* eteTo & aAKipmov EyxXos; aKaypévov oF YAXKO, Bp.0d péya ott Bapov, TO Sdpynot otixas avdpav pow, toiciv te KoTécceTar OBpiw“oTraTpN.",
+  "BA 88 Kar’ OvdAVuTOLIO Kapnrev ai~aca, oth S lOdkns evi Syne ert mpoPvpors \"Oducijos, ovdod én avdrclou: wahdun & Eve yadXxKeov &yxos, eLoouévn Ecivm, Tadiwy jyntops Mevtn. evpe & dpa puvnothpas aynvopas. ot pev ererta Tweacoto, mporapo.le Oupdwy Ouuov étepTov Apevot év pivotot Boar, ods Extavov avTot* xnpukes & avtotot Kal oTpynpol Oepazrovtes of pev oivoy éwoyor evil Kpntnpat Kal Ddwp, of © avte oroyyolot ToAVTpHTOLoL TpaTrétas",
+  "doa dpevos maTép éoOXov evi dpeciv, et 1robev EehO wv",
+  "Una Ti pov TOV eV oxedacw Kata Samara Gein,",
+  "ToeNY 8 aités éyor cal Sopaci? olow dvdooos.",
+  "BA & iOvs mpoPvpo.o, veueranOn S evi Oup@",
+  "So she spoke, and bound beneath her feet her beautiful. sandals, immortal,! golden, which were wont to bear her both over the waters of the sea and over the boundless land swift as the blasts of the wind. And she took her mighty spear, tipped with sharp bronze, heavy and huge and strong, wherewith she vanquishes the ranks of men—of warriors, with whom she is wroth, she, the daughter of the mighty sire. “Then she went darting down from the heights of Olympus, and took her stand in the land of Ithaca at the outer gate of Odysseus, on the threshold of the court. In her hand she held the spear of bronze, and she was in the likeness of a stranger, Mentes, the leader of the Taphians. There she found the proud wooers. They were taking their pleasure at draughts in front of the doors, sitting on the hides of oxen which they themselves had slain ; and of the heralds? and busy squires, some were mixing wine and water for them in bowls, others again were washing the tables with porous sponges and setting them forth, while still others were portioning out meats in abundance.",
+  "Her the godlike Telemachus was far the first to see, for he was sitting among the wooers, sad at heart, seeing in thought his noble father, should he perchance come from somewhere and make a scattering of the wooers in the palace, and himself win honour and rule over his own house. As he thought of these things, sitting among the wooers, he beheld Athene, and he went straight to the outer door; for in his heart he counted it shame that a stranger",
+  "2 It has seemed better to render the word xjpvt uniformly by ‘‘herald,” although the meanings range from ‘‘ herald”",
+  "in battle scenes to ‘‘ page” -or ‘‘ henchman” in scenes por- — traying life in the palace.",
+  "Ecivov 8nOa Oupnow édeotapev’ éyybOe 8 ards —-120 yelp ere SeEvtepnv nal edéEato yddKeov éyyos, Kai uv dovncas érea TTEpoEevTA Tpoanvoa: “ Xaipe, Feive, map dupe prrjoea avtap erecta Seirrvov Tacaapevos pvOjoceat STTEO GE YP. “Os eitrov rye’, ) 8 Exrrero Tladdas ’AOnvn. 125 of & Ore Oy Pp &vtocbev Ecav Sopov wnroio, eyyvos wév p’ Extnoe hépwv Tpds Kiova paKpnv Sovpodoxns évtocbev év&dov, évOa mep adda éyxe Oducaios tarxacidpovos tatato Todd, autny & és Opovor eicev dywv, Td Nita TeTdGaas, 130 Karov dardadreov: v0 bé Ophvus troctv ev. map © avtos Kduc pov Oéto Trotkirov, éxTobev ddrwV punotypev, un Ecivos avinbels opupayd@ deitrv@ adnoetev, Urreppidroot petedOwr, 7d iva pw Tepl TaTpPOS aTroLYyopévoLO EpotTo. 135 xépuiBa 8 audirroros mpoxow éwéyeve Pépovea Kan Ypvoeiyn, UTép apyupéoto AéBNTOS, vilpacOa: twapa Oé Ecotny érdvucce TpaTefav. aitov & aidoin tauin tapéOnKe hépovaa, eldata TOAN éribcioa, yaptlowéevn TapeovTav: 140 Sartpos O€ Kpe@v Tivaxas TapéOnxev deipas TavToimy, mapa Sé oft TiDEL yYpvoELa KUTTEAXA* Kijpv& & avtotow Cam’ ér@yeto oivoyoevav. Es 8 4AOov pvnotipes dyjvopes. of pev érerta é£eins ECovto Kata Kdtopmovs Te Opovous Te, 145 Toict Oe KnpuKes ev Ddwp em yeipas Exyevay,",
+  "should stand long at the gates. So, drawing near, he clasped her right hand, and took from her the spear of bronze; and he spoke, and addressed her with winged words: !",
+  "‘‘ Hail, stranger; in our house thou shalt find entertainment, and then, when thou hast tasted food, thou shalt tell of what thou hast need.”",
+  "So saying, he led the way,and Pallas Athene followed. And when they were within the lofty house, he bore the spear and set it against a tall pillar in a polished spear-rack, where were set many spears besides, even those of Odysseus of the steadfast heart. Athene herself he led and seated on a chair, spreading a linen cloth beneath—a beautiful chair, richly-wrought,? and below was a footstool for the feet. Beside it he placed for himself an inlaid seat, apart from the others, the wooers, lest the stranger, vexed by their din, should loathe the meal, seeing that he was in the company of overweening men ; and also that he might ask him about his father that was gone. Then a handmaid brought water for the hands in a fair pitcher of gold, and poured it over a silver basin for them to wash, and beside them drew up a polished table. And the grave housewife brought and set before them bread, and therewith dainties in abundance, giving freely of her store. And a carver lifted up and placed before them platters of all manner of meats, and set by them golden goblets, while a herald ever walked to and fro pouring them wine.",
+  "Then in came the proud wooers, and thereafter sat them down in rows on chairs and_high seats. Heralds poured water over their hands, and maid-",
+  "4 Perhaps ‘‘ carven.”:",
+  "e > : Boe / x @€ lal / “ ” of & én’ oveial’ étrotpa mpoKeipeva Yetpas tadXov. auTap émel TOGLOS Kal cdr vos é& Epov évto HUNT TAPES, ToioL pev evi pperly adAXNa peunret, OATH T opxnoTus Te Ta yap T avabnpata datos: khpv& & év xepoiv xiPapw trepixadr<éa OfjKev Pnpio, os p’ neve Tapa pynoThpow avayKn.",
+  "avépos, ob 57 rov NevK’ ootéa TUOETAL buBp@",
+  "14 Gadrrwph : cArwph.",
+  "servants heaped by them bread in baskets, and youths filled the bowls brim full of drink; and they put forth their hands to the good cheer lying ready before them. Now after the wooers had put from them the desire of food and drink, their hearts turned to other things, to song and to dance; for these things are the crown of a feast, And a herald put the beautiful lyre in the hands of Phemius, who sang perforce among the wooers; and he struck the chords in prelude? to his sweet lay.",
+  "But Telemachus spoke to flashing-eyed Athene, holding his head close, that the others might not hear: “ Dear stranger, wilt thou be wroth with me for the word that I shall say? These men care for things like these, the lyre and song, full easily, seeing that without atonement they devour the livelihood of another, of a man whose white bones, it may be, rot in the rain as they lie upon the mainland, or the wave rolls them in the sea. Were they to see him returned to Ithaca, they would all pray to be swifter of foot, rather than richer in gold and in raiment. But now he has thus perished by an evil doom, nor for us is there any comfort, no, not though any one of men upon the earth should say that he will come ; gone is the day of his returning. But come, tell me this, and declare it truly. Who art thou among men, and from whence? Where is thy city and where thy parents? On what manner of ship didst thou come, and how did sailors bring thee to Ithaca? Who did they declare themselves to be? For nowise, methinks, didst thou come hither on foot. And tell me this also truly, that I may know full well, whether this is thy first coming hither, or whether thou art",
+  "1 Or d&veBdAAero may be used of the voice: ‘‘so he struck the chords, and lifted up his voice in sweet song.”",
+  "Tov 8 avTe mpoaéerme ded, prave@mes \"AOnvn’",
+  "s Tovyap éry@ TOL rata pan aT peKeos GyopevtO-",
+  "vids, aTap Taptorst pidmpeTHoray & dvaco®.",
+  "yov 8 ade Guy yt cary rvOor Ad éraporow",
+  "arhéwv em olvoT a agvTov eT Gof poous av pwmrouss",
+  "és Tepéony PeT Ta. xarxor, 4 ayo 8 aidwva oidnpov.",
+  "dy dapeve Peo pp? sar Nip vAnerTt-",
+  "Geivor 5 anor maT peolor eb oped elvat",
+  "Aaéptnv pods Tov OUKETL a aot TOME",
+  "vov 8 ajndov\" 8} yap pw epavt érrLdjpLov elval;",
+  "auTap vuv Tob éry@ pavrevoopas as evi Oup@",
+  "gb avatot Barnover KaL WS rencer Oat oLw,",
+  "obte Te pavTls ay ovT bw capa eld@S.",
+  "indeed a friend of my father’s house. For many were the men who came to our house as strangers, since he, too, had gone to and fro! among men.” Then the goddess, flashing-eyed Athene, answered him: “ Therefore of a truth will I frankly tell thee all. I declare that I am Mentes, the son of wise Anchialus, and I am lord over the oar-loving Taphians. And now have I put in here, as thou seest, with ship and crew, while sailing over the wine-dark sea to men of strange speech, on my way to Temese for copper; and | bear with me shining iron. My ship lies yonder beside the fields away from the city, in the harbour of Rheithron, under woody Neion. Friends of one another do we declare ourselves to be, even as our fathers were, friends from of old. Nay, if thou wilt, go and ask the old warrior Laertes, who, they say, comes no more to the city, but afar in the fields suffers woes attended by an aged woman as his handmaid, who sets before him food and drink, after weariness has laid hold of his limbs, as he creeps along the slope of his vineyard plot. And now am I come, for of a truth men said that he, thy father, was among his people; but lo, the gods are thwarting him of his return. For not yet has goodly Odysseus perished on the earth, but still, I ween, he lives and is held back on the broad sea in a sea-girt isle, and cruel men keep him, a savage folk, that constrain him, haply sore against his will. Nay, I will now prophesy to thee, as the immortals put it in my heart, and as I think it shall be brought to pass, though I am in no wise a soothsayer, nor one versed in the",
+  "aivaes wey Keharyv te kal dupata Kara Eorkas Keivo, érel Saud rotov éuioyope?’ AdAHAOLCL, mptv ye Tow és Tpoiny avaBnpuevat, év0a wep ddrdot \"Apyeiwv of dpicto: EBay Koidns evi vnvoiv:",
+  "éx Tod 8 ov7’ Odvotja éywv iSov obt’ Ew exeivos.”",
+  "Thy & ad Tyréuayos wemvupévos avtiov nda: it , cal Suit hie ‘ > ¢",
+  "Touyap eye TOl, Ecive, pan arpexews dyopevad. paTNp pev TE Me once TOU EMpmeva, auTap eye rye ovK old\" ov yap To TLS EOV yovoy avTos dveyve. ws 52) eye y' Odedov wadxapds vv Tev Eupevar vids avépos, dv KTedTEecoLy Eots Ere yipas ereTpe. viv & ds arotpotaros yéveto Ovntav avOperar, Tov mw éx hace yevér Oar, rel ov we TOUT Epecivets.”",
+  "aloyea TOAN Opowy, bs Tis TLvUTOS ye mETEAOOL.",
+  "Ti & ad Tyréuayos memvupévos avtioy nida:",
+  "signs of birds. Not much longer shall he be absent from his dear native land, no, not though bonds of iron hold him. He will contrive a way to return, for he is a man of many devices. But come, tell me this and declare it truly, whether indeed, tall as thou art, thou art the son of Odysseus himself. Wondrously like his are thy head and _ beautiful eyes; for full often did we consort with one another before he embarked for the land of Troy, whither others, too, the bravest of the Argives, went in their hollow ships. But since that day neither have I seen Odysseus, nor he me.”",
+  "Then wise Telemachus answered her: “ Therefore of a truth, stranger, will I frankly tell thee all. My mother says that I am his child; but I know not, for never yet did any man of himself know his own parentage. Ah, would that I had been the son of some blest man, whom old age overtook among his own possessions. But now of him who was the most ill-fated of mortal men they say that I am sprung, since thou askest me of this.”",
+  "Then the goddess, flashing-eyed Athene, answered him: “Surely, then, no nameless lineage have the gods appointed for thee in time to come, seeing that Penelope bore thee such as thou art. But come, tell me this and declare it truly. What feast, what throng is this? What need hast thou of it? Is it a drinking bout, or a wedding feast? For this plainly is no meal to which each brings his portion, with such outrage and overweening do they seem to me to be feasting in thy halls. Angered would a man be at seeing all these shameful acts, any man of sense who should come among them.”’",
+  "Then wise Telemachus answered her: “ Stranger,",
+  "“« Fleiv’, érelt Ap 6n tabra ;« avelpeat nO€ weTarnGs, t t s eon 9 \\ Nir ep\" bédNEv ev TOTE OiKOS 05 adveLos Kal apvpwV Eupevat, Opp ETL KElvos avnp émLOnuLos ev\" a bad elds 29/ \\ \\ 4 vov © éTépws EBorovTo Geol Kaka pnTLOwVTEs, 0% KEiVOY fev GLoTOV éTTOinoaY TeEpl TaVTOV 235 avOpwrrwv, érel ov Ke Oavovts wep WS aKayoipmny, el weTa ols ETdpotot Odun Tpowv évi dyno, né pirYwY ev KEpoty, ETrEL TOAEMOV TOAUTFEVT ED. T@ Kev ot TUMBoV pev ETroinaav Ilavayanol, A \\ 2 fanart t ” LEP tx noe KE KAL © TraLdl péya KrEoS HpaT oTicco. 240 viv 0€ ply akdELWS ApTrULaL avnpeivayTo* olyeT aioTos amrvaTos, éuol & ddvvas Te yoous TE KaNALTEV. OVE TL KELVOY BdupopmeEevos aTEevayilw oiov, mel vu pol adda Geol Kaka Knbe ETevEav. Saco yap vncoow éeTiKpaTéovaly apLoToL, 245 Aovrryio te Ldn Te Kal dAnevtt ZaxvvO, no dco Kpavanv l0dxnv Kata Kolpavéovow, TOTTOL MNTEP ENV pvoVTAL, TPUYOUVGL 5é OLKOD. 9 8 ovT apvetrar oTvyepov yapov oTE TEeAEUTHY Toijnoar Ouvatat Tol dé POwvOovew edSovtes 250 olxov €uov: taxa bn we Siappaicover Kal avtov.” Tov & éradacticaca tpoonvda Iadrras ’AOyvn: \"QO, momot, } 6 TONXOV atrovyouévou ’Odvajos Sevn, 6 xe pynothpoww avardéor yeipas édein. el yap viv éhO@v Sopov ev tpwtyot Ovpnat 255 oTain, Exwv THANKA Kal dorida Kal dvo Sovpe,",
+  "since indeed thou dost ask and question me of this, our house once bade fair to be rich and honourable, so long as that man was still among his people. But - now the gods have willed otherwise in their evil devising, seeing that they have caused him to pass from sight as they have no other man. For I should not so grieve for his death, if he had been slain ° among his comrades in the land of the Trojans, or had died in the arms of his friends, when he had wound up the skein of war. Then would the whole host of the Achaeans have made him a tomb, and for his son, too, he would have won great glory in days tocome. But as it is, the spirits of the storm! have swept him away and left no tidings: he is gone out of sight, out of hearing, and for me he has left anguish and weeping; nor do I in any wise mourn and wail for him alone, seeing that the gods have brought upon me other sore troubles. For all the princes who hold sway over the islands—Dulichium and Same and wooded Zacynthus—and those who lord it over rocky Ithaca, all these woo my mother and lay waste my house. And she neither refuses the hateful marriage, nor is she able to make an end; but they with feasting consume my substance: ere long they will bring me, too, to ruin.”",
+  "Then, stirred to anger, Pallas Athene spoke to him: “Out on it! Thou hast of a truth sore need of Odysseus that is gone, that he might put forth his hands upon the shameless wooers. Would that he might come now and take his stand at the outer gate of the house, with helmet and shield and two spears,",
+  "1 The @pruat, or ‘‘snatchers,” are in Homer personified",
+  "ane i nothing in common with Virgil’s Harpies (Aen. iii.",
+  "Totos eo olov pu éy@ Ta TOT évonoa",
+  "pappaxov av6 popovov Sulrjpevos, oppa ot ein",
+  "tous xptec Gat Xahenpeas® ar o pev ov ol",
+  "TavTES K a@xKvpopot TE ‘yevolarTo TLKpOYyaLol TE",
+  "Gdn 7) TOL pev tavta Gedy év youvact KetTaL,",
+  "vy Kev vooTHoas arroTiceTat, he Kab ovKl,",
+  "avpuov eis aryopiy | Kadéoas Hpoas \"Ayawovs",
+  "podov mép pade maar, Geol & él wdptupos éotwv.",
+  "afr & itw és pbéyapov TAT POS péya duvapévoto*",
+  "Toda pan, daca éoixe hidrns éml TaLoos eres Oar.)",
+  "col o avT@ TUKWOS vToOncopat, ai Ke miOnat*",
+  "Epxeo TEVTOMEVOS TATPOS Sony olXopevoro,",
+  "hy Tis ToL eltrnot BpoTav, docav axovons",
+  "such a man as he was when I first saw him in our house drinking and making merry, on his way back from Ephyre, from the house of Ilus, son of Mermerus. For thither, too, went Odysseus in his swift ship in search of a deadly drug, that he might have wherewith to smear his bronze-tipped arrows; yet Ilus gave it not to him, for he stood in awe of the gods that are forever; but my father gave it, for he held him strangely dear. Would, I say, that in such strength Odysseus might come amongst the wooers; then should they all find swift destruction and bitterness in their wooing. Yet these things verily lie on the knees of the gods, whether he shall return and wreak vengeance in his halls, or whether he shall not; but for thyself, I bid thee take thought how thou mayest thrust forth the wooers from the hall. Come now, give ear, and hearken to my words. On the morrow call to an assembly the Achaean lords, and speak out thy word to all, and let the gods be thy witnesses. As for the wooers, bid them scatter, each to his own; and for thy mother, if her heart bids her marry, let her go back to the hall of her mighty father, and there they will prepare a wedding feast, and make ready the gifts! full many—aye, all that should follow after a well-loved daughter. And to thyself will I give wise counsel, if thou wilt hearken. Man with twenty rowers the best ship thou hast, and go to seek tidings of thy father, that has long been gone, if haply any mortal may tell",
+  "but we must still think of the gifts as brought by the wooers, even though they were subsequently given to the bride by her parents. Owing to this difficulty many scholars reject line 278 (and ii. 197), und take of 5¢ of the wooers, not of the kinsfolk of Penelope.",
+  "éx Atos, ) Te wadduota péper KArA€oS avOpwTroict. moata pev és ILvrov édXO€ Kal eipeo Néeatopa dior, xeibev b€ Sraptnvde trapa EavOov Mevédaov! Os yap Sevtatos HAGev AYaav yadKoyLT@VOD. el ev Kev TaTpos BioTov Kal vooToV aKxovans, hv dv Tpvxopevos tep ete TAains éviavTov el 6€ Ke TEOVNOTOS aKovons und eT €oVTOS, vootnaas 61 érerta pidrnv és Tatpioa yaiav ona Té Ob xevar Kal él Krépea xtepelEat TOANA Mar, boca Eotke, Kal avéps untépa Sodvat. avrap émny 6) TavTa TeXeUTHONS TE Kal EpEns, ppatecOar 6) émerta Kata dpéva Kal Kata Ovpov OTT WS KE pYnTTHpas évl peydpoloe TEOtot Kteluns ne Sod@ 7 audaddov: ovb€é Ti ae yp? yntidas oyéew, érrel odxéeTL THALKOS Eoot. } ovK ates olov K>.€0s EAXaBeE Sios \"Opéorys Tmavtas ém’ avOpwtrous, eel Extave TaTpopoviaa, AlytoOov Sorountiv, 6 ot watépa KNUTOV ExTA; Kal ov, hiros, udra yap a opow KaXov TE peyav TE, adKiuos ao’, iva Tis ce Kal oruyoven év El7rn. avTap éywu érl via Oonv Katedevoopat HO HO €TApoOUS, Ol TOU pe MAN AoYaNowa MEévoOVTES* gol 5 avT@ medéto, Kal éwav éutraveo pvOwv.” Tv & av Tyréuayos memvupévos avtiov nuda: “Fei, 7 Tou wev Tavta ira dpovéwy ayopeveis, @S TE TATHP O TALL, Kal OV TOTE ANTOMaL AUTOY. GaXX’ aye viv éripervov, érretyomevos Trep oOoto, oppa Noeooduevos Te TeTapTrOpEvos TE Hirov KAP, Sapov Exwv eri via Kins, yalpov évl upd,",
+  "thee, or thou mayest hear a voice from Zeus, which oftenest brings tidings to men. First go to Pylos and question goodly Nestor, and from thence to Sparta to fair-haired Menelaus; for he was the last to reach home of the brazen-coated Achaeans. If so be thou shalt hear that thy father is alive and coming home, then verily, though thou art sore afflicted, thou couldst endure for yet a year. But if thou shalt hear that he is dead and gone, then return to thy dear native land and heap up a mound for him, and over it pay funeral rites, full many as is due, and give thy mother to a husband. Then when thou hast done all this and brought it to an end, thereafter take thought in mind and heart how thou mayest slay the wooers in thy halls whether by guile or openly ; for it beseems thee not to practise childish ways, since thou art no longer of such an age. Or hast thou not heard what fame the goodly Orestes won among all mankind when he slew his father’s murderer, the guileful Aegisthus, for that he slew his glorious father? Thou too, my friend, for_I see _ that thou art comely and tall, be thou valiant, that many an one of men yet to be born may praise thee. But now I will go down to my swift ship and my comrades, who, methinks, are chafing much at waiting forme. For thyself, give heed and have regard to",
+  "Then wise Telemachus answered her: “Stranger, in truth thou speakest these things with kindly thought, as a father to his son, and never will | forget them. But come now, tarry, eager though thou art to be gone, in order that when thou hast bathed and satisfied thy heart to the full, thou mayest go to thy ship glad in spirit, and bearitig a gift costly",
+  "‘H aS ie ee”. Bre roy x n \"AOR",
+  "ev ap WS ETrOovc aTréBn yAXauvKa@Tis AOnyn, v 7 A > U / a Jy ae nr dpvis 8 Gs avotrara SueTTTaTo* TOS evi Ovpo 320 OjKe wévos Kal Odpoos, vréuvnoév Té € TATPOS n wy >A XN s € Q\\ ee tee. : , padXov Er H TO mapoilev. o 5é dpecly Hot vonoas OduBnoev Kata Ovyov' dicato yap Oeov eivar.",
+  "Kripaca & inynrnv cateByoerto olo Sopouo, 330 > ” ica a » Oy | / 4> of OvK olin, dua TH ye Kal Guditroros SV’ ErrovTo. 9 8 dre 6n wvnothpas adpixeto Sia yuvatkar, oT pa Tapa otabuov Téyeos TUKA TrOLNTOLO, dvTa Tapedav cyouevn ALTTAapa KpnoEuva* ’ / > + € ae etaew 4 f appitronos 8 apa of Kedvn Exatepe TapécTn. 335 Saxpicaca © érerta tmpocnvoa Oeiov aordor\" “Dy AAA yap AAX av 0 } ié HL, TOANA yap a\\Xa Bpotav OerxTH pia oldas, épy’ avdpav te Oedy Te, Ta TE KAELOVELY aoLdol*",
+  "and very beautiful, which shall be to thee an heirloom from me, even such a gift as dear friends give to friends.”",
+  "Then the goddess, flashing-eyed Athene, answered him: “Stay me now no longer, when I am eager to be gone, and whatsoever gift thy heart bids thee give me, give it when I come back, to bear to my home, choosing a right beautiful one; it shall bring thee its worth in return.” i",
+  "So spoke the goddess, flashing-eyed Athene, and departed, flying upward! as a bird; and in his heart she put strength and courage, and made him think of his father even more than aforetime. And in his mind he marked her and marvelled, for he deemed that she was a god; and straightway he went among the wooers, a godlike man.",
+  "For them the famous minstrel was singing, and they sat in silence listening; and he sang of the return of the Achaeans—the woeful return from Troy which Pallas Athene laid upon them. And _ from her upper chamber the daughter of Icarius, wise Penelope, heard his wondrous song, and she went down the high stairway from her chamber, not alone, for two handmaids attended her. Now when the fair lady had come to the wooers, she stood by the doorpost of the well-built hall, holding before her face her shining veil; and a faithful handmaid stood on either side of her, Then she burst into tears, and spoke to the divine minstrel :",
+  "“Phemius, many other things thou knowest to charm mortals, deeds of men and gods which min-",
+  "to be the name of a bird. Others give it the meaning ‘‘invisibly,” and still others render ‘‘ through the openings (mat) in the roof.”",
+  "TOV é&y yé ope dierde T apr jLevos, ol be oLwTT oivov TLVOVTOV\" TAUTNS: & atotmave aousis 340 AVYPTISs n Té pot alel evi atynOecat didov “7p TELPEL, émet pe Hadar Kabixero mévOos ahactor. ToLnv yap Keparny moO pepunwevn altel, avdpos, TOU Khéos evpv Kal’ ‘EXXdda Kal pécov Thv 0 av Ty répaxos TETVUMEVOS avriov nvda: 345 ts Mijrep é €u, Tt T apa PO ovées € épinpov ao.oov TépTeLy O77 OL VOOS OpyuTat; ov vv T aovdol aitiot, adrAd TOO Zevs airtvos, OS TE Sidwow avopaciy aRPNITHIW, OT WS eOeATW, € EKAOTO. TOUT S od véuects Aavady Kady olrov deidew: 350 THY yap aoLony wadrov émiK€loue avd pwrot, q Tus AKOVOVTET OL VEWTATN appiTehnTat. gol eT LTOAMATO Kpadin Kab Oupos a aKovew ov yap Odvacers oios am@nhece vooTLwov 7) ap €v Tot, Tool 6é Kal aNdot pares dXoVTO. 355 aXN eis oixov iobca TA ao auThs épya Koube,” iorov T NAAKATHY TE, Kal appiTrodota KéNeve epyov émroixeo Bau: pd0os S avdperar pena es Tact, padre & €uot rod yap Kpdtos ear’ evi oike.” ‘H ey JauBynoaca. mad oixovoe BeByxer: 360 mawdos yap woOov Temvupévov évOeTo Oupe. és O Urep@. avaBaca aby auditoroot yuvacki traiev éret \"Odvona pirov Toaw, ddpa of Urvov novv él Brehadporar Bare yraveatis AOnvn.",
+  "strels make famous. Sing them one of these, as thou sittest here, and let them drink their wine in silence. But cease from this woeful song which ever harrows the heart in my breast, for upon me above all women has come a sorrow not to be forgotten. So dear a head do I ever remember with longing, even my husband, whose fame is wide through Hellas and mid-Argos.”’}",
+  "Then wise Telemachus answered her: ‘My mother, why dost thou begrudge the good minstrel to give pleasure in whatever way his heart is moved? It is not minstrels that are to blame, but Zeus, I ween, is to blame, who gives to men that live by toil,? to each one as he will. With this man no one can be wroth if he sings of the evil doom of the Danaans; for men praise that song the most which comes the newest to their ears. For thyself, let thy heart and soul endure to listen; for not Odysseus alone lost in Troy the day of his return, but many others likewise perished. Nay, go to thy chamber, and busy thyself with thine own tasks, the loom and the distaff, and bid thy handmaids ply their tasks; but speech shall be for men, for all, but most of all for me; since mine is the authority in the house.”",
+  "She then, seized with wonder, went back to her chamber, for she laid to heart the wise saying of her son. Up to her upper chamber she went with her handmaids, and then bewailed Odysseus, her dear husband, until flashing-eyed Athene cast sweet sleep upon her eyelids.",
+  "1 The phrase probably means no more than “‘ throughout the length and breadth of Greece.”",
+  "2 Others render “that live by bread,” and still others ‘* gain-getting.”",
+  "“ Mntpos éuns pvnothpes vmépBiov UBpi éxovtes,",
+  "“Os pal’, of 8 dpa twavtes Oba& év yeiheot Hives",
+  "Tnréuayov Oavpalov, 6 Oapcaréws aydpever.",
+  "TOLNoELEV, & TOL yEvEen TAaTpwLOV eaTLY.",
+  "2h Kal wot veneojoeas: ef mép por kal dydooen, “even though thou be angry.”",
+  "But the wooers broke into uproar throughout the shadowy halls, and all prayed, each that he might lie by her side. And among them wise Telemachus was the first to speak :",
+  "“ Wooers of my mother, overweening in your insolence, for the present let us make merry with feasting, but let there be no brawling; for this is a goodly thing, to listen to a minstrel such as this man is, like to the gods in voice.\" But in the morning let us go to the assembly and take our seats, one and all, that I may declare my word to you outright that you depart from these halls. Prepare you other feasts, eating your own substance and changing from house to house. But if this seems in your eyes to be a better and more profitable thing, that one man’s livelihood should be ruined without atonement, waste ye it. But I will call upon the gods that are forever, if haply Zeus may grant that deeds of requital may be wrought. Without atonement, then, should ye perish within my halls.”",
+  "So he spoke, and they all bit their lips and marvelled at Telemachus, for that he spoke boldly.",
+  "Then Antinous, son of Eupeithes, answered him: « Telemachus, verily the gods themselves are teaching thee to be a man of vaunting tongue, and to speak with boldness. May the son of Cronos never make thee king in sea-girt Ithaca, which thing is by birth thy heritage.”",
+  "Then wise Telemachus answered him: ‘‘ Antinous, wilt thou be wroth with me for the word that I shall say? Even this should I be glad to accept from the hand of Zeus. Thinkest thou indeed that this is the worst fate among men? Nay, it is no bad thing to be a king. Straightway one’s house grows rich and",
+  "oneself is held in greater honour. However, there are other kings of the Achaeans full many in seagirt Ithaca, both young and old. One of these haply may have this place, since goodly Odysseus is dead. But I will be lord of our own house and of the slaves that goodly Odysseus won for me.”",
+  "Then Eurymachus, son of Polybus, answered him: “ Telemachus, this matter verily lies on the knees of the gods, who of the Achaeans shall be king in seagirt Ithaca; but as for thy possessions, thou mayest keep them thyself, and be lord in thine own house. Never may that man come who by violence and against thy will shall wrest thy possessions from thee, while men yet live in Ithaca. But I am fain, good sir, to ask thee of the stranger, whence this man comes. Of what land does he declare himself to be? Where are his kinsmen and his native fields? Does he bring some tidings of thy father’s coming, or came he hither in furtherance of some matter of his own? How he started up, and was straightway gone! Nor did he wait to be known; and yet he seemed no base man to look upon.”",
+  "Then wise Telemachus answered him: “Eurymachus, surely my father’s home-coming is lost and gone. No longer do I put trust in tidings, whencesoever they may come, nor reck I of any prophecy which my mother haply may learn of a seer, when she has called him to the hall. But this stranger is a friend of my father’s house from Taphos. He declares that he is Mentes, son of wise Anchialus, and he is lord over the oar-loving Taphians.”’",
+  "So spoke Telemachus, but in his heart he knew the immortal goddess.",
+  "Now the wooers turned to the dance and to glad-",
+  "Tpewrapevor TéptrovtTo, wévov & érl Emepov éOeiv. Tolot O€ TepTromévotat pédas emi Eamepos 7)AOE° 5 ToTe Kaxxelovtes Bav olKovee Exac Tos. Tnréuayxos 8, 60c of OddNamos TEepitKarr€os avANS tyros Sédunto TepiaKkéerrT@ Evl YOO, &v0’ Bn eis edv_v. ToAAA pect pepunpiCov. To 8 ap ap aidopévas Saidas hépe xedva idvia Evpvcrer’, Onros Ovyatnp UWeronvopisao, THv Tote Aaéptns mpiato KkTedtecow éotow",
+  "/ es peas La > / > ee mpwOnBnv ét’ éodoar, éecxocaBoa § édaxev, ica 5é pw Kedvij adoxo Tiev év peydpoiow, evvy © ov mort EutxTo, Yorov & adéeLvE yuVaLKos* 4 Ay A A > / eh. / | ae / ol dw aiOopévas daidas dhépe, kai é wadiota Sumdov diréecke, cal érpehe tuTOov éovta. witev € OUpas Oadamov TvKa ToLNTOIO, eero & év KT pe, paraxov & éxduve KeT@va Kal Tov Bey ypains muctynd€os éwBanre Xepow. 2) pev TOV mrvgaca Kal doKkjcaca xerava, macodhep dyKpewdoaca Tapa TpnToice NEXeroe Bij p p iwev eK Fardpovo, Ovpny o em épvoge Kopov”n apyupen, emt O€ KANO éTdvUaceD imdvro. év0’ & ye TAYVUXLOS, KEK au ppevOs 0l0S GTO, - Bovreve dpeoly now oddv thv rédhpad ’AOnjvn.",
+  "some song, and made them merry, and waited till evening should come; and as they made merry dark evening came upon them. Then they went, each man to his house, to take their rest. But Telemachus, where his chamber was built in the beautiful court, high, in a place of wide outlook, thither went to his bed, pondering many things in mind; and with him, bearing blazing torches, went true-hearted Eurycleia, daughter of Ops, son of Peisenor. Her long ago Laertes had bought with his wealth, when she was in her first youth, and gave for her the price of twenty oxen; and he honoured her even as he honoured his faithful wife in his halls, but he never lay with her in love, for he shunned the wrath of his wife. She it was who bore for Telemachus the blazing torches; for she of all the handmaids loved him most, and had nursed him when he was a child. He opened the doors of the well-built chamber, sat down on the bed, and took off his soft tunic and laid it in the wise old woman’s hands. And she folded and smoothed the tunic and hung it on a peg beside the corded ! bedstead, and then went forth from the chamber, drawing the door to by its silver handle, and driving the bolt home with the thong. So there, the night through, wrapped in a fleece of wool, he pondered in his mind upon the journey which Athene had shewn him."
+ ]
+}

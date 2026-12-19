@@ -1,0 +1,18 @@
+name = "homer-epic"
+compatibility_date = "2026-12-19"
+workers_dev = true
+upload_source_maps = false
+
+# 纯静态资源站点：不设 main 入口，静态请求不执行 Worker 脚本，
+# 不消耗 Workers 请求额度，也不引入 D1 / KV / R2。
+[assets]
+directory = "./site-dist"
+html_handling = "auto-trailing-slash"
+# 本站用 hash 路由（#/read/odyssey/12），不会向服务器请求未知路径，
+# 因此未匹配路径一律返回 404，避免把本地文件（README 等）伪装成首页。
+not_found_handling = "none"
+
+# 新建 Worker 默认开启 observability（记录请求元数据），
+# 本站为纯静态阅读站点，显式关闭以保持无日志。
+[observability]
+enabled = false

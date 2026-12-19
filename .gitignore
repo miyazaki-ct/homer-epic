@@ -1,0 +1,31 @@
+# dependencies
+node_modules/
+
+# build artifacts and publish staging
+site-dist/
+dist/
+.wrangler/
+
+# local scratch (must never be relied on)
+.tmp/
+
+# python
+__pycache__/
+*.pyc
+
+# env / secrets / credentials
+.env
+.env.*
+!.env.example
+!.env.*.example
+*.pem
+*.key
+credentials*
+secrets/
+
+# os / editor / ai
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.swp

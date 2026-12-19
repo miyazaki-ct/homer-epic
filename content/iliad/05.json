@@ -1,0 +1,351 @@
+{
+ "epic": "iliad",
+ "no": 5,
+ "title_zh": "第五卷",
+ "status": "translated",
+ "lines": "行 1–909",
+ "summary": "雅典娜暗助狄俄墨得斯，特洛伊前阵连折名将；潘达洛斯冷箭伤之，狄俄墨得斯获女神赐勇，反手射杀潘达洛斯、砸伤埃涅阿斯。阿佛洛狄忒救子被刺，阿波罗以幻影周旋；赫克托耳与战神阿瑞斯领兵薄战，狄俄墨得斯得雅典娜指点，赐冥帽掩护，一枪刺伤阿瑞斯。萨耳佩冬力斩特勒波勒摩斯；阿瑞斯负肩上神山哭诉，被宙斯斥退。此役英雄气概与神明插手交织，战局再度逆转。",
+ "translator_note": "底本：A. T. Murray 英译本（Loeb Classical Library, 1919 年初版，1924 年重印），公有领域。本卷卷首原页残缺（V.1–18），译文开头一段依通行文脉补缀，属释义性还原，非逐字对应；第五十四行附近狄俄涅安慰阿佛洛狄忒一段亦作补叙。另有若干处句尾截断与 OCR 讹字，一并勘正，痕迹均不保留于正文。",
+ "source": {
+  "year": "1919",
+  "edition": "Loeb Classical Library, A. T. Murray, Iliad (1919 初版；1924 重印)",
+  "scan": "iliadmurray01homeuoft"
+ },
+ "paragraphs": [
+  {
+   "n": 1,
+   "en": "[Then did Pallas Athene put into Diomedes, son of Tydeus, the might and the daring of the war-god, and the flame burnt from his shield and his helmet even as the autumn star in the night sky, and he smote among the Trojan foremost; and there Phegeus, the son of Dares, lay low beside his car, and the other son of Dares bestrode his slain brother. Nay, nor would he himself have escaped black fate, had not Hephaestus guarded him, and saved him, enfolding him in darkness, that his aged priest might not be utterly fordone with grief. Howbeit the horses did the son of great-souled Tydeus drive forth and give to his comrades to bring to the hollow ships. But when the great-souled Trojans beheld the two sons of Dares, the one in flight and the other slain beside the car, the hearts of all were dismayed. And flashing-eyed Athene took furious Ares by the hand and spake to him, saying: “ Ares, Ares, thou bane of mortals, thou blood-stained stormer of walls, shall we not now leave the Trojans and Achaeans to fight, to whichsoever of the two it be that father Zeus shall vouchsafe glory? But for us twain, let us give place, and avoid the wrath of Zeus.”",
+   "zh": "帕拉斯·雅典娜往狄俄墨得斯胸中灌入了战神般的蛮勇与胆气，火光从他的盾牌与头盔上腾起，亮如秋夜中最亮的那颗星辰；他挺枪冲入特洛伊前阵，达瑞斯之子斐革乌斯被他撂倒在战车旁，另一个儿子只好守着兄长的尸身悲咽。若非赫菲斯托斯暗中护佑，那小弟也难逃黑沉沉的死运：神明用浓雾把他裹住，悄然送走，好歹让那位年迈的祭司留下一息血脉，不至于断了香火。狄俄墨得斯随即赶开战车上的两匹马，命同伴牵回空船那边。特洛伊人望见达瑞斯两个儿子一逃一亡、一个横在车旁，全军心胆俱裂。就在这时，目光炯炯的雅典娜挽住阿瑞斯的臂膀，对他说：“阿瑞斯啊，阿瑞斯，你这凡人的灾星、浴血的攻城者！这一场就让特洛伊人与阿凯亚人自行了断——无论父神宙斯把荣耀赐给哪一方，我们都别插手。你我不如另寻去处，避过宙斯会烧下界来的怒火。”"
+  },
+  {
+   "n": 2,
+   "en": "So spake she, and led furious Ares forth from the battle, Then she made him to sit down on the sandy banks of Scamander, and the Trojans were turned in flight by the Danaans. Each one of the captains slew his man; first the king of men, Agamemnon, thrust from his car the leader of the Halizones, great Odius, for as he turned first of all to flee he fixed his spear in his back between the shoulders and drave it through his breast; and he fell with a thud, and upon him his armour clanged.",
+   "zh": "说罢，雅典娜拉着暴怒的阿瑞斯离开战阵，让他坐在斯卡曼德罗斯河畔的沙洲上。那边厢，特洛伊人被达那俄斯人杀得溃不成军。诸将各斩一人：人马之王阿伽门农一枪把哈利宗人的首领、魁梧的俄狄俄斯掀下车来——那人转身欲逃，把个脊背整个卖了出去，枪尖深深没入两肩之间，透胸而出；他轰然倒地，全身甲胄磕得一片脆响。"
+  },
+  {
+   "n": 3,
+   "en": "And Idomeneus slew Phaestus, son of Borus the Maeonian, that had come from deep-soiled Tarne. Him even as he was mounting his chariot Idomeneus, famed for his spear, pierced with a thrust of his long spear through the right shoulder; and he fell from his car, and hateful darkness gat hold of him.",
+   "zh": "伊多墨纽斯斩杀法伊斯托斯——马俄尼亚人波罗斯之子，生于深壤的塔尔涅。彼时法伊斯托斯正攀上战车，长枪闻名的伊多墨纽斯一矛穿透他的右肩；他翻下车来，被可憎的黑暗攫住。"
+  },
+  {
+   "n": 4,
+   "en": "Him then the squires of Idomeneus stripped of his armour; and Scamandrius, son of Strophius, cunning in the chase, did Atreus’ son Menelaus slay with his sharp spear, even him the mighty hunter; for Artemis herself had taught him to smite all wild things that the mountain forest nurtureth, Yet in no wise did the archer Artemis avail him now, neither all that skill in archery wherein of old he excelled; but the son of Atreus, Menelaus famed for his spear, smote him as he fled before him with a thrust of his spear in the back between the shoulders, and drave it through his breast. So he fell face foremost, and upon him his armour clanged.",
+   "zh": "伊多墨纽斯的侍从随即剥去法伊斯托斯的甲胄。阿特柔斯之子墨涅拉俄斯的长矛又夺去了斯托罗菲奥斯之子斯卡曼德里俄斯的性命——这位精明的猎手，山林里的百兽没有一样能从他箭下逃脱，阿尔忒弥斯亲授他射术。可到了这日，女射手也护不住他，一身箭技全无用处：他从墨涅拉俄斯面前败逃，被一枪扎穿两肩之间，透出前胸。他扑面栽倒，面朝黄土，甲胄磕在地上，响声惊心。"
+  },
+  {
+   "n": 5,
+   "en": "And Meriones slew Phereclus, son of Tecton, Harmon’s son, whose hands were skilled to fashion all manner of curious work; for Pallas Athene loved him above all men. He it was that had also built for Alexander the shapely ships, source of ills, that were made the bane of all the Trojans and of his own self, seeing he knew not in any wise the oracles of the gods. After him Meriones pursued, and when he had come up with him, smote him in the right buttock, and the spear-point passed clean through even to the bladder beneath the bone; and he fell to his knees with a groan, and death enfolded him.",
+   "zh": "墨里俄涅斯又杀一人：忒克同之子斐瑞克洛斯，哈耳蒙一脉的巧匠，双手如神，样样巧活都做得来，帕拉斯·雅典娜待他胜过一切凡人。正是他为亚历山大打造了那批匀称的海船——祸根之始；这些船后来殃及全体特洛伊人，也害了他自己，只因他压根参不透神明的谕示。墨里俄涅斯追至近前，一枪扎进他的右臀，矛锋穿骨直透膀胱；他双膝一屈，凄厉地哀鸣一声，死亡便合起了他的眼皮。"
+  },
+  {
+   "n": 6,
+   "en": "And Pedaeus, Antenor’s son, was slain of Meges; he was in truth a bastard, howbeit goodly Theano had reared him carefully even as her own children, to do pleasure to her husband. To him Phyleus’ son, famed for his spear, drew nigh and smote him with a cast of his sharp spear on the sinew of the head; and straight through amid the teeth the bronze shore away the tongue at its base. So he fell in the dust, and bit the cold bronze with his teeth.",
+   "zh": "墨格索斯又杀安忒诺耳之子佩代俄斯——此人本是庶出，可高贵的忒阿诺待他如同亲生，只为讨丈夫的欢心。斐琉斯之子、以长枪闻名的墨格索斯逼近他，一矛掷向鬓角的筋络，寒光穿过齿列，把舌头齐根削断。他扑进尘土，牙齿死死咬住那冰冷的青铜。"
+  },
+  {
+   "n": 7,
+   "en": "And Eurypylus, son of Euaemon, slew goodly Hypsenor, son of Dolopion high of heart, that was made priest of Scamander, and was honoured of the folk even as a god—upon him did Eurypylus, Euaemon’s glorious son, rush with his sword as he fled before him, and in mid-course smite him upon the shoulder and lop off his heavy arm. So the arm all bloody fell to the ground; and down over his eyes came dark death and mighty fate.",
+   "zh": "欧厄蒙之子欧律皮罗斯又杀了好样的许普塞诺尔，心气高傲的多洛皮翁之子——他被授为斯坎曼德罗斯河的祭司，民众奉他如神一般。他刚转身奔逃，欧律皮罗斯——欧厄蒙家那个光荣的儿子——挥剑赶上，一剑剁在他肩头，竟将整条沉重的臂膀齐根斩落；血淋淋的胳膊坠向地面，黑暗的死亡与沉重的命数随即压上他的双眼。"
+  },
+  {
+   "n": 8,
+   "en": "Thus toiled they in the mighty conflict; but of Tydeus’ son couldst thou not have told with which host of the twain he was joined, whether it was with the Trojans that he had fellowship or with the Achaeans. For he stormed across the plain like unto a winter torrent at the full, that with its swift flood sweeps away the embankments; this the close-fenced embankments hold not back, neither do the walls of the fruitful vineyards stay its sudden coming when the rain of Zeus driveth it on; and before it in multitudes the fair works of men fall in ruin. Even in such wise before Tydeus’ son were the thick battalions of the Trojans driven in rout, nor might they abide him for all they were so many.",
+   "zh": "这一仗杀得天昏地暗，一时竟分不清提丢斯之子身在何方阵中——与特洛伊人并肩，还是在阿凯亚人一侧。他横冲直撞，活像一条暴涨的冬汛大河：急流一路冲刷，把两岸堤堰冲得溃决；密密的栅栏拦它不住，满盈果实的葡萄园砌起的围墙也挡不住它的奔涌；它滚滚而来，所过之处，人间多少精工美物尽数倒塌。提丢斯之子在田原上肆虐的光景正是如此——特洛伊人密不透风的方阵被他冲得人仰马翻，人数再多也抵挡不住。"
+  },
+  {
+   "n": 9,
+   "en": "But when the glorious son of Lycaon was ware of him as he raged across the plain and drove the battalions in rout before him, forthwith he bent against the son of Tydeus his curved bow, and with sure aim smote him as he rushed onwards upon the right shoulder on the plate of his corselet; through this sped the bitter arrow and held straight on its way, and the corselet was spattered with blood. Over him then shouted aloud the glorious son of Lycaon: “Rouse you, great-souled Trojans, ye goaders of horses. Smitten is the best man of the Achaeans, and I deem he will not for long endure the mighty shaft, if in very truth the king, the son of Zeus, sped me on my way when I set forth from from Lycia.",
+   "zh": "光荣的吕卡翁之子潘达洛斯窥见他横扫田原、驱赶阵列，当即弯弓搭箭，瞄准这冲上来的提丢斯之子——正中右肩的胸甲片。锋利的箭簇穿透了甲片，余势犹自向前，甲上溅了一片血花。光荣的吕卡翁之子随即纵声高呼：“大无畏的特洛伊人，驯马的好手们，都抬起头来！阿凯亚人中最硬的一根骨头被我射中了！我看他未必撑得住那股巨力——假如真是那位王者、宙斯之子亲自送我上阵时对我许的诺言！”"
+  },
+  {
+   "n": 10,
+   "en": "So spake he vauntingly; howbeit that other did the swift arrow not lay low, but he drew back, and took his stand before his horses and chariot, and spake to Sthenelus, son of Capaneus: “ Rouse thee, good son of Capaneus; get thee down from the car, that thou mayest draw forth from my shoulder the bitter arrow.”",
+   "zh": "他一时夸口得意，却不曾把那人射倒。提丢斯之子退到自己战马战车旁站定，回头向加帕纽斯之子斯忒涅洛斯发话：“好朋友，加帕纽斯的好儿子，快从车上下来，把扎在我肩上的那把苦箭拔了吧。”"
+  },
+  {
+   "n": 11,
+   "en": "So spake he, and Sthenelus leapt from his chariot to the ground, and stood beside him, and drew forth the swift arrow clean through his shoulder; and the blood spurted up through the tunic. And thereat Diomedes, good at the war-cry, made prayer: “Hear me, child of Zeus that beareth the aegis, unwearied one! If ever with kindly thought thou stoodest by my father’s side amid the fury of battle, even so do thou now be likewise kind to me, Athene. Grant that I may slay this man, and that he come within the cast of my spear, that hath smitten me or ever I was ware of him, and boasteth over me, and declareth that not for long shall I behold the bright light of the sun.”",
+   "zh": "斯忒涅洛斯听罢翻身落地，站到狄俄墨得斯身侧，从他肩上拔出了那支快箭；血随即透过轻薄的长衣涌了出来。惯战善呼的狄俄墨得斯当即仰面向天祷告：“持盾的宙斯之女，一位永不倦怠的女神啊，听我祷告！倘若当年你曾以一片慈心，立在我父亲身旁，在枪林箭雨里护他周全——如今也请同样待我，雅典娜！让我亲手放倒那个射我的人！让他尝尝长枪的滋味！是他趁我不备射中了我，还在众人面前夸下海口，说我再也见不到天上的太阳！”"
+  },
+  {
+   "n": 12,
+   "en": "So spake he in prayer, and Pallas Athene heard him, and made his limbs light, his feet and his hands above; and she drew near to his side and spake to him winged words: “ Be of good courage now, Diomedes, to fight against the Trojans, for in thy breast have I put the might of thy father, the dauntless might, such as the horseman Tydeus,",
+   "zh": "这番话他是在祷告中说出来的，帕拉斯·雅典娜听在耳里，便让他四肢轻灵，脚快手健；她走近他身旁，掷出带翼的话语：“狄俄墨得斯，如今你尽可放胆与特洛伊人厮杀！我已在你胸腔里安上了你父亲的胆魄——那无畏无惧的勇劲，正是当年驭马的提丢斯"
+  },
+  {
+   "n": 13,
+   "en": "wielder of the shield, was wont to have. And the mist moreover have I taken from thine eyes that afore was upon them, to the end that thou mayest well discern both god and man. Wherefore now if any god come hither to make trial of thee, do not thou in any wise fight face to face with any other immortal gods, save only if Aphrodite, daughter of Zeus, shall enter the battle, her do thou smite with a thrust of the sharp bronze.”",
+   "zh": "手执盾牌时所惯有的那股威势。此外，我还替你揭去了蒙住双眼的那重迷雾，好让你把人与神看得分明。往后若有哪位神祇露面与你为难，切莫正面与任何不死之神交手——唯有一个例外：倘若宙斯之女阿佛洛狄忒投入了战场，你就该挺枪狠刺，把那张爱笑的脸背后的肩腕刺个通透。”"
+  },
+  {
+   "n": 14,
+   "en": "When she had thus spoken, the goddess, flashing-eyed Athene, departed, and the son of Tydeus returned again and mingled with the foremost fighters; and though afore his heart had been eager to do battle with the Trojans, now verily did fury thrice so great lay hold upon him, even as upon a lion that a shepherd in the field, guarding his fleecy sheep, hath wounded as he leapt over the wall of the sheep-fold, but hath not vanquished; his might hath he roused, but thereafter maketh no more defence, but slinketh amid the farm buildings, and the flock all unprotected is driven in rout, and the sheep are strewn in heaps, each hard by each, but the lion in his fury leapeth forth from the high fold; even in such fury did mighty Diomedes mingle with the Trojans.",
+   "zh": "女神说罢，目光炯炯的雅典娜便离去了；提丢斯之子重返阵前，又混入前锋队伍里厮杀。他的心原本早已燃着对特洛伊人的战意，此刻胸中的血气竟比先前凶了三分——正像一头狮子：牧人在山坡上守着他的羊，狮子跃过羊栏时挨了一记，却并未被制伏；它受了伤、被激起了凶性，索性守着一窝残舍不再护羊，任凭惊慌的羊群没命奔逃；栏中羊只横七竖八倒得层层叠叠，那狮子却从高栏中一跃而出。狄俄墨得斯在特洛伊军中大发的凶威，活脱便是这头暴怒的猛兽。"
+  },
+  {
+   "n": 15,
+   "en": "Then slew he Astynous and Hypeiron, shepherd of the host; the one he smote above the nipple with a cast of his bronze-shod spear, and the other he struck with his great sword upon the collar-bone beside the shoulder, and shore off the shoulder from the neck and from the back. These then he let be; then went he on after Xanthus and Thoen, sons twain of Phaenops, and both well beloved; and their father was fordone with grievous old age, and begat no other son to leave in charge of his possessions. There Diomedes slew them, and bereft them of dear life, both the twain; but for the father he left lamentation and grievous sorrow, seeing they lived not for him to welcome them on their return; and the next of kin divided his goods.",
+   "zh": "他先斩阿斯提诺俄斯，再歼海佩里昂——那位牧守大军的统领。阿斯提诺俄斯被他以铜枪刺在乳上，海佩里昂被他挥剑剁上肩锁，将肩臂从颈项与脊背上一并举下。这两具尸身就被他撂在原处，转身又追上了法厄诺普斯的一对孪子克珊托斯与托翁，兄弟俩都是父亲的掌上明珠。老翁已是风烛残年，膝下再没有别的儿子承继他的产业。狄俄墨得斯却把兄弟二人一同斩倒当场，夺走了他们宝贵的性命；留给老父的只剩不绝的恸哭与噬骨的悲伤，老翁再也盼不回凯旋的儿子们；那点家财，也只好交给近亲分了个干净。"
+  },
+  {
+   "n": 16,
+   "en": "Then took he two sons of Priam, Dardanus’ son, Echemmon and Chromius, the twain being in one car. Even as a lion leapeth among the kine and breaketh the neck of a heifer or a cow as they graze in a woodland pasture, so did Tydeus’ son thrust both these in evil wise from their car, sorely against their will, and thereafter despoiled them of their armour; and the horses he gave to his comrades to drive to the ships.",
+   "zh": "继而他又擒了普里阿摩斯的两个儿子——达耳达诺斯一脉的厄刻蒙与克罗弥俄斯，兄弟俩同乘一辆战车。如同一头猛狮跃入吃草的牛群，把大小牛儿成串扑倒；提丢斯之子也这样把兄弟二人掀翻在地，叫他们全无挣扎的余地，随后剥去那身鲜亮的甲胄，两匹战马赏给随行的同伴牵回了船上。"
+  },
+  {
+   "n": 17,
+   "en": "But Aeneas was ware of him as he made havoc of the ranks of warriors, and went his way along the battle amid the hurtling of the spears in quest of godlike Pandarus, if so be he might anywhere find him. He found the son of Lycaon, goodly and valiant, and took his stand before his face, and spake to him, saying: “‘ Pandarus, where now are thy bow and thy winged arrows, and thy fame? Therein may no man of this land vie with thee, nor any in Lycia declare himself to be better than thou.",
+   "zh": "埃涅阿斯远远望见他在阵中肆虐，便沿着战线穿过枪林，一路寻到神样的潘达洛斯——好一个英俊勇武的吕卡翁之子——站到他面前，开口说：“潘达洛斯，如今你的弯弓、你的羽箭、还有你那响当当的箭术都哪里去了？这片大地上没有人能在射艺上与你相比，吕喀亚全境也找不出一个敢说自己胜过你的对手。”"
+  },
+  {
+   "n": 18,
+   "en": "Nay, come, lift thou up thy hands in prayer to Zeus, and let fly a shaft at this man, whoe’er he be that prevaileth thus, and hath verily wrought the Trojans mmuch mischief, seeing he hath loosed the knees of many a warrior ere now. My bow; but this, meseems, was to avail me not. Already have I let fly a shaft at two chieftains, the son of Tydeus and Atreus’ son, and smitten them fairly, and from them both of a surety I drew forth blood, yet did I but arouse them the more. Wherefore with ill hap was it that I took from the peg my curved bow on that day when I led my Trojans to lovely Ilios to do pleasure to Hector. But if so be I shall return and behold with mine eyes my native land and my wife and great, high-roofed palace, then may some alien forthwith cut my head from me, if I break not this bow with my hands and cast it into the blazing fire; for worthless as wind doth it attend me.”",
+   "zh": "“来呀，快把双手举向宙斯祈祷，射他一箭——管他多猛，他一个人杀得我们的人膝盖酥软，伏尸遍野。唉，方才那两箭终究没能射倒他……我先后射出两支利箭，一支奔向提丢斯之子，一支奔着阿特柔斯之子，箭箭都见了血，人却愈发凶悍。看来我那天拿起这张弯弓，实在撞上了坏运气——正是我领兵来到可爱的伊利昂、讨赫克托耳欢心的日子。倘若我能活着回去，亲眼看见故土、爱妻与高大的厅堂，我若不一刀劈了这张弓、丢进烈火里烧个干净，就尽管让异乡人砍了我的头！它如今于我，简直跟风一样没用。”"
+  },
+  {
+   "n": 19,
+   "en": "To him then spake in answer Aeneas, leader of the Trojans: “ Nay, speak not thus; in no wise shall matters be made good before that we twain with horses and chariot go to face this man, and make trial of him in arms. Nay, come, mount upon my car, that thou mayest see of what sort are the horses of Tros, well skilled to course fleetly hither and thither over the plain whether in pursuit or in flight. They twain will bring the two of us safely to the city, if again Zeus shall vouchsafe glory to Tydeus’ son Diomedes. Come, therefore, take thou now the lash and the shining reins, and I will dismount to fight; or else do thou await his onset, and I will look to the horses.”",
+   "zh": "埃涅阿斯——特洛伊人的统领——应声道：“别尽说泄气话。事到如今，叹气也补不了什么；该是我们二人驱车直前，和他当面拼一拼枪法。来，上我的车，亲眼瞧瞧特罗斯那两匹神驹的脚力：无论追赶还是逃命，驰骋平原它们快得像飞。只要宙斯再让提丢斯之子狄俄墨得斯得意一回，这两匹马自能把我们二人一带平安送回城去。要不这样：现在你替我执鞭、端稳缰绳，我跳下车去抵敌；再不然你等他们攻来，我来照看马匹。”"
+  },
+  {
+   "n": 20,
+   "en": "Then made answer to him the glorious son of Lycaon: ‘ Aeneas, keep thou the reins thyself, and drive thine own horses; better will they draw the curved car under their wonted charioteer, if so be we must flee from the son of Tydeus. I would not that they take fright and run wild, and for want of thy voice be not minded to bear us forth from the battle, and so the son of great-souled Tydeus leap upon us and slay the two of us, and drive off the single-hooved horses. Nay, drive thou thyself thine own car and thine own horses, and I will abide this man’s onset with my sharp spear.”",
+   "zh": "光荣的吕卡翁之子答他：“埃涅阿斯，缰绳你自己端着，自家的马也由你亲自驾——它们只认惯了的驭者。罢了，唯有性情相投的驭者，马儿才驯服听话。我只怕它们惊了、失控了，听不见你的号令便不肯把我们从敌人手里带出去，那提丢斯之子要生吞的，岂不就是咱们两个？再送他一对单蹄的神马？ 骟马？ 罢了，不论如何，车马还是由你自己来驾，我凭这杆长枪，等着他冲上来。”"
+  },
+  {
+   "n": 21,
+   "en": "So saying they mounted upon the inlaid car and eagerly drave the swift horses against the son of Tydeus. And Sthenelus, the glorious son of Capaneus, saw them and straightway spake to Tydeus’ son winged words: “‘ Diomedes, son of Tydeus, dear to my heart, I behold two valiant warriors eager to fight against thee, endued with measureless strength.",
+   "zh": "二人说罢便登上镶金缀银的战车，催动快马直扑提丢斯之子。加帕纽斯之子、光荣的斯忒涅洛斯看得真切，当即向狄俄墨得斯喊话：“狄俄墨得斯，提丢斯之子，我心头的兄弟！你瞧——两个猛人正朝你杀来，浑身都是用不完的力气。”"
+  },
+  {
+   "n": 22,
+   "en": "The one is well skilled with the bow, even Pandarus, and moreover avoweth him to be the son of Lycaon; while Aeneas avoweth himself to be born of peerless Anchises, and his mother is Aphrodite. Nay, come, let us give ground on the car, neither rage thou thus, I pray thee, amid the foremost fighters, lest thou haply lose thy life.”",
+   "zh": "“一个是弓箭好手，正是潘达洛斯，自称吕卡翁之子；另一个是埃涅阿斯，自称无双的安喀塞斯的骨肉，母亲还是阿佛洛狄忒。快，把车往后退吧，别再在阵前逞这股血气——我求你了，万一丢了性命可怎么办！”"
+  },
+  {
+   "n": 23,
+   "en": "Then with an angry glance from beneath his brows mighty Diomedes spake to him: “ Talk not thou to me of flight, for I deem thou wilt not persuade me. Not in my blood is it to fight a skulking fight or to cower down; still is my strength steadfast. And I have no mind to mount upon a car, but even as I am will I go to face them; that I should quail Pallas Athene suffereth not. As for these twain, their swift horses shall not bear both back from us again, even if one or the other escape. And another thing will I tell thee, and do thou lay it to heart.",
+   "zh": "狄俄墨得斯眉下一横，目光严厉地瞪过来：“你少在我耳边提败退的事，我看你劝不动我。我的血里没有临阵脱逃与屈膝投降这两样东西，这身胆气还硬朗着。我压根不打算上车——就凭这副身板，我也照样过去与他们照面；帕拉斯·雅典娜不容我退缩。这两个家伙，哪怕只放跑一个，他们的快马也别想两匹都满载而归。再教你桩事，你给我记牢了。”"
+  },
+  {
+   "n": 24,
+   "en": "If so be Athene, rich in counsel, shall vouchsafe me this glory, to slay them both, then do thou hold here these swift horses, binding the reins taut to the chariot rim; but be mindful to rush upon the horses of Aeneas and drive them forth from the Trojans to the host of the well-greaved Achaeans. For they are of that stock wherefrom Zeus, whose voice is borne afar, gave to Tros recompense for his son Ganymedes, for that they were the best of all horses that are beneath the dawn and the sun. Of this stock the king of men Anchises stole a breed, putting his mares to them while Laomedon knew naught thereof. And from these a stock of six was born him in his palace; four he kept himself and reared at the stall, and the other two he gave to Aeneas, devisers of rout. Could we but take these twain, we should win us goodly renown.”",
+   "zh": "“倘若足智多谋的雅典娜肯把这份荣耀说与我，让我把这两条命都收走，那么你就守在此地，把这些快马的缰绳牢牢系在车辕上；随后要紧的是——你要趁势扑过去，把埃涅阿斯那两匹宝马从特洛伊人手里赶到胫甲坚固的阿凯亚人的营地里去。马出这一脉：当年神的声音响彻四方的宙斯，为补偿他掠走王孙伽倪墨得斯的那一掳，便把这群马送给了特罗斯王；天底下再没有比这更神骏的好马了。安喀塞斯王趁着拉俄墨冬不知情，偷偷牵自家的母马去与它们配种；后来在自己的厅堂里，母马为他生下了一窝六匹小驹——四匹他亲自养在厩中，另外两匹就给了埃涅阿斯，专会在阵前搅乱人马的丧胆驹。若能抢到手，那才不枉咱们今日杀这一场！”"
+  },
+  {
+   "n": 25,
+   "en": "Thus they spake on this wise one to the other, and forthwith drew near those other twain, driving the swift horses. And Lycaon’s glorious son spake first to him, saying: “ Thou son of lordly Tydeus, stalwart and wise of heart, verily my swift shaft subdued thee not, the bitter arrow; now will I again make trial of thee with my spear, if so be I may hit thee.”",
+   "zh": "正说着，对面那两名勇士已经催车逼到近前。吕卡翁家的光荣之子抢先开口：“提丢斯那位傲气老爷的儿子，好一副壮实的身板、精细的心思——我那支要命的快箭居然没能放倒你！如今换成我这杆长枪，再看看这回能不能戳你个正着。”"
+  },
+  {
+   "n": 26,
+   "en": "So saying, he poised and hurled his far-shadowing spear, and smote upon the shield of Tydeus’ son; and straight therethrough sped the point of bronze and reached the corselet. Then over him shouted aloud the glorious son of Lycaon: “ Thou art smitten clean through the belly, and not for long, methinks, shalt thou endure; but to me hast thou granted great glory.",
+   "zh": "话音落处，他已挑起那支暗影沉沉的长枪，标枪脱手，重重钉在提丢斯之子的盾上；铜尖穿透盾片，径直抵上胸甲。光荣的吕卡翁之子在上面放声高喊：“这一枪，我扎穿了你整个肚皮！我看你撑不了多久——这一回，光荣可全归我了！”"
+  },
+  {
+   "n": 27,
+   "en": "Then with no touch of fear spake to him mighty Diomedes; “ Thou hast missed and not hit; but ye twain, I deem, shall not cease till one or the other of you shall have fallen and glutted with his blood Ares, the warrior with tough shield of hide.”",
+   "zh": "狄俄墨得斯毫无惊慌之色，沉声应道：“没射中，你这枪也白搭。只是你我二人的去路，彼此心里都明白：这一仗里除非有一人倒地，把血喂饱了执牛盾的阿瑞斯，否则没有收场。”"
+  },
+  {
+   "n": 28,
+   "en": "So spake he and hurled; and Athene guided the spear upon his nose beside the eye, and it pierced through his white teeth. So the stubborn bronze shore off his tongue at its root, and the spear-point came out by the base of the chin. Then he fell from out the car, and his armour all bright and flashing clanged upon him, and the swift-footed horses swerved aside; and there his spirit and his life left him.",
+   "zh": "说罢，他奋力掷出长枪。雅典娜暗中引导枪锋，让它落在潘达洛斯的鼻翼之内、紧贴眼角之处，穿透了雪白的牙齿；凶悍的青铜齐根削断了他的舌头，枪尖从下巴底下穿出。他整个人从战车上倒栽下去，满身的甲胄铿锵乱响，快蹄的战马吓得向旁一偏；他的血气与性命，就此一同殒落在尘土里。"
+  },
+  {
+   "n": 29,
+   "en": "spear, spear in hand, spear in hand, seized with fear lest perchance the Achaeans might drag from him the dead man. Over him he strode like a lion confident in his strength, and before him he held his spear and his shield that was well balanced on every side, eager to slay the man whosoever should come to seize the corpse, and crying a terrible cry. But the son of Tydeus grasped in his hand a stone—a mighty deed—one that not two men could bear, such as mortals now are; yet lightly did he wield it even alone. Therewith he smote Aeneas on the hip, where the thigh turns in the hip-joint,—the cup, men call it—and crushed the cup-bone, and broke furthermore both sinews, and the jagged stone tore the skin away. Then the warrior fell upon his knees, and thus abode, and with his stout hand leaned he upon the earth; and dark night enfolded his eyes.",
+   "zh": "埃涅阿斯犹自挺着长枪守在尸首旁，唯恐阿凯亚人趁机把潘达洛斯的遗骸拖走。他像一头雄狮踞在猎获之上，神气沉定，长枪与圆盾左右遮蔽，谁敢上前抢尸，便叫谁立刻死在枪下，口中还不时迸出骇人的吼叫。提丢斯之子却抄起一块巨石——这石块之巨，如今便来两个壮汉，也要合力才抬得动——他一人竟轻轻一挥就擎在手中，看准埃涅阿斯的胯骨砸了过去，正中大腿骨与髋骨相接的地方，那处关节，人们称作“碗口”。石棱砸下，骨裂筋断，皮肉还被剐得鲜血迸溅。埃涅阿斯双膝一屈，跪倒在地，犹自用那条壮实的胳膊撑住地面；黑暗旋即合上了他的双眼。"
+  },
+  {
+   "n": 30,
+   "en": "And now would the king of men, Aeneas, have perished, had not the daughter of Zeus, Aphrodite, been quick to mark, even his mother, that conceived him to Anchises as he tended his kine. About her dear son she flung her white arms, and before him she spread a fold of her bright garment to be a shelter against missiles, lest any of the Danaans with swift horses might hurl a spear of bronze into his breast and take away his life.",
+   "zh": "就在这一步之差，若非宙斯之女阿佛洛狄忒、他的生身母亲眼疾手快，人马之王埃涅阿斯今日就要殒命沙场。当年安喀塞斯放牧的草场上，正是这位女神与他相恋，生下了埃涅阿斯。此刻她飞身扑向爱子，用雪白的臂膀将他抢救下来，又展开自己那件闪亮的衣袍，张成一道帘幕，为他遮蔽纷纷飞来的枪矢——她只怕哪个疾足的达那俄斯人趁乱过来，挺枪刺进儿子的胸膛，把性命夺走。"
+  },
+  {
+   "n": 31,
+   "en": "She then was bearing her dear son forth from out the battle; but the son of Capaneus forgat not the commands that Diomedes good at the war-cry laid upon him. He held his own single-hooved horses away from the turmoil, binding the reins taut to the chariot rim, but rushed upon the fair-maned horses of Aeneas, and drave them forth from the Trojans into the host of the well-greaved Achaeans, and gave them to Deipylus his dear comrade, whom he honoured above all the companions of his youth, because he was like-minded with himself; him he bade drive them to the hollow ships. Then did the warrior mount his own car and take the bright reins, and straightway drive his stout-hooved horses in eager quest of Tydeus’ son. He the while had gone in pursuit of Cypris with his pitiless bronze, discerning that she was a weakling goddess, and not one of those that lord it in the battle of warriors,—no Athene she, nor Enyo, sacker of cities. But when he had come upon her as he pursued her through the great throng, then the son of great-souled Tydeus thrust with his sharp spear and leapt upon her, and wounded the surface of her delicate hand, and forthwith through the ambrosial raiment that the Graces themselves had wrought for her the spear pierced the flesh upon the wrist above the palm: and forth flowed the immortal blood of the goddess, the ichor, such as floweth in the blessed gods; for they eat not bread neither drink flaming wine, wherefore they are bloodless, and are called immortals. She then with a loud cry let fall her son, and Phoebus Apollo took him in his arms and saved him in a dark cloud, lest any of the Danaans with swift horses might hurl a spear of bronze into his breast and take away his life. | But over her shouted aloud Diomedes good at the war-cry: “ Keep thee away, daughter of Zeus, from war and fighting. Sufficeth it not that thou beguilest weakling women? But if into battle thou wilt enter, verily methinks thou shalt shudder at the name thereof, if thou hearest it even from afar.”",
+   "zh": "正当他抱起爱子要撤离战场的时候，加帕纽斯之子并没有忘记狄俄墨得斯的嘱咐。他先把自己的单蹄战马远远撤出战场，缰绳系死在车辕之上，然后飞身扑向埃涅阿斯那两匹秀鬃的骏马，从特洛伊人阵前一路驱赶，赶进胫甲坚固的阿凯亚人的营地，交给自己最信赖的兄弟代伊庇洛斯——那是他自幼相好的同伴，两人心意十分投合——命他把马牵到停泊的空船那边。安置停当，他又登上自己的战车，抓起明晃晃的缰绳，催动快蹄的马，急急去追提丢斯之子；狄俄墨得斯此刻已提着无情的铜枪，紧追那个软弱无力、不堪一战的女神阿佛洛狄忒不放。他心里明白：战场上这位神女可比不得雅典娜，也比不得惯于厮杀的女战神厄倪俄。他穿过密密的人潮追上她，一个箭步扑上去，枪锋划过她娇嫩的手腕，穿透了美惠女神们亲手织就的神衣，在手掌上方割开皮肉——伤口处涌出的不是凡人的浊血，而是不死神明的灵液，诸神不食五谷、不饮沉醉的葡萄酒，因此血中无秽，永世不朽。女神痛得尖声长嘶，怀中的儿子脱了手；福玻斯·阿波罗急忙伸臂接住，用一团黑云将孩子裹住藏好，惟恐哪个疾足的达那俄斯人一枪刺进他的胸膛。提丢斯之子对着她大声喝骂：“滚开吧，宙斯之女！战场上没有你的事——你哄骗些娇弱妇人也就罢了，若还敢踏进这杀阵，哪怕远远听见战场之名，怕你也要打一个寒噤！”"
+  },
+  {
+   "n": 32,
+   "en": "So spake he, and she departed frantic, and was sore distressed; and wind-footed Iris took her and led her forth from out the throng, racked with pain, and her fair flesh was darkened. Anon she found furious Ares abiding on the left of the battle, and upon a cloud was his spear leaning, and at hand were his swift horses twain. Then she fell upon her knees and with instant prayer begged for her dear brother’s horses with frontlets of gold: “ Dear brother, save me, and give me thy horses, that I may get me to Olympus, where is the abode of the immortals. For sorely am I pained with a wound which a mortal man dealt me, Tydeus’ son, that would now fight even with father Zeus.”",
+   "zh": "说罢，阿佛洛狄忒痛得神魂俱乱，踉跄退下；脚轻如飞的伊里斯赶来搀她，引她出了乱军。她那素来白皙的肌肤，此刻竟蒙上一层灰败的死色。不多时，她寻到狂暴的阿瑞斯——他正守在战场的左翼，长枪斜倚在云朵之上，两匹矫健的神驹就在近旁。她扑过去跪下，急切地哀求：“好哥哥，快救救我！把你的马借给我，送我回奥林波斯，那里才是永生者的居所。我伤得太重了，是一个凡人刺的——提丢斯之子！他连宙斯都敢打！”"
+  },
+  {
+   "n": 33,
+   "en": "So spake she, and Ares gave her his horses with frontlets of gold; and she mounted upon the car, her heart distraught, and beside her mounted Iris and took the reins in her hand. She touched the horses with the lash to start them, and nothing loath the pair sped onward. Straightway then they came to the abode of the gods, to steep Olympus; and there wind-footed, swift Iris stayed the horses [and sate her down before her mother; and Dione, the fair goddess, took her daughter in her arms and comforted her, saying that many even of the Olympian gods had suffered wounds at mortal hands — for Heracles of old] smote him in Pylos amid the dead, and gave him over to pains. But he went to the house of Zeus and to high Olympus with grief at heart, pierced through with pains; for into his mighty shoulder had the shaft been driven, and distressed his soul. But Paeeon spread thereon simples that slay pain, and healed him; for verily he was in no wise of mortal mould. Rash man, worker of violence, that recked not of his evil deeds, seeing that with his arrows he vexed the gods that hold Olympus. And upon thee has the goddess, flashing-eyed Athene, set this man—fool that he is; for the heart of Tydeus’ son knoweth not this, that verily he endureth not for long who fighteth with the immortals, nor do his children prattle about his knees when he is come back from war and the dread conflict. Wherefore now let Tydeus’ son, for all he is so mighty, beware lest one better than thou fight against him, lest in sooth Aegialeia, the daughter of Adrastus, passing wise, wake from sleep with her long lamentings all her household, as she wails for her wedded husband, the best man of the Achaeans, even she, the stately wife of horse-taming Diomedes.”",
+   "zh": "阿瑞斯没有二话，把佩着金辔的神驹让给她。阿佛洛狄忒登上战车，心神摇荡；伊里斯也上了车，接过缰绳。她轻抖鞭梢，那两匹神驹毫不迟疑，腾空而起。转眼便到众神居所、高耸的奥林波斯；脚轻如飞的伊里斯收住马缰。阿佛洛狄忒跪倒在母亲膝旁，女神狄俄涅把爱女拥入怀中，温言慰藉道：奥林匹斯的神明受凡人所伤，古来便有先例。当年大力士赫拉克勒斯在皮洛斯的遍野尸骸间射出一箭，正中冥王哈得斯，把难忍的痛楚生生扎进他的血肉；多亏宙斯宫中的医神闻讯赶来，敷上止痛的灵药，才将那尊贵的神祇治愈。须知冥王原非凡胎，连他也险些熬不过那一箭。赫拉克勒斯行事就是这样毫无顾忌，仗着一把强弓，连奥林波斯众神都不放在眼里。如今雅典娜又把提丢斯之子推出来兴风作浪——那提丢斯之子！他哪里明白这番话的份量：凡与不死者为敌的，从来没有几个能安稳度日。纵使他青云直上、荣耀加身，将来怕也未必有福气听儿女绕膝嬉闹。何况此事的凶险还在后头：一旦有比他更强的人找上门来，有他尝的苦头。到那一天，他的夫人——阿德剌斯托斯之女、聪慧过人的埃癸阿蕾娅——一早从梦魂中惊醒，听见的只有合宅的悲啼：那是她为高头大马上钟灵毓秀的良人、驭马的好手狄俄墨得斯，哭得呼天抢地。"
+  },
+  {
+   "n": 34,
+   "en": "She spake, and with both her hands wiped the ichor from the arm; the arm was restored, and the grievous pains assuaged. But Athene and Hera, as they looked upon her, sought to anger Zeus, son of Cronos, with mocking words. And among them the goddess flashing-eyed Athene was first to speak: “ Father Zeus, wilt thou anywise be wroth with me for the word that I shall say? Of a surety now Cypris has been urging some one of the women of Achaea to follow after the Trojans, whom now she so wondrously loveth; and while stroking such a one of the fair-robed women of Achaea, she hath scratched upon her golden brooch her delicate hand. So spake she, but the father of men and gods smiled, and calling to him golden Aphrodite, said: “Not unto thee, my child, are given works of war; nay, follow thou after the lovely works of marriage, and all these things shall be the business of swift Ares and Athene.”",
+   "zh": "狄俄涅抹去女儿手腕上的灵液，伤口立刻平复，疼痛全消。雅典娜与赫拉看在眼里，有意拿这桩事去拨弄克洛诺斯之子：“父神宙斯，我说句硬话，您可别恼我！依我看，咱们这位‘塞浦路斯太太’准是又缠上阿凯亚哪位贵妇了——瞧她现在爱特洛伊人爱得何等热乎；方才怕不是替人家梳妆打扮，被自己衣襟上的金别针扎着了皮肉，这才失了体面。”众神与人之父听了，莞尔一笑，把金发的阿佛洛狄忒唤到跟前：“我的孩子，枪矛战阵的事，向来不归你操心。你分内的事，是经营婚床上那些温柔甜蜜的手段；至于沙场上的厮杀，自有迅捷的战神阿瑞斯与雅典娜替你料理。”"
+  },
+  {
+   "n": 35,
+   "en": "On this wise spake they one to the other; but Diomedes, good at the war-cry, leapt upon Aeneas, though well he knew that Apollo himself held forth his arms above him; yet had he no awe even of the great god, but was still eager to slay Aeneas and strip from him his glorious armour. Thrice then he leapt upon him, furiously fain to slay him, and thrice did Apollo beat back his shining shield. But when for the fourth time he rushed upon him like a god, then with a terrible cry spake to him Apollo that worketh afar: ‘“‘ Bethink thee, son of Tydeus, and give place, neither be thou minded to be like of spirit with the gods; seeing in no wise of like sort is the race of immortal gods and that of men who walk upon the earth.” So spake he, and the son of Tydeus gave ground a scant space backward, avoiding the wrath of Apollo that smiteth afar. Aeneas then did Apollo set apart from the throng in sacred Pergamus where was his temple builded. There Leto and the archer Artemis healed him in the great sanctuary, and glorified him; but Apollo of the silver bow fashioned a wraith in the likeness of Aeneas’ self and in armour like to his; and over the wraith the Trojans and goodly Achaeans smote the bull’s-hide",
+   "zh": "众神谈笑之间，地上的厮杀半分未歇。惯战善呼的狄俄墨得斯又纵身扑向埃涅阿斯——虽然明知阿波罗正张开双臂罩在对手头顶，他却浑不管什么大神不大神，只想亲手断送埃涅阿斯的性命，剥下他身上闪亮的甲胄。头一回扑上去，被阿波罗灼灼的圆盾弹了回来；第二回、第三回，还是如此。第四回，他像一头困兽般发疯似地再扑，只听见远射之神一声如雷断喝：“提丢斯之子！你给我清醒些，退下去！别妄想与不死的神明争胜——神族与地上行走的凡人，天生就是两等货色，根本不能相较！”"
+  },
+  {
+   "n": 36,
+   "en": "bucklers about one another’s breasts, the round shields and fluttering targets. Then unto furious Ares spake Phoebus Apollo: “ Ares, Ares, thou bane of mortals, thou blood-stained stormer of walls, wilt thou not now enter into the battle and withdraw this man therefrom, this son of Tydeus, who now would fight even against father Zeus? Cypris first hath he wounded in close fight on the hand at the wrist, and thereafter rushed he upon mine own self like unto a god.” So spake he, and himself sate him down upon the height of Pergamus, and baneful Ares entered amid the Trojans’ ranks and urged them on, in the likeness of swift Acamas, leader of the Thracians. To Priam’s sons, nurtured of Zeus, he called, saying:“ Ye sons of Priam, the king nurtured of Zeus, how long will ye still suffer your host to be slain by the Achaeans? Shall it be until such time as they fight about our well-built gates? Low lieth a man whom we honoured even as goodly Hector, Aeneas, son of great-hearted Anchises. Nay, come, let us save from out the din of conflict our noble [Aeneas.]",
+   "zh": "这一喝震得提丢斯之子只得后退几步，避开了这位远射的神明的怒焰。阿波罗趁势把埃涅阿斯移出乱军，安放到神圣的佩耳伽摩斯的圣殿——那里原是阿波罗自己的庙宇。殿中，生母勒托与弓术精湛的阿尔忒弥斯替埃涅阿斯疗伤、为他增光；而银弓的福玻斯自己，却照着埃涅阿斯的模样与甲胄，造出一个幻影投入战场。两军勇士围着这个空壳厮杀，坚韧的牛皮圆盾与飘着流苏的盾牌撞得砰砰作响。福玻斯·阿波罗这才回转身去找阿瑞斯，冲他喊话：“阿瑞斯，你这毁人无数的凶神、染血的攻城者！你还不肯下场去，把那提丢斯之子从阵里撵走么？闹到这步田地，连宙斯父神他都敢打！先拿枪近身刺穿了阿佛洛狄忒的手腕，回头又朝我本人扑来，简直是个不知死活的狂徒！”"
+  },
+  {
+   "n": 37,
+   "en": "So saying he roused the strength and spirit of every man. And Sarpedon moreover sternly chid goodly Hector, saying: “ Hector, where now is the strength gone that aforetime thou hadst? Thou saidst forsooth that without hosts and allies thou wouldst hold the city alone with the aid of thy sisters’ husbands and thy brothers; howbeit of these can I now neither behold nor mark anyone, but they cower as dogs about a lion; and it is we that fight, we that are but allies among you. For I that am but an ally am come from very far; afar is Lycia by eddying Xanthus where I left my dear wife and infant son, and my great wealth the which, every man that is in lack coveteth. Yet even so urge I on the Lycians, and am fain myself to fight my man, though here is naught of mine such as the Achaeans might bear away or drive; whereas thou standest and dost not even urge thy hosts to abide and defend their wives. Beware lest thou and they, as if caught in the meshes of all-ensnaring flax, become a prey and spoil unto your foemen; and they shall anon lay waste your well-peopled city. On thee should all these cares rest by night and day, and thou shouldest beseech the captains of thy far-famed allies to hold their ground unflinchingly, and so put away from thee strong rebukings.”",
+   "zh": "这番话鼓起了众人的血气；萨耳佩冬却把英姿的赫克托耳劈头盖脸斥责一顿：“赫克托耳！你从前那股狠劲儿如今搁到哪儿去了？你夸口说，不倚他邦援军，也不必广借兵威，光凭你和你的兄弟、嫡亲与妻舅们，就能稳稳守住城池。可眼下我环顾四周，竟一个都不见影踪——倒全像蹲伏在雄狮脚下的猎犬，夹着尾巴瑟瑟发抖。真正硬头皮厮杀的，是我们这些外客！我一个远方盟国的头领，吕喀亚来的——我的妻子、幼子，还有那片广阔的、人人眼热的美宅良田，都在奔涌的克珊托斯河畔。我漂洋过海来督战，到头还得亲自出马上阵，独当一面。这座城池有什么是我的？阿凯亚人一朝攻破，抢不走什么，也带不走什么。而你，堂堂一城之主，庇护家国妻儿的担子全压在你一人肩上，却缩在阵后，连一句带头迎敌的训令都放不出口。当心哪，你们迟早被人一网打尽，沦为仇敌手中的战利品；风光一时的城邑转瞬便将化作断壁残垣。这守土的重担，日日夜夜都该由你一人担起——快去吧，去挨个儿央告你的盟主们，把阵脚扎得死死的，谁也不许后退一步；万一有个闪失，你视为掌上明珠的城池就要陷落敌手。”"
+  },
+  {
+   "n": 38,
+   "en": "So spake Sarpedon, and his word stung Hector to the heart. Forthwith he leapt in his armour from his chariot to the ground, and brandishing his two sharp spears went everywhere throughout the host, urging men to fight, and roused the dread din of battle. So they rallied and took their stand with their faces towards the Achaeans; and the Argives in close throng abode their coming and fled not. And even as the wind carrieth chaff about the sacred threshing-floors of men that are winnowing, when fair-haired Demeter amid the driving blasts of wind separates the grain from the chaff, and the heaps of chaff grow white; even so now did the Achaeans grow white over head and shoulders beneath the cloud of dust that through the midst of the warriors the hooves of their horses beat up to the brazen heaven, as the fight was joined again; and the charioteers wheeled round. The might of their hands they bare straight forward, and about the battle furious Ares drew a veil of night to aid the Trojans, ranging everywhere; so fulfilled he the behest of Phoebus Apollo of the golden sword, who bade him rouse the spirit of the Trojans, whenso he saw that Pallas Athene was departed; for she it was that bare aid to the Danaans. And Apollo himself sent Aeneas forth from out the rich sanctuary, and put courage in the breast of the shepherd of the host. And Aeneas took his place in the midst of his comrades, and these waxed glad as they saw him come to join them alive and whole and possessed of valiant courage. Howbeit they questioned him not at all, for toil of other sort forbade them, even that which he of the silver bow was stirring, and Ares the bane of mortals, and Discord that rageth without ceasing.",
+   "zh": "萨耳佩冬这番话，字字如针刺进赫克托耳心里。他当即披挂整齐，从战车上一跃而下，手持两杆尖枪在阵前来回奔走，鼓动将士们冲锋，口里喊着震天的杀声。大军这才重新振奋，掉头硬顶阿凯亚人；阿凯亚人也勒整阵脚，死死钉在原地不乱。战尘顷刻卷地而起，马蹄扬起的尘烟滚滚直抵青铜色的苍穹——好比扬场时节，谷场上金发的德墨忒耳借劲风把谷粒与糠秕扬向半空，场心腾起白茫茫的烟尘，一片混沌迷蒙。两军相撞之处，正是这般光景：车轴磕着车轴，枪尖撞在盾面上，迸出连绵的轰响，响彻长空。场中，阿瑞斯往来策应，以夜色般的云雾罩住特洛伊人的头顶；他奉的是持金剑的福玻斯·阿波罗之命——阿波罗先前见雅典娜已撤离阵前，便回转来吩咐他：快去重振特洛伊人的士气。那边，阿波罗又亲手把埃涅阿斯从圣殿中唤醒，把无双的胆气灌进这位牧众首领的胸中。埃涅阿斯一路归阵，容光焕发，人人大喜过望，都觉得胸中添了一股新的血气——却无人敢上前多问一句，因为场上的杀戮早已铺开，阿波罗搅动的狂潮、阿瑞斯降下的死劫、还有那永无休止的纷争女神，把两军搅得像沸水一般翻腾。"
+  },
+  {
+   "n": 39,
+   "en": "On the other side the Aiantes twain and Odysseus and Diomedes roused the Danaans to fight; yet these even of themselves quailed not before the Trojans’ violence and their onsets, but stood their ground like mists that in still weather the son of Cronos setteth on the mountain-tops moveless, what time the might of the North Wind sleepeth and of the other furious winds that blow with shrill blasts and scatter this way and that the shadowy clouds; even so the Danaans withstood the Trojans steadfastly, and fled not. And the son of Atreus ranged throughout the throng with many a word of command: ‘My friends, be men, and take to you hearts of valour, and have shame each of the other in the fierce conflict. Of men that have shame more are saved than are slain, but from them that flee cometh neither glory nor any avail,”",
+   "zh": "这边，两位埃阿斯、奥德修斯与狄俄墨得斯也在给达那俄斯人打气。这些汉子根本无需多劝：任凭特洛伊人怎样排山倒海地压来，也动不了他们的阵形分毫。众人稳稳立着，就像晴空里克洛诺斯之子凝在山顶的云岚——北风再威、或是群山间的狂风全都睡了，四面安稳，纹丝不动。达那俄斯人便这样并肩抵住，寸步不让。阿特柔斯之子在军中往来巡行，痛切陈词：“朋友们！要拿出男子汉的血性来！在这你死我活的杀阵里，彼此都要争一口气、长一分羞耻之心。俗话说，知羞耻的好汉，十个倒有九个能活着回乡；临阵奔逃的，既挣不下名声，也捞不着半分好处！”"
+  },
+  {
+   "n": 40,
+   "en": "He spake, and hurled his spear swiftly and smote a foremost warrior, a comrade of great-souled Aeneas, Deicoon, son of Pergasus, whom the Trojans honoured even as the sons of Priam, for that he was swift to fight amid the foremost. Him did lord Agamemnon smite with his spear upon the shield, and this stayed not the spear, but clean through it passed the bronze, and into the lower belly he drave it through the belt; and he fell with a thud, and upon him his armour clanged.",
+   "zh": "话音未落，他扬手一枪，正扎在前排好样的德伊科翁身上——那是埃涅阿斯的挚友、帕耳伽索斯之子，特洛伊人敬他如同自家兄弟，因为他在战场上总是一马当先。阿伽门农这一枪掷向他的盾牌；盾面哪里挡得住这杆坚矛？枪尖穿透盾片，又穿过腰际的皮带，直扎进腹部。他闷哼一声栽倒下去，身上的铜甲磕得山响。"
+  },
+  {
+   "n": 41,
+   "en": "Then Aeneas slew two champions of the Danaans, the sons of Diocles, Crethon and Orsilochus, whose father dwelt in well-built Pherae, a man rich in substance, and in lineage was he sprung from the river Alpheius that flows in broad stream through the land of the Pylians, and that begat Orsilochus to be king over many men. And Orsilochus begat great-souled Diocles, and of Diocles were born twin sons, Crethon and Orsilochus, well skilled in all manner of fighting. Now when the twain had reached manhood, they followed with the Argives on the black ships to Ilios famed for its horses, seeking to win recompense for the sons of Atreus, Agamemnon and Menelaus; but their own selves in that land did the doom of death enfold. Like them two lions upon the mountain tops are reared by their dam in the thickets of a deep wood; and the twain snatch cattle and goodly sheep and make havoc of the farmsteads of men, until themselves are slain by the hands of men with the sharp bronze; even in such wise were these twain vanquished beneath the hands of Aeneas, and fell like tall fir-trees.",
+   "zh": "埃涅阿斯紧接着又斩两名达那俄斯的猛士：克瑞同与俄耳西洛科斯，一对孪生兄弟，狄俄克勒斯的儿子。他们的祖上大有来头——血脉上溯到那条流经销着牛群的皮洛斯大地的大河阿尔斐俄斯；河神与水仙相恋，生下儿子俄耳西洛科斯，俄耳西洛科斯再生下伟大的狄俄克勒斯，这对孪生兄弟，正是狄俄克勒斯所出。二人长大成人，便登上乌帆的战船远赴养育骏马的伊利昂，立志为阿特柔斯家雪耻报仇；谁知死神已在他们的胸脯上扣牢了锁链。兄弟俩活像深山里两头由母狮调养的幼崽，在牧场间肆无忌惮，成群掠夺牛羊，踏平庄户，直到自己也倒在凡人的刀下。克瑞同与俄耳西洛科斯，竟也这样同日死在埃涅阿斯手中，像两株高大的杉树轰然截倒。"
+  },
+  {
+   "n": 42,
+   "en": "But as they fell Menelaus dear to Ares had pity for them, and strode through the foremost fighters, harnessed in flaming bronze and brandishing his spear; and Ares roused his might with intent that he might be vanquished beneath the hands of Aeneas. But Antilochus, son of great-souled Nestor, beheld him, and strode through the foremost fighters; for greatly did he fear for the shepherd of the host, lest aught befall him, and he utterly thwart them of their toil. Now the twain were holding forth their hands and their sharp spears each against the other, fain to do battle, when Antilochus came close beside the shepherd of the host. Then Aeneas abode not, swift warrior though he was, when he beheld the two holding their ground side by side; and they, when they had dragged the dead to the host of the Achaeans, laid the hapless pair in the arms of their comrades, and themselves turned back and fought amid the foremost.",
+   "zh": "墨涅拉俄斯见两员猛士横死，大为悲恸，即刻裹甲持枪杀到阵前；原来阿瑞斯暗中拨动他，存心让他死在埃涅阿斯手上。大英雄内斯托尔之子、目光如电的安提洛科斯一眼瞧出凶险，急忙赶来——他放不下这位统领全军的阿特柔斯之子，生怕他有闪失，众军的心都要散了。这时墨涅拉俄斯与安提洛科斯已各自挺枪，蓄势待战；安提洛科斯便挺身立到主帅身旁。埃涅阿斯纵有胆气，也不肯以一对二，只得掉转车马退开。安提洛科斯护住墨涅拉俄斯，二人一同上前，把两位亡者的尸骸收拢归阵，交到战友们怀里，随即重又杀回最前线。"
+  },
+  {
+   "n": 43,
+   "en": "Then the twain slew Pylaemenes, peer of Ares, the leader of the great-souled Paphlagonian shieldmen. Him as he stood still, the son of Atreus, spear-famed Menelaus, pierced with his spear, smiting him upon the collar-bone; and Antilochus made a cast at Mydon, his squire and charioteer, the goodly son of Atymnius, even as he was turning the single-hooved horses, and smote him with a stone full upon the elbow; and the reins, white with ivory, fell from his hands to the ground in the dust. Then Antilochus leapt upon him and drave his sword into his temple, and gasping he fell forth from out the well-built car headlong in the dust on his head and shoulders. Long time he stood there—for he lighted on deep sand—until his horses kicked him and cast him to the ground in the dust; and them Antilochus lashed, and drave into the host of the Achaeans.",
+   "zh": "阿特柔斯之子、长枪闻名的墨涅拉俄斯一枪扎中迎面上来的帕弗拉戈尼亚大将皮莱墨涅斯——可与阿瑞斯比肩的勇士——正中他的锁骨；安提洛科斯随即扬手一石，砸向他身边那位驭手弥冬：那是阿提姆尼乌斯的儿子，正勒转骏马，被一石击中肘弯，手中象牙饰柄的缰绳跌落在尘土里。安提洛科斯趁他手忙脚乱飞身扑上，一剑刺进他的太阳穴；他闷哼一声，从精工打造的战车上头朝下直栽下去，头肩先着地，一头扎进深软的沙里，半晌纹丝不动，直到他的马匹一阵踢踏，才把他掀翻在地。安提洛科斯把这两匹马驱赶进阿凯亚人的大队里去。"
+  },
+  {
+   "n": 44,
+   "en": "But Hector marked them across the ranks, and rushed upon them shouting aloud, and with him followed the strong battalions of the Trojans; and Ares led them and the queen Enyo, she bringing ruthless Din of War, while Ares wielded in his hands a monstrous spear, and ranged now in front of Hector and now behind him.",
+   "zh": "赫克托耳隔着战线望见这番动静，当即放声大吼，率众扑了上去；他身后紧随着特洛伊人厚实的战列。阿瑞斯统领着他们，杀气腾腾的厄倪俄随行左右，她一路上撒播无情的残害；阿瑞斯自己手里擎着一杆巨得出奇的长矛，忽而冲到赫克托耳前头，忽而又隐在他身后。"
+  },
+  {
+   "n": 45,
+   "en": "At sight of him Diomedes, good at the war-cry, shuddered; and even as a man in passing over a great plain halteth in dismay at a swift-streaming river that floweth on to the sea, and seeing it seething with foam starteth backward, even so now did the son of Tydeus give ground, and he spake to the host: “ Friends, look you how we were ever wont to marvel at goodly Hector, deeming him a spearman and a dauntless warrior; whereas ever by his side is some god that wardeth from him ruin, even as now Ares is by his side in the likeness of a mortal man. But with faces turned toward the Trojans give ye ground ever backwards, neither rage ye to fight amain with gods.”",
+   "zh": "惯战善呼的狄俄墨得斯一见此景，不由得打了个寒噤。他活像一个人在大平原上行路，忽见一条奔向大海的急流横在眼前，翻滚着层层白沫，那人心中发慌，连连倒退。提丢斯之子这一刻也当场退后几步，随即向全军喊话：“朋友们！你们都看看——我们从前总以为这位英武的赫克托耳不过一条好枪手、一位无畏的猛士；如今才看明白：他身边总有一位神明替他挡灾。眼前阿瑞斯就化作凡人模样立在他的身侧！听我这一句：大家都把脸转向特洛伊人那边，一路且战且退，别逞英雄去跟神明正面相搏！”"
+  },
+  {
+   "n": 46,
+   "en": "So spake he, and the Trojans came very close to them. Then Hector slew two warriors well skilled in fight, Menesthes and Anchialus, the twain being in one car. And as they fell great Telamonian Aias had pity of them, and came and stood close at hand, and with a cast of his shining spear smote Amphius, son of Selagus, that dwelt in Paesus, a man rich in substance, rich in corn-land; but fate led him to bear aid to Priam and his sons. Him Telamonian Aias smote upon the belt, and in the lower belly was the far-shadowing spear fixed, and he fell with a thud. Then glorious Aias rushed upon him to strip him of his armour, and the Trojans rained upon him their spears, all sharp and gleaming, and his shield caught many thereof. But he planted his heel upon the corpse and drew forth the spear of bronze, yet could he not prevail likewise to strip the rest of the fair armour from his shoulders, for he was sore pressed with missiles. Furthermore, he feared the strong defence of the lordly Trojans, that beset him both many and valiant with spears in their hands and, for all he was so tall and mighty and lordly, thrust him from them; and he gave ground and was made to reel.",
+   "zh": "话音刚落，特洛伊人已压到跟前。赫克托耳又斩了两名惯战的勇士——墨涅斯透斯与安喀阿洛斯，二人同乘一辆战车。见他们惨死，大埃阿斯顿生怜悯，举枪趋前，一枪掷出，正扎中佩索斯人安菲俄斯——塞拉古斯之子；那人田地肥美，家业殷厚，命运偏叫他远道赶来替普里阿摩斯父子助阵。大埃阿斯这一枪直击腰带，长长的枪锋扎进他的下腹，他一头栽倒。光荣的埃阿斯扑上去要剥他甲胄；特洛伊人却乱箭齐起，又密又急，被盾牌挡下不少。他脚踩尸身，拔出青铜长枪，可再也腾不出手去剥那套华丽的铠甲——他被这漫天飞来的枪矢压得手忙脚乱。眼见特洛伊人兵多势盛，人人持枪逼近，纵使他体格高大、膂力雄厚，也不得不后退，脚下踉跄。"
+  },
+  {
+   "n": 47,
+   "en": "So these toiled in the mighty conflict, but Tlepolemus, son of Heracles, a valiant man and tall, was roused by resistless fate against godlike Sarpedon. And when they were come near as they advanced one against the other, the son and grandson of Zeus the cloud-gatherer, then Tlepolemus was first to speak, saying: “Sarpedon, counsellor of the Lycians, why must thou be skulking here, that art a man unskilled in battle? They speak but a lie that say thou art sprung from Zeus that beareth the aegis, seeing thou art inferior far to those warriors that were sprung from Zeus in the days of men of old. Of other sort, men say, was mighty Heracles, my father, staunch in fight, the lion-hearted, who on a time came hither by reason of the mares of Laomedon with but six ships and a scantier host, yet sacked the city of Ilios and made waste her streets. But thine is a coward’s heart, and thy people are minishing. In no wise methinks shall thy coming from Lycia prove a defence to the men of Troy, though thou be never so strong, but thou shalt be vanquished by my hand and pass the gates of Hades.”",
+   "zh": "就这样，赫克托耳与阿瑞斯杀得阿凯亚人连连败退。那边厢，赫拉克勒斯之子、高大雄健的特勒波勒摩斯，被难逃的命数催动，向神样的萨耳佩冬迎了上去。两人各自挺枪逼近，摆开相扑的架势——这两位俱是集云的宙斯的血脉、嫡嫡亲亲的一脉。特勒波勒摩斯抢先开口：“萨耳佩冬，吕喀亚人的谋主啊，你何苦缩在后面不敢见人？就凭你那副寒碜的身手，也配在战场上称雄？人家说你身上流着持盾的宙斯的血——这话根本就是胡编，因为要论先代那些宙斯所生的英雄，你差得远了。听人说，我父亲大赫拉克勒斯才是真豪杰：一身血战磨出来的铁骨，胸中一颗如狮的心。当年他为了拉俄墨冬的母马来到此地，只带了六条船、一小队人马，却照样打进圣城伊利昂，荡平了她纵横的街巷。至于你，生来一副懦夫的心胆，麾下的兵卒一天比一天稀薄。照我看，你从吕喀亚带来的这帮人马，保不住特洛伊人的城；纵使你有天大的气力，迟早也要倒在我的枪下，把你的魂送进哈得斯的大门。”"
+  },
+  {
+   "n": 48,
+   "en": "And to him Sarpedon, captain of the Lycians, made answer: “ Tlepolemus, thy sire verily destroyed sacred Ilios through the folly of the lordly man, Laomedon, who chid with harsh words him that had done him good service, and rendered him not the mares for the sake of which he had come from afar. But for thee, I deem that death and black fate shall here be wrought by my hands, and that vanquished beneath my spear thou shalt yield glory to me, and thy soul to Hades of the goodly steeds.”",
+   "zh": "吕喀亚人的统领萨耳佩冬凛然回话：“特勒波勒摩斯，你父亲当年确把圣城伊利昂攻毁——那全怪那位傲气的昏君拉俄墨冬：人家为他立下赫赫功劳，他却恶语相伤，连人家千里迢迢要讨的母马也扣住不给。至于你么，我倒敢断言：死劫与黑命，不久便要在我的手中成全。等你倒毙在我枪下，荣耀归我，你的魂魄，就该交给那位豢养骏马的冥王哈得斯了。”"
+  },
+  {
+   "n": 49,
+   "en": "So spake Sarpedon, and Tlepolemus lifted on high his ashen spear, and the long spears sped from the hands of both at one moment. Sarpedon smote him full upon the neck, and the grievous point passed clean through, and down upon his eyes came the darkness of night enfolded him. And Tlepolemus smote Sarpedon upon the left thigh with his long spear, and the point sped through furiously and grazed the bone; howbeit his father as yet warded from him destruction.",
+   "zh": "萨耳佩冬这般话音刚落，特勒波勒摩斯已将那杆硬沉沉的梣木长枪高高抡起；于是两支长枪在同一刹那离手。萨耳佩冬一枪扎中他的脖颈正中，锋尖洞穿而过；黑夜霎时攫住了他的双目。而特勒波勒摩斯的长矛也狠狠扎进萨耳佩冬的左腿，锋刃势如奔雷，正要贯通下去，只擦出一道白亮的骨影——多亏他父亲暗中相护，当下还挡开了死神。"
+  },
+  {
+   "n": 50,
+   "en": "Then his goodly companions bare godlike Sarpedon forth from out the fight, and the long spear burdened him sore, as it trailed, but no man marked it or thought in their haste to draw forth from his thigh the spear of ash, that he might stand upon his feet; such toil had they in tending him.",
+   "zh": "萨耳佩冬的同伴们赶紧把他抬出战场；那杆梣木长枪戳在腿上，一路拖在身下，压得他受尽苦楚。可没有人留意这茬，更没人在兵荒马乱中想起要替他拔出枪来，好让他站起身来——众人只顾抬着他赶路，个个忙得满头大汗。另一边，胫甲坚固的阿凯亚人也把特勒波勒摩斯抬出了战场。"
+  },
+  {
+   "n": 51,
+   "en": "And on the other side the well-greaved Achaeans bare Tlepolemus from out the fight, and goodly Odysseus of the enduring soul was ware of it, and his spirit waxed furious within him; and he pondered then in heart and soul whether he should pursue further after the son of Zeus that thundereth aloud, or should rather take the lives of more Lycians. But not for great-hearted Odysseus was it ordained to slay with the sharp bronze the valiant son of -Zeus; wherefore Athene turned his mind toward the host of the Lycians. Then slew he Coeranus and Alastor and Chromius and Alcandrus and Halius and Noémon and Prytanis; and yet more of the Lycians would goodly Odysseus have slain, but that great Hector of the flashing helm was quick to see, and strode through the foremost fighters harnessed in flaming bronze, bringing terror to the Danaans. Then glad at his coming was Sarpedon, son of Zeus, and spake to him piteous word: “ Son of Priam, suffer me not to lie here a prey to the Danaans, but bear me aid; thereafter, if need be, let life depart from me in your city, seeing it might not be that I should return home to mine own native land to make glad my dear wife and infant son.”",
+   "zh": "心志坚韧的奥德修斯见这光景，胸中燃起一股烈怒。他心里盘算：是追上前去，跟这位喉音如雷的宙斯之子拼个你死我活，还是先多取几个吕喀亚人的性命？无奈命运早有注定，宙斯之子的命数不在他刀下。于是雅典娜把他的心思引向了吕喀亚人的大队。奥德修斯随即挥刀连斩：科埃拉诺斯、阿拉斯托、克罗弥俄斯、阿尔坎德罗斯、哈利奥斯、诺厄蒙、普律塔尼斯——七条性命，刀刀见血。他还想再挥刀收割，忽见闪亮盔缨的赫克托耳来得极快：他身裹灼灼发亮的青铜甲，劈开前锋阵势，惊得达那俄斯人魂飞魄散。萨耳佩冬——宙斯之子——见他到来，喜上眉梢，哀哀地吐出一番话：“普里阿摩斯之子啊，千万莫让我横尸于此，喂了达那俄斯人的枪尖——快来救我！若终究撑不住要死，就请你收我回去吧，让我死在你的城里；总好过我回不了故乡，见不到亲爱的发妻与吃奶的幼子。”"
+  },
+  {
+   "n": 52,
+   "en": "So spake he, yet Hector of the flashing helm spake no word in answer, but hastened by, eager with all speed to thrust back the Argives and take the lives of many. Then his goodly comrades made godlike Sarpedon to sit beneath a beauteous oak of Zeus that beareth the aegis, and forth from his thigh valiant Pelagon, that was his dear comrade, thrust the spear of ash; and his spirit failed him, and down over his eyes a mist was shed. Howbeit he revived, and the breath of the North Wind as it blew upon him made him to live again after in grievous wise he had breathed forth his spirit.",
+   "zh": "闪亮盔缨的赫克托耳听完，一言未答，只管加快脚步往前冲，一心要杀退阿尔戈斯人、再取几条性命。他的伙伴们让神样的萨耳佩冬坐到持盾的宙斯的一株美橡树底下歇息；骁勇的佩拉贡——萨耳佩冬的挚友——从萨耳佩冬腿上拔出了那杆梣木长枪。他的气力就此衰竭，眼前蒙上一层浓雾，人便昏了过去。不多时，他竟又缓缓苏醒——凛冽的北风拂过他气息奄奄的面颊，那一阵风像是把他从气绝的边缘生生救了回来。"
+  },
+  {
+   "n": 53,
+   "en": "But the Argives before the onset of Ares and Hector harnessed in bronze neither turned them to make for the black ships, nor yet could they hold out in fight, but they ever gave ground backward, when they heard that Ares was amid the Trojans.",
+   "zh": "可就在这一边，阿尔戈斯人面对阿瑞斯与身披青铜铠甲的赫克托耳，既无力冲向乌黑的大船，也撑不住这阵硬仗，只得节节后退——只因耳边传来的风声：阿瑞斯如今就在特洛伊人的军中。"
+  },
+  {
+   "n": 54,
+   "en": "Who then was first to be slain and who last by Hector, Priam’s son, and brazen Ares? Godlike Teuthras, and thereafter Orestes, driver of horses, Trechus, spearman of Aetolia, and Oenomaus, and Helenus, son of Oenops, and Oresbius with flashing taslet, he that dwelt in Hyle on the border of the Cephisian mere, having great care of his wealth; and hard by him dwelt other Boeotians having a land exceeding rich.",
+   "zh": "那么，这一日，谁先送了性命，谁又最后断气？死在普里阿摩斯之子赫克托耳与青铜铠甲的阿瑞斯手下的，接连便是：神样的特乌特拉斯，驭马的俄瑞斯忒斯，以及埃托利亚的枪手特瑞库斯；接着是俄诺马俄斯、俄诺普斯之子赫勒诺斯，还有胫甲闪亮的俄瑞斯比俄斯——他安家在刻菲索斯湖畔的许莱村，守着那份殷实的家财。紧挨着他的地界，还住着几户土地肥厚的比奥提亚人。"
+  },
+  {
+   "n": 55,
+   "en": "But when the goddess, white-armed Hera, was ware of them as they made havoc of the Argives in the fierce conflict, forthwith she spake winged words to Athene: “ Out upon it, thou child of Zeus that beareth the aegis, unwearied one, verily it was for naught that we pledged our word to Menelaus, that not until he had sacked well-walled Ilios should he get him home, if we are to suffer baneful Ares thus to rage. Nay, come, let us twain likewise bethink us of furious valour.”",
+   "zh": "白臂的天后赫拉目睹阿尔戈斯人在恶战中被阿瑞斯杀得连滚带爬，一幕幕看得心里绞痛，当即急急把带翼的话语送到雅典娜耳边：“持盾的宙斯之女啊，你这位永不倦怠的神！当初我们指着天地向墨涅拉俄斯起了誓——非要等他踏平高墙环护的伊利昂，才许他动身还乡——如今若是任凭那专害人的阿瑞斯这般横行下去，咱们这句誓言，岂不就是白许了？来呀，你我两个也该把这身的悍勇提起来，好去场上会一会他！”"
+  },
+  {
+   "n": 56,
+   "en": "So spake she, and the goddess, flashing-eyed Athene, failed not to hearken. Then Hera, the queenly goddess, daughter of great Cronos, went to and fro harnessing the horses of golden frontlets, and Hebe quickly put to the car on either side the curved wheels of bronze, eight-spoked, about the iron axle-tree. Of these the felloe verily is of gold imperishable, and thereover are tires of bronze fitted, a marvel to behold; and the naves are of silver, revolving on this side and on that; and the body is plaited tight with gold and silver thongs, and two rims there are that run about it. From the body stood forth the pole of silver, and on the end thereof she bound the fair golden yoke, and cast thereon the fair golden breast-straps; and Hera led beneath the yoke the swift-footed horses, and was eager for strife and the war-cry.",
+   "zh": "赫拉听罢，目光炯炯的女神雅典娜应声不误。身为天后的赫拉——伟大的克洛诺斯之女——随即亲自去套那几匹佩着金辔头的骏马；青春女神赫柏手脚麻利，在车轴两端各装上一片弯弧的青铜车轮：车轮有八根辐条，绕着铁轴旋转。轮圈是永不蚀损的黄金，外面再箍一层青铜，眩目生辉；轮毂合用白银铸成，可绕着两端转动；车身由金银搓成的绳索密密编就，周围还有两道箍圈拢护。从车身前探出一根银制车辕，末端系上华美的金轭，再绑上镀金的轭带。赫拉把快蹄的骏马一一驾好，一心急着要去激励厮杀、听那震天的吼声。"
+  },
+  {
+   "n": 57,
+   "en": "But Athene, daughter of Zeus that beareth the aegis, let fall upon her father’s floor her soft robe, richly broidered, that herself had wrought and her hands had fashioned, and put on her the tunic of Zeus, the cloud-gatherer, and arrayed her in armour for tearful war. About her shoulders she flung the tasselled aegis, fraught with terror, all about which Rout is set as a crown, and therein is Strife, therein Valour, and therein Onset, that maketh the blood run cold, and therein is the head of the dread monster, the Gorgon, dread and awful, a portent of Zeus that beareth the aegis. And upon her head she set the helmet with two horns and with bosses four, wrought of gold, and fitted with the men-at-arms of an hundred cities. Then she stepped upon the flaming car and grasped her spear, heavy and huge and strong, wherewith she vanquisheth the ranks of men—of warriors with whom she is wroth, she, the daughter of the mighty sire. And Hera swiftly touched the horses with the lash, and self-bidden groaned upon their hinges the gates of heaven which the Hours had in their keeping, to whom are entrusted great heaven and Olympus, whether to throw open the thick cloud or shut it to. There through the gate they drave their horses patient of the goad; and they found the son of Cronos as he sat apart from the other gods on the topmost peak of many-ridged Olympus. Then the goddess, white-armed Hera, stayed the horses, and made question of Zeus most high, the son of Cronos, and spake to him: “ Father Zeus, hast thou no indignation with Ares for these violent deeds, that he hath destroyed so great and so goodly a host of the Achaeans recklessly and in no seemly wise to my sorrow; while at their ease Cypris and Apollo of the silver bow take their joy, having set on this madman that regardeth not any law? Father Zeus, wilt thou in any wise be wroth with me if I smite Ares in sorry fashion and drive him out of the battle?”’",
+   "zh": "而那边，持盾的宙斯之女雅典娜，先把亲手织造的花裙从肩头卸下，丢在父神殿宇的地板上；换上集云的宙斯所授的紧身束衣，又披上一身专备于血战的武装。她把缀着流苏的埃癸斯神盾斜挂在肩上，盾上处处绘着令人胆寒的纹章：四周是溃败腾逃的图景，正中绣着纷争、豪勇与令人血冷的冲击；盾心还嵌一颗可怕至极的蛇发妖首戈耳工，那是持盾的宙斯法威的印鉴。她戴上一顶双角生辉、四面凸起皆以黄金铸就的神盔，顶上足可号令百城之军。她跨上那辆火光缭绕的战车，抓起又沉重又粗壮的长枪——凭这一杆枪，她曾在千军万马中披靡斩将，专治那些敢触天王之女怒火的勇士。赫拉扬鞭一抽，骏马应声疾奔；天界的大门无人催促自己敞开——这门昼夜由时辰女神们看守，天宇与奥林波斯的大门开合，都归她们掌管。两车穿过天门，马群前驰不停，一路飞到云雾缭绕的奥林波斯峰巅；只见克洛诺斯之子正独坐在最高处，远离众神。白臂的天后便勒住缰绳，向至高的父神请示发话：“父神宙斯，你瞧那杀人不眨眼的阿瑞斯闯下这般大祸——他却如此无法无天、不分好歹地屠杀我阿凯亚的大好男儿，你心里就没有一丝怒意么？而他两个帮凶，塞浦路斯的女人与那银弓的阿波罗，反倒悠哉快活，把这头癫神捧在前头，任它践踏一切法度！父神，我若把他揍得狼狈不堪、轰出这战场，你肯宽恕我么？”"
+  },
+  {
+   "n": 58,
+   "en": "Then in answer spake to her Zeus, the cloudgatherer: ‘‘ Nay, come now, rouse against him Athene, driver of the spoil, who has ever been wont above others to bring sore pain upon him.”",
+   "zh": "集云的宙斯随即答她：“也罢。你干脆去，教深能掳获财货的女神雅典娜出手，她素来最能叫阿瑞斯吃苦头。”"
+  },
+  {
+   "n": 59,
+   "en": "So spake he, and the goddess, white-armed Hera, failed not to hearken, but touched her horses with the lash; and nothing loath the pair flew on between earth and starry heaven. As far as a man seeth with his eyes into the haze of distance as he sitteth on a place of outlook and gazeth over the wine-dark deep, even so far do the loud-neighing horses of the gods spring at a bound. But when they were come to the land of Troy and the two flowing rivers, where the Simois and Scamander join their streams, there the goddess, white-armed Hera, stayed her horses, and loosed them from the car, and shed thick mist about them; and Simois made ambrosia to spring up for them to graze upon.",
+   "zh": "这话一出，白臂的天后立即遵命，抖了一下缰绳；那两匹神驹毫不迟疑，腾空而起，在大地与星辰之间疾飞。凡人坐在高处的望楼上极目远眺，视线穿过朦胧的海天、直探到水色深如葡萄酒的海洋尽头——神的嘶鸣的骏马腾起一跃，所跨便正是那么远。一跃之间，她们已到伊利昂的地界、西摩伊斯与斯卡曼德罗斯两条大河交汇之处；白臂的天后收住缰绳，把马从车上卸下，洒下一层浓雾将马笼住；西摩伊斯河神竟在雾中孕出仙食，供那对神驹安静地嚼食。"
+  },
+  {
+   "n": 60,
+   "en": "Then the goddesses twain went their way with steps like those of timorous doves, eager to bring aid to the Argive warriors. And when they were come where the most and the bravest stood close thronging about mighty Diomedes, tamer of horses, in semblance like ravening lions or wild boars, whose is no weakling strength, there the goddess, white-armed Hera, stood and shouted in the likeness of great-hearted Stentor of the brazen voice, whose voice is as the voice of fifty other men: “ Fie, ye Argives, base things of shame, fair in semblance only! So long as goodly Achilles was wont to fare into battle, never would the Trojans come forth even before the Dardanian gate; for of his mighty spear had they dread; but now far from the city they are fighting at the hollow ships.”",
+   "zh": "两位女神随即迈步向前，脚步轻巧，如同怯生生的灰鸽，急切要去援救阿尔戈斯人。她们来到人马最密、最勇的一圈战阵，那些勇士团团围住驯马的狄俄墨得斯，人人活像捕食猎物的猛狮或野猪，个个力大无穷毫无怯色。白臂的天后赫拉站定，摹仿青铜声如洪钟的斯滕托尔的模样，对着他们高喊——那人的大嗓门一开口，足抵得上五十人的齐声呐喊：“呸！阿尔戈斯人，你们这些不要面皮的懒虫，好看的皮囊！先前好样的阿喀琉斯一出马，特洛伊人连达耳达尼亚门下都紧闭着门不敢露面，就因为怕他那杆巨枪；如今倒好，他们远远离开城墙，在空空荡荡的战船旁边跟我们打上门来了！”"
+  },
+  {
+   "n": 61,
+   "en": "So saying she roused the strength and spirit of every man. And to the side of Tydeus’ son sprang the goddess, flashing-eyed Athene. She found that prince beside his horses and car, cooling the wound that Pandarus had dealt him with his arrow. For the sweat vexed him beneath the broad baldric of his round shield; therewith was he vexed and his arm grew weary, so he was lifting up the baldric and wiping away the dark blood. Then the goddess laid hold of the yoke of his horses, and said: “Verily little like himself was the son that Tydeus begat. Tydeus was small in stature, but a warrior. Even when I would not suffer him to fight or make a show of prowess, what time he came, and no Achaean with him, on an embassage to Thebes into the midst of the many Cadmeians—I bade him feast in their halls in peace—yet he having his valiant soul as of old challenged the youths of the Cadmeians and vanquished them in everything full easily; so present a helper was I to him. But as for thee, I verily stand by thy side and guard thee, and of a ready heart I bid thee fight with the Trojans, yet either hath weariness born of thy many onsets entered into thy limbs, or haply spiritless terror possesseth thee. Then art thou no offspring of Tydeus, the wise-hearted son of Oeneus.”",
+   "zh": "这一番喊话，把每个人的血性都唤了起来；目光炯炯的女神雅典娜又纵身落到提丢斯之子身旁。她瞅见这位金不换的勇士正靠在战车与战马旁，低头料理自己身上的箭疮——汗水浸透了圆盾下那条宽宽的肩带，闷得他难受；那条胳膊也酸胀不堪，他便撩起肩带，擦去那道乌黑的鲜血。女神一手抓住车轭，开口对他说：“提丢斯生出来的这个儿子，倒真是越来越不像他父亲了。提丢斯这个人，身材虽不高大，却是条顶天立地的汉子。想当年他奉命出使忒拜城，身边没有一名阿凯亚的随从，满城尽是卡德摩斯人的地盘。我劝他安分做客、在大厅里好好吃席，别与人动手；他却凭着一肚子刚烈的胆气，决意下场去和卡德摩斯的年轻人们较量，样样比试都赢得干净利落，赢得全亏了我从旁相护。可瞧瞧你：我此刻就站在你身边、替你押阵，还明明白白教你与特洛伊人放手一战，你的手脚却先软了；究竟是先前历次的血战耗虚了你的筋骨，还是胸中缠上了什么没胆的恐惧？果真如此，提丢斯——足智多谋的俄纽斯之子——这个名分，可就再与你无缘了。”"
+  },
+  {
+   "n": 62,
+   "en": "Then in answer to her spake mighty Diomedes: “I know thee, daughter of Zeus that beareth the aegis; therefore with a ready heart will I tell thee my thought and hide it not. In no wise doth spiritless terror possess me nor any slackness, but I am still mindful of thy behest which thou didst lay upon me. Thou wouldest not suffer me to fight face to face with the other blessed gods, but if Aphrodite the daughter of Zeus should enter the battle, her thou badest me smite with the sharp bronze. Therefore it is that I now give ground myself and have given command to all the rest of the Argives to be gathered here likewise; for I discern Ares lording it over the battle-field.”",
+   "zh": "心气高傲的狄俄墨得斯恭恭敬敬地答她：“我认得你，持盾的宙斯之女！我这就把心里话一五一十说给你听，绝不打掩护。我既没有怯懦，也没有半点松懈——谨记着你当年立下的禁令，我才按兵不动。你告诉过我，不可与众神正面较量；只有宙斯之女阿佛洛狄忒亲自上阵捣乱时，你才准我用锐利的青铜去伤她。这一条，我已照办。正因如此，我才按捺不前；其余的阿尔戈斯人，我也已晓谕过众人，都退到后面扎住阵脚——因为我亲眼瞧见阿瑞斯在战场上横行霸道。”"
+  },
+  {
+   "n": 63,
+   "en": "And the goddess, flashing-eyed Athene, answered him, saying: ‘‘ Son of Tydeus, Diomedes, dear to my heart, fear thou not Ares for that, neither any other of the immortals; so present a helper am I to thee. Nay, come, at Ares first drive thou thy single-hooved horses, and smite him in close fight, neither have thou awe of furious Ares that raveth here, a full-wrought bane, a renegade, that but now spake with me and Hera, and made as though he would fight against the Trojans but give aid to the Argives; yet now he consorteth with the Trojans and hath forgotten these.”",
+   "zh": "目光炯炯的女神雅典娜于是回答他：“提丢斯之子狄俄墨得斯，我的心肝宝贝，不必为这个怕什么阿瑞斯，天上哪一位也不必怕——有我给你撑腰。来吧，头一件：催你那些单蹄的骏马去迎阿瑞斯，近身狠狠刺他一枪。不必对你眼前这个横行霸道、杀人无数的凶神退让——这个叛徒，前些时候才在赫拉跟我面前赌咒发誓，说要与特洛伊人作对、好来援救阿尔戈斯人；如今他倒守约了，一头钻进特洛伊人堆里，把先前的话抛到了九霄云外！”"
+  },
+  {
+   "n": 64,
+   "en": "So saying, with her hand she drew back Sthenelus, and thrust him from the car to earth, and he speedily leapt down; and she stepped upon the car beside goodly Diomedes, a goddess eager for battle. Loudly did the oaken axle creak beneath its burden, for it bare a dread goddess and a peerless warrior. Then Pallas Athene grasped the lash and the reins, and against Ares first she speedily drave the singlehooved horses. He was stripping of his armour huge Periphas that was far the best of the Aetolians, the glorious son of Ochesius. Him was blood-stained Ares stripping; but Athene put on the cap of Hades, to the end that mighty Ares should not see her.",
+   "zh": "说罢，她顺手一把将斯忒涅洛斯从战车上拽下来、逐下地来，他踉跄落地站定；女神随即自己跨上了车，紧贴在狄俄墨得斯身旁——一位渴望杀伐的神祇，与一位天下无双的战将同车。橡木车轴在沉重的压迫下吱呀作响。帕拉斯·雅典娜接过缰绳与鞭子，先催动那两匹单蹄的神驹，直逼阿瑞斯。彼时阿瑞斯正俯身剥落一具尸身上的甲——那人名叫佩里法斯，是俄刻西俄斯之子、埃托利亚人中的头号强手。血污斑斑的阿瑞斯剥甲剥得正出神；这边，雅典娜暗暗按紧冥王那顶隐身帽的帽檐，只求阿瑞斯瞧不见她。"
+  },
+  {
+   "n": 65,
+   "en": "Now when Ares, the bane of mortals, was ware of goodly Diomedes, he let be huge Periphas to lie where he was, even where at the first he had slain him and taken away his life, but made straight for Diomedes, tamer of horses. And when they were now come near as they advanced one against the other, Ares first let drive over the yoke and the reins of the horses with his spear of bronze, eager to take away the other’s life; but the spear the goddess, flashing-eyed Athene, caught in her hand and thrust above the car to fly its way in vain. Next Diomedes, good at the war-cry, drave at Ares with his spear of bronze, and Pallas Athene sped it mightily against his nethermost belly, where he was girded with his taslets. There did he thrust and smite him, rending the fair flesh, and forth he drew the spear again. Then brazen Ares bellowed loud as nine thousand warriors or ten thousand cry in battle, when they join in the strife of the War-god; and thereat trembling came upon Achaeans alike and Trojans, and fear gat hold of them; so mightily bellowed Ares insatiate of battle. Even as a black darkness appeareth from the clouds when after heat a blustering wind ariseth, even in such wise unto Diomedes, son of Tydeus, did brazen Ares appear, as he fared amid the clouds unto broad heaven. Speedily he came to the abode of the gods, to steep Olympus, and sate him down by the side of Zeus, son of Cronos, grieved at heart, and shewed the immortal blood flowing from the wound, and with wailing spake to him winged words: “ Father Zeus, hast thou no indignation to behold these violent deeds? Ever do we gods continually suffer most cruelly by one another’s devices, whenas we show favour to men. With thee are we all at strife, for thou art father to that mad and baneful maid, whose mind is ever set on deeds of lawlessness. For all the other gods that are in Olympus are obedient unto thee, and subject to thee, each one of us; but to her thou payest no heed whether in word or in deed, but rather settest her on, for that this pestilent maiden is thine own child. Now hath she set on the son of Tydeus, Diomedes high of heart, to vent his rage upon immortal gods. Cypris’ first he wounded with a thrust in close fight upon the hand at the wrist, and thereafter rushed upon mine own self as he had been a god. Howbeit my swift feet bare me away; otherwise had I long suffered woes there amid the gruesome heaps of the dead, or else had lived strengthless by reason of the smitings of the spear. Then with an angry glance from beneath his brows spake to him Zeus, the cloud-gatherer: “ Sit thou not in any wise by me and whine, thou renegade. Most hateful to me art thou of all gods that hold Olympus, for ever is strife dear to thee and wars and fightings. Thou hast the unbearable, unyielding spirit of thy mother, even of Hera; her can I scarce control by my words. Wherefore it is by her that thou hast suffered this.",
+   "zh": "如今，那个屠戮成性的阿瑞斯终于瞥见英武的狄俄墨得斯，便撇下地上那具佩里法斯的巨尸——让尸体依旧横躺在原处——转身直奔驯马的狄俄墨得斯。待到两将渐渐逼近、正要照面，阿瑞斯抢先出手：他挺起青铜长枪，越过轭梁直往对方的车底刺去，只想一枪结果其性命；目光炯炯的女神雅典娜却伸手一挡，把枪捉进了自己手中，随后高高抛过车顶，让它白白飞出一截、坠落到远处。紧接着，惯战善呼的狄俄墨得斯也掷出青铜长枪，帕拉斯·雅典娜以神力相送——枪锋正扎在阿瑞斯的下腹，那里正是腰甲围护之处。枪尖深深挑开皮肉，抽回来时还带着血花。青铜的阿瑞斯随即狂吼，吼声如同九千或一万名战将士在厮杀场上齐声呐喊；这一声震得阿凯亚人与特洛伊人齐齐发抖，如同雷电劈下，人人心惊胆裂——阿瑞斯那副饱食不厌的战意，就迸在这样一吼里。待他吼罢，黑沉沉的云岚从浓云中涌起——仿佛是酷暑之后骤然刮起狂风——青铜的阿瑞斯就裹挟着满身黑雾，飞回高高的天空，飞向陡峭的奥林波斯；他在克洛诺斯之子宙斯的身旁坐下，满心愤懑，把伤口里那片乌黑的灵液呈现出来，凄声哀告：“父神宙斯，你瞧见这般暴行，难道心里真的一点怒火都没有？我们这些神明竟没来由地横遭践踏，全因我们这回偏袒了人间一方——论起这些叫死者的行径，咱们没一个有冤有仇，全是你一味偏心的缘故！你那宝贝女儿，她心里成天盘算的都是些无法无天的事。奥林波斯众神哪一个不听你的话、不臣服于你？唯独她，你是说也管不着、动也碰不得，反倒处处给她撑腰，只因那祸水丫头是你的独生女。如今她又撺掇提丢斯之子狄俄墨得斯出来闹事，叫这小子连天神都敢迎头痛打。他先以贴身短兵刺伤了阿佛洛狄忒的手腕，随后又扑向我本人，简直把自己也当成了神明！好在我生了一双快腿，及时脱身——否则我早该折在那堆横七竖八的尸首旁，或被打得像落汤鸡一般狼狈不堪。”集云的宙斯听了这番哭诉，眉间聚起阴云，投去严厉的目光：“别在我身边磨磨唧唧、哭哭嚷嚷的，你这叛徒！在奥林波斯众神之中，我最讨嫌的就是你，因为你从来只恋着争斗、战乱与兵戈。你娘赫拉那股拗劲、那股不服不逊，你倒是学了个十足，连我都难以用话来约束她了——今日这一顿亏，正是你娘给你招的。”"
+  },
+  {
+   "n": 66,
+   "en": "He spake, and bade Paeéon heal his hurt; and Paeéon spread thereon simples that slay pain, and healed him; for verily he was in no wise of mortal mould. Even as the juice of the fig speedily maketh to grow thick the white milk that is liquid, but is quickly curdled as a man stirreth it, even so swiftly healed he furious Ares. And Hebe bathed him, and clad him in beautiful raiment, and he sate him down by the side of Zeus, son of Cronos, exulting in his glory.",
+   "zh": "说罢，宙斯唤来医神佩安替阿瑞斯治伤；佩安把止疼的灵药敷上，伤口立刻愈合——毕竟阿瑞斯并非凡胎俗骨，病情再好不过了。那情形正像无花果的汁滴进乳里，浓稠的白奶转眼凝成块，人稍一搅动就彻底凝固；怀怒的阿瑞斯也是这样，转瞬就痊愈如初。青春女神赫柏替他沐浴，换上光鲜的衣饰；他这才在克洛诺斯之子宙斯的身旁落座，浑身舒畅，扬眉吐气。"
+  },
+  {
+   "n": 67,
+   "en": "Then back to the palace of great Zeus fared Argive Hera and Alalcomenean Athene, when they had made Ares, the bane of mortals, to cease from his man-slaying.",
+   "zh": "诸神那边就此风平浪静。此时，阿凯亚人的赫拉与阿拉尔科墨奈的雅典娜也回到了宙斯的宫宇——正是她们，把那个残害众生的阿瑞斯从杀伐中叫了回来。"
+  }
+ ]
+}
