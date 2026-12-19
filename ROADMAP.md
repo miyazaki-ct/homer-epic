@@ -46,6 +46,8 @@
 
 ## 最近完成
 
+- **2026-12-19 15:20** 清理旧账号上的仓库：删除首个托管账号下的 `homer-epic`（`DELETE /repos/...` 返回 204，随后匿名 GET 仓库页 / API / raw 均 404，该账号剩余仓库 1 个）。删除前置条件已逐项核实：`miyazaki-ct/homer-epic` 175 个 blob 与本地 SHA 零差异、最新 commit 与本地 HEAD 一致、本地工作树干净、本地保留完整 4 commit 历史。随后移除本地指向旧账号的 `origin` 远端，`main` 只跟踪 `miyazaki/main`，避免误推。确认新仓库匿名 200 未受影响。
+  - **未处理**：同账号下的 `game-news-site`（private，41,979 KB）经确认为游戏手帖项目的私有备份库，不在本次发布范围，按要求先报告未删除，待用户单独确认。
 - **2026-12-19 15:10** 改由第二个 GitHub 账号公开发布并上线验证通过：`github.com/miyazaki-ct/homer-epic`（175 文件，commit `131f6aa`，default `main`，MIT 已识别，8 个 topics）。与上次发布相比补了三处：① 补入此前遗漏的 `data/glossary.json`（1,178 terms，README 声明为构建必需，缺它无法复现 build）；② `LICENSE` / `LICENSE-CONTENT` 的版权署名与出处改为本仓库所有者；③ 用 `git filter-branch` 把全部 3 个 commit 的 author/committer 从旧账号改写为本账号并 `reflog expire` + `gc --prune=now` 清除旧对象，确保历史元数据不残留旧账号标识。
   - **验证（全部为匿名、未登录视角）**：账号页/仓库页/仓库 API/用户 API/raw README/raw 截图 **全 200**，匿名搜索 `total_count: 1`（上次账号恒为 404）；分支 SHA `131f6aa` 与本地一致；175 个 blob SHA 逐个比对 **0 差异**；173 个文本 blob 经 raw 重新拉取全文扫敏感模式 **0 命中**；远端 3 个 commit 的 author/committer 元数据 **0 处**旧账号；浏览器实测 README 两张截图（2560×1800）正常加载、正文显示 1,724 段 / 491,533 字。
   - 仓库描述改为含 1,724 段的英文说明；topics：homer / iliad / odyssey / chinese-translation / bilingual / public-domain / classics / static-site。
